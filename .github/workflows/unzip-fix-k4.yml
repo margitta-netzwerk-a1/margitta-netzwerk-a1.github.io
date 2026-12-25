@@ -24,4 +24,5 @@ jobs:
           git add -A
           git status --short
           git commit -m "Apply Kapitel 4 fix from upd-k4.zip" || echo "Nothing to commit"
+          git pull --rebase
           git push
