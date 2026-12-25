@@ -1,0 +1,47 @@
+name: Unzip Homepage
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unzip-homepage:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Unzip homepage ZIP into repository root
+        run: |
+          ls -l
+          if [ -f github-upload-homepage-final.zip ]; then
+            unzip -o github-upload-homepage-final.zip
+          elif [ -f homepage-final.zip ]; then
+            unzip -o homepage-final.zip
+          else
+            echo "No homepage ZIP found" && exit 1
+          fi
+          
+          echo "--- root after unzip ---"
+          ls -l
+          echo "--- index.html ---"
+          ls -l index.html
+          echo "--- assets ---"
+          ls -l assets/ || true
+          echo "--- image count in assets ---"
+          find assets -type f | wc -l
+          find assets -type f
+      - name: Remove preview-home folder and ZIP files
+        run: |
+          rm -rf preview-home
+          rm -f github-upload-homepage-final.zip homepage-final.zip
+          ls -l
+      - name: Commit unzipped homepage
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Deploy new homepage: replace root index.html, add assets, remove preview-home" || echo "Nothing to commit"
+          git push
