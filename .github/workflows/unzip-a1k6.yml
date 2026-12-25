@@ -1,0 +1,36 @@
+name: Unzip A1 Kapitel 6
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack A1 Kapitel 6 ZIPs
+        run: |
+          unzip -o a1k6-part1.zip
+          unzip -o a1k6-part2.zip
+          echo "Files under netzwerk-a1-kapitel6:"
+          find netzwerk-a1-kapitel6 -type f | wc -l
+          ls -la netzwerk-a1-kapitel6
+      - name: Commit unpacked files
+        run: |
+          git config user.name "margitta-netzwerk-a1"
+          git config user.email "margitta-netzwerk-a1@users.noreply.github.com"
+          git add netzwerk-a1-kapitel6
+          git status --short | head -30
+          git commit -m "Unpack Netzwerk neu A1 Kapitel 6" || echo "Nothing to commit"
+          git push
+      - name: Delete ZIP files
+        run: |
+          rm -f a1k6-part1.zip a1k6-part2.zip
+          git config user.name "margitta-netzwerk-a1"
+          git config user.email "margitta-netzwerk-a1@users.noreply.github.com"
+          git add -A
+          git commit -m "Remove A1 Kapitel 6 ZIPs after unpacking" || echo "Nothing to commit"
+          git push
