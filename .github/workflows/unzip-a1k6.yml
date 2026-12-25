@@ -25,12 +25,14 @@ jobs:
           git add netzwerk-a1-kapitel6
           git status --short | head -30
           git commit -m "Unpack Netzwerk neu A1 Kapitel 6" || echo "Nothing to commit"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break || sleep 10; done
           git push
       - name: Delete ZIP files
         run: |
           rm -f a1k6-part1.zip a1k6-part2.zip
           git config user.name "margitta-netzwerk-a1"
           git config user.email "margitta-netzwerk-a1@users.noreply.github.com"
-          git add -A
+          git add a1k6-part1.zip a1k6-part2.zip
           git commit -m "Remove A1 Kapitel 6 ZIPs after unpacking" || echo "Nothing to commit"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break || sleep 10; done
           git push
