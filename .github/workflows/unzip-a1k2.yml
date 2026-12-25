@@ -1,0 +1,26 @@
+name: Unpack A1 Kapitel 2 ZIP
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip A1 Kapitel 2
+        run: |
+          unzip -o a1k2-all.zip -d .
+          rm -f a1k2-all.zip
+          ls netzwerk-a1-kapitel2 | head -20
+      - name: Commit unpacked files
+        run: |
+          git config user.name "margitta-netzwerk-a1"
+          git config user.email "margitta-netzwerk-a1@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Unpack Netzwerk neu A1 Kapitel 2 (66 files)" || echo "Nothing to commit"
+          git push
