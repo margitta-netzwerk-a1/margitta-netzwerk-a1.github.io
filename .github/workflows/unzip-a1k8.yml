@@ -1,0 +1,26 @@
+name: Unzip Kapitel 8
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip Kapitel 8 parts
+        run: |
+          ls -lh a1k8-part*.zip
+          unzip -o a1k8-part1.zip
+          unzip -o a1k8-part2.zip
+          rm a1k8-part1.zip a1k8-part2.zip
+          find netzwerk-a1-kapitel8 -type f | wc -l
+          ls netzwerk-a1-kapitel8
+      - name: Commit unpacked files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short | head -n 50
+          git commit -m "Unpack Netzwerk neu A1 Kapitel 8 (175 files)" || echo "nothing to commit"
+          git push
