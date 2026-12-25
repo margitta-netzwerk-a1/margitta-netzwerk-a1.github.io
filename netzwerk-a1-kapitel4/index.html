@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netzwerk neu A1 · Kapitel 4 „Guten Appetit!“ · Lesen &amp; Hören 精讲</title>
+<style>
+:root{
+  --red:#DB2753; --red-d:#B81B41; --red-dd:#96122F; --red-deep:#74091F;
+  --teal:#1FA8A0; --orange:#F7941E; --orange-d:#E07B00; --yellow:#FFD98A;
+  --bg:#FDEEEC; --card:#FFFDF6; --ink:#2B2416; --sub:#6E6250; --line:#EFC9C2;
+  --cream:#FFF2EF; --mint:#FBE9E7; --shadow:0 6px 20px rgba(130,25,45,.14);
+  --top-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:env(safe-area-inset-bottom,0px)}
+button{font-family:inherit;cursor:pointer;border:none;background:none;min-height:2rem}
+a{color:inherit;text-decoration:none}
+img{display:block}
+/* ===== 顶栏（同 A2 单词带读站） ===== */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;color:#fff;background:linear-gradient(90deg,var(--red-deep) 0%,var(--red-dd) 22%,#CE1F47 55%,var(--red-dd) 85%,var(--red-deep) 100%);box-shadow:0 2px 10px rgba(116,9,31,.35)}
+.topbar-in{max-width:1160px;margin:0 auto;height:var(--top-h);display:flex;align-items:center;gap:12px;padding:0 18px}
+.brand-pill{background:#fff;color:var(--red-dd);font-weight:900;font-size:15px;border-radius:999px;padding:5px 14px;white-space:nowrap}
+.brand-pill .a1{color:var(--orange-d)}
+.topbar .tag{font-size:14.5px;font-weight:700;white-space:nowrap}
+.topbar .spacer{flex:1}
+.margitta{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.margitta img{width:34px;height:34px;flex:0 0 auto;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.margitta .pill{background:linear-gradient(180deg,#FFB02E,#F7941E);color:#fff;font-weight:900;font-size:14px;border-radius:999px;padding:6px 15px;box-shadow:0 3px 8px rgba(0,0,0,.22)}
+main{max-width:1160px;margin:0 auto;padding:calc(var(--top-h) + 26px) 20px 0}
+/* ===== 章首（同 A2 单元页头） ===== */
+.unit-head{text-align:center;padding:8px 6px 0}
+.unit-head .no{font-size:12.5px;font-weight:900;letter-spacing:2.5px;color:var(--red-dd)}
+.unit-head h1{font-size:clamp(28px,4.6vw,40px);font-weight:900;color:var(--red-deep);margin-top:10px;line-height:1.25}
+.unit-head .zh{font-size:17px;font-weight:700;color:var(--orange-d);margin-top:6px}
+.unit-head p{margin:14px auto 0;font-size:15px;color:#55403C;max-width:860px;line-height:1.85}
+.stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:20px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font-size:23px;color:var(--red-dd);font-weight:900}
+.stat span{font-size:13.5px;color:var(--sub)}
+.sec-title{font-size:clamp(23px,3.4vw,30px);font-weight:900;color:var(--red-deep);text-align:center;margin:44px 0 6px}
+.sec-sub{text-align:center;color:var(--sub);font-size:14px;margin-bottom:22px}
+/* ===== 五维横条（同 A2 站） ===== */
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;width:100%;max-width:1120px;margin:28px auto 0}
+.fcard{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%);border:3px solid var(--red);border-radius:16px;box-shadow:var(--shadow);padding:10px 10px 14px;text-align:center;overflow:hidden;transition:transform .22s ease,box-shadow .22s ease}
+.fcard:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 10px 26px rgba(130,25,45,.2)}
+.fcard img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:10px;background:var(--mint)}
+.fname{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 4px 0;line-height:1.35}
+.fname strong{font-size:17px;font-weight:900;color:var(--red-deep);letter-spacing:.02em}
+.fname span{font-size:13px;font-weight:400;color:var(--sub);line-height:1.35}
+@media(max-width:820px){
+  .five{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+  .fcard:last-child{grid-column:1/-1;width:calc((100% - 14px)/2);justify-self:center}
+  .fname strong{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.fcard{transition:none}.fcard:hover{transform:none}}
+.five .f{display:flex;align-items:stretch}
+.five .thumb{flex:0 0 138px;background:#fff;border-radius:16px 0 0 16px;padding:8px;display:flex}
+.five .thumb img{width:100%;height:100%;min-height:96px;object-fit:cover;border-radius:11px}
+.five .fbody{flex:1;background:linear-gradient(90deg,#CE1F47 0%,var(--red-dd) 55%,var(--red-deep) 100%);color:#fff;border-radius:0 16px 16px 0;padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
+.five .fbody h3{font-size:19px;font-weight:900;display:flex;align-items:baseline;gap:12px}
+.five .num{font-size:15px;font-weight:900;color:var(--yellow)}
+.five .fbody p{font-size:14.5px;margin-top:7px;opacity:.96;line-height:1.7}
+/* ===== 模块导航（同 A2 站） ===== */
+.modnav{position:sticky;top:var(--top-h);z-index:50;background:rgba(253,238,236,.96);backdrop-filter:blur(8px);margin:26px -20px 0;padding:12px 20px;display:flex;gap:9px;overflow-x:auto;scrollbar-width:none}
+.modnav::-webkit-scrollbar{display:none}
+.modnav button{flex:0 0 auto;padding:10px 18px;border-radius:999px;background:#fff;border:1.5px solid var(--red-d);font-size:15px;font-weight:700;color:var(--red-deep);min-height:44px;white-space:nowrap}
+.modnav button.on{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+.module{scroll-margin-top:calc(var(--top-h) + 72px)}
+.mod-head{margin:34px 2px 16px;text-align:center}
+.mod-head h2{font-size:25px;font-weight:900;color:var(--red-deep)}
+.mod-head .meta{color:var(--sub);font-size:14px;margin-top:6px;line-height:1.7;max-width:860px;margin-left:auto;margin-right:auto}
+.mod-head .meta b{color:var(--red-dd)}
+/* ===== 内容大卡（同 A2 站） ===== */
+.cards{display:flex;flex-direction:column;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);padding:22px 24px 24px;position:relative}
+.badge{display:inline-block;background:var(--red-dd);color:#fff;font-size:13px;font-weight:900;padding:6px 13px;border-radius:999px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.badge.orig{background:linear-gradient(180deg,#FFB02E,#F7941E)}
+.badge .star{color:#FFD23F}
+.card h3.ctitle{font-size:clamp(21px,3.6vw,26px);font-weight:900;line-height:1.35;color:var(--red-deep);margin-top:13px}
+.card .csub{font-size:14.5px;color:var(--sub);margin-top:5px;line-height:1.7}
+.task{margin-top:14px;background:var(--mint);border-radius:13px;padding:12px 15px;font-size:14.5px;line-height:1.75;color:#4A2126}
+.task b{color:var(--red-dd)}
+/* 原文与逐句对照 */
+.otext{margin-top:15px;font-size:16.5px;line-height:1.95}
+.otext .who{font-weight:900;color:var(--red-dd)}
+.sent{cursor:pointer;border-bottom:1.5px dotted #DCA9A2;border-radius:4px;padding:1px 1px}
+.sent:active{background:#FFE9E4}
+.sent .zh{display:none;font-size:14.5px;color:#8A5A00;background:#FFF2EF;border:1px solid #F3D2C8;border-radius:9px;padding:3px 10px;margin:3px 0 7px;line-height:1.6}
+.sent.open{background:#FFE9E4}
+.sent.open .zh{display:block}
+.hintline{font-size:12.5px;color:#B08A84;font-weight:700;margin-top:8px}
+/* 播放按钮（同 A2 站） */
+.btns{display:flex;gap:11px;margin-top:16px;flex-wrap:wrap}
+.play{background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:15.5px;font-weight:900;padding:12px 20px;border-radius:999px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 12px rgba(150,18,47,.3)}
+.play:active{filter:brightness(1.1)}
+.play.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.play .tri{font-size:12px}
+.passage{margin-top:16px;background:#FDF0F1;border:1.5px dashed #F2B8C4;border-radius:14px;padding:12px 14px}
+.passage-label{font-size:14px;font-weight:900;color:var(--red-dd);margin-bottom:9px}
+.passage .btns{margin-top:0}
+.sentplay{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:13px;border:none;cursor:pointer;vertical-align:middle;margin-right:5px;padding:0;box-shadow:0 2px 5px rgba(150,18,47,.3);flex:none}
+.sentplay:active{filter:brightness(1.15)}
+.sentplay.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.reveal-btn{margin-top:10px;background:#fff;border:1.5px solid var(--orange);color:var(--orange-d,#D97A06);font-weight:900;font-size:13.5px;border-radius:999px;padding:7px 16px;cursor:pointer}
+
+.audio-note{font-size:12.5px;color:#B08A84;font-weight:700;margin-top:9px}
+audio.orig{width:100%;margin-top:14px;height:44px}
+.rate-row{display:flex;gap:9px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.rate-row .rlab{font-size:13px;color:var(--sub);font-weight:700}
+.rate-btn{padding:7px 15px;border-radius:999px;background:#fff;border:1.5px solid var(--red-d);font-size:13.5px;font-weight:700;color:var(--red-deep);min-height:36px}
+.rate-btn.on{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+/* 互动题 */
+.quiz{margin-top:18px;border-top:1.5px dashed var(--line);padding-top:16px}
+.quiz .qhead{font-size:15.5px;font-weight:900;color:var(--red-dd);margin-bottom:6px}
+.qitem{padding:11px 0 4px}
+.qitem + .qitem{border-top:1px dashed #F6E0DA}
+.qstem{font-size:15.5px;font-weight:700;line-height:1.65}
+.qstem .de{font-weight:700}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.opts button{padding:9px 15px;border-radius:999px;background:#fff;border:1.5px solid #DCA9A2;border:1.5px solid #DCA9A2;font-size:14.5px;font-weight:700;color:var(--ink);min-height:42px}
+.opts button.right{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+.opts button.wrong{background:#C0392B;border-color:#C0392B;color:#fff}
+.opts button:disabled{opacity:.55;cursor:default}
+.opts button.right:disabled,.opts button.wrong:disabled{opacity:1}
+.feedback{font-size:14px;font-weight:900;margin-top:8px;display:none}
+.feedback.ok{display:block;color:var(--red-dd)}
+.feedback.no{display:block;color:#C0392B}
+.analysis{display:none;margin-top:9px;background:var(--cream);border:1px solid #F3D2C8;border-radius:13px;padding:12px 15px;font-size:14px;line-height:1.8;color:#55403C}
+.analysis.open{display:block}
+.analysis b{color:var(--red-deep)}
+.analysis .basis{color:#7A4d00}
+/* 多选题 */
+.qmulti .mlist{list-style:none;margin-top:8px}
+.qmulti .mlist li{padding:7px 10px;border-radius:10px;font-size:15px}
+.qmulti .mlist label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55}
+.qmulti input[type=checkbox]{width:19px;height:19px;margin-top:2px;accent-color:var(--red-dd);flex:0 0 auto}
+.qmulti li.right{background:var(--mint)}
+.qmulti li.wrong{background:#FDECEA}
+.qmulti li.missed{background:#FFE9E4}
+.check-btn{margin-top:12px;background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:15px;font-weight:900;padding:11px 26px;border-radius:999px;min-height:46px;box-shadow:0 4px 12px rgba(150,18,47,.3)}
+.score{font-size:14.5px;font-weight:900;color:var(--red-dd);margin-top:10px;display:none}
+.score.show{display:block}
+/* 展开区（同 A2 站） */
+.detail-toggle{margin-top:16px;width:100%;padding:13px;border-radius:999px;border:2px solid var(--red-d);color:var(--red-dd);font-size:15.5px;font-weight:900;background:#fff;min-height:50px}
+.detail-toggle:active{background:var(--mint)}
+.detail{display:none;margin-top:15px;border-top:1.5px dashed var(--line);padding-top:15px}
+.detail.open{display:block}
+.detail h4{font-size:15px;font-weight:900;color:var(--red-dd);margin:16px 0 6px;display:flex;align-items:center;gap:7px}
+.detail h4:first-child{margin-top:0}
+.detail h4 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:0 0 auto}
+.detail p{font-size:14.5px;line-height:1.8;color:#45322E}
+table.vocab{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+table.vocab th{background:var(--mint);color:var(--red-deep);text-align:left;padding:8px 10px;font-weight:900;border:1px solid #F3D3D9}
+table.vocab td{padding:8px 10px;border:1px solid #F6E0DA;vertical-align:top;line-height:1.6}
+table.vocab td.de{font-weight:700;color:var(--red-deep);white-space:nowrap}
+.pat{margin-top:9px;background:#FFE9E4;border:1px solid #F2C4B8;border-radius:13px;padding:11px 14px}
+.pat .pde{font-size:15px;font-weight:900;color:#7A2436}
+.pat .pzh{font-size:13.5px;color:#6E4A44;margin-top:2px;line-height:1.65}
+.wordnet{font-size:14px;line-height:1.9;color:#45322E}
+.wordnet b{color:var(--red-dd)}
+.end-card{margin-top:40px;text-align:center;background:var(--card);border:1.5px solid var(--red-d);border-radius:20px;padding:32px 22px}
+.end-card h3{font-size:21px;font-weight:900;color:var(--red-deep)}
+.end-card p{color:var(--sub);font-size:14.5px;margin:9px 0 4px;line-height:1.75}
+/* ===== 页脚（同 A2 站） ===== */
+.foot{margin-top:56px;background:#3A3A3A;color:#EDEDED;text-align:center;padding:26px 18px}
+.foot .l1{font-size:14px;font-weight:700}
+.foot .l2{font-size:12.5px;color:#BDBDBD;margin-top:6px;line-height:1.7}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+@media(max-width:600px){
+  main{padding-left:14px;padding-right:14px}
+  .modnav{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
+  .topbar .tag{display:none}
+  .topbar-in{padding:0 12px;gap:8px}
+  .brand-pill{font-size:14px;padding:5px 11px}
+  .margitta .pill{font-size:13px;padding:6px 12px}
+  .margitta img{width:34px;height:34px}
+  .five .thumb{flex-basis:104px}
+  .five .fbody{padding:16px 18px}
+  .five .fbody h3{font-size:17px}
+  .five .fbody p{font-size:13.5px}
+  .stats{gap:18px}
+  .card{padding:18px 16px 20px}
+  table.vocab td.de{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.kbfig{margin:14px 0 8px}
+.kbfig img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.kbfig figcaption,.kbcaption{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.6}
+.kbrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px;margin:14px 0 4px}
+.kbrow figure{margin:0}
+.kbrow img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.kbrow figcaption{font-size:12.5px;color:var(--sub);margin-top:5px;text-align:center}
+.uline{display:inline-block;min-width:230px;border-bottom:2px solid #E5A3B4;height:.9em;vertical-align:bottom}
+</style>
+
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand-pill">Netzwerk neu <span class="a1">A1</span></span>
+    <span class="tag">第 4 章 · Lesen &amp; Hören 精讲</span>
+    <span class="spacer"></span>
+    <span class="margitta"><img src="assets/margitta-avatar.jpg" alt="Margitta"><span class="pill">Margitta专研</span></span>
+  </div>
+</header>
+<main class="wrap">
+  <section class="unit-head">
+    <div class="unit-kicker">NETZWERK NEU A1 · KAPITEL 4</div>
+    <h1>Kapitel 4 „Guten Appetit!“<span class="h1sub">祝胃口好 · Lesen &amp; Hören 精讲</span></h1>
+    <p class="unit-sub">课本第 68–77 页：认识食品、在商店购物、计划一次烧烤派对、谈论饮食喜好、三餐调查与博登湖畔的厨师——阅读逐句精讲 + 原版听力，每道题都有原文依据。</p>
+    <div class="unit-stats"><span>📖 3 篇阅读</span><span>🎧 6 组原版听力（19 轨）</span><span>✏️ 36 道互动小题</span><span>🔊 79 条逐句朗读</span></div>
+  </section>
+  <section class="five" aria-label="五维精讲">
+    <div class="fcard"><img src="assets/five-1.jpg" alt="朗读真人秀 Reading Show"><div class="fname"><strong>朗读真人秀</strong><span>Reading Show</span></div></div>
+    <div class="fcard"><img src="assets/five-2.jpg" alt="听力大侦探 Listening Detective"><div class="fname"><strong>听力大侦探</strong><span>Listening Detective</span></div></div>
+    <div class="fcard"><img src="assets/five-3.jpg" alt="语法小工坊 Grammar Workshop"><div class="fname"><strong>语法小工坊</strong><span>Grammar Workshop</span></div></div>
+    <div class="fcard"><img src="assets/five-4.jpg" alt="词汇探险家 Vocabulary Explorer"><div class="fname"><strong>词汇探险家</strong><span>Vocabulary Explorer</span></div></div>
+    <div class="fcard"><img src="assets/five-5.jpg" alt="句型游乐场 Sentence Playground"><div class="fname"><strong>句型游乐场</strong><span>Sentence Playground</span></div></div>
+  </section>
+  <nav class="modnav"><a href="#lesen">📖 阅读精讲</a><a href="#kuk">🧩 句式与语法</a><a href="#hoeren">🎧 听力精讲</a></nav>
+  <section id="lesen">
+    <h2 class="modtitle">📖 Lesen 阅读精讲<span class="modtitle-sub">逐句点读 · 逐句翻译 · 互动练习</span></h2>
+
+
+    <!-- 章首词汇 · S. 68-69 -->
+    <article class="card" id="vokabeln">
+      <span class="badge">课本 S. 68–69 · 章首导入</span>
+      <h3 class="ctitle">Lebensmittel · 食品（四张餐桌图）</h3>
+      <p class="csub">本章从四张餐桌照片开始：Frühstück（早餐）、Mittagessen（午餐）、Kaffee und Kuchen（下午茶）、Abendessen（晚餐）。课本把食品名写在照片两边，先看图认词——这些词马上会在购物听力里出现。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s68-fruehstueck.jpg" alt="课本照片 · Frühstück 早餐桌"><figcaption>Frühstück · 早餐</figcaption></figure>
+      </div>
+      <p class="otext">die Banane · der Orangensaft · das Müsli · der Joghurt · der Tee · die Milch · der Käse · die Marmelade · das Ei · das Brötchen</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s68-mittagessen.jpg" alt="课本照片 · Mittagessen 午餐桌"><figcaption>Mittagessen · 午餐</figcaption></figure>
+      </div>
+      <p class="otext">der Apfelsaft · die Kartoffeln · das Salz · der Pfeffer · das Gemüse · das Wasser · der Essig · das Öl · die Cola · das Fleisch</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s69-kaffee.jpg" alt="课本照片 · Kaffee und Kuchen 下午茶"><figcaption>Kaffee und Kuchen · 咖啡与蛋糕</figcaption></figure>
+      </div>
+      <p class="otext">der Kaffee · der Kuchen · die Sahne · die Schokolade · der Keks · der Zucker</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s69-abendessen.jpg" alt="课本照片 · Abendessen 晚餐桌"><figcaption>Abendessen · 晚餐</figcaption></figure>
+      </div>
+      <p class="otext">die Butter · das Brot · die Tomate · die Gurke · der Salat · die Suppe · die Wurst · der Schinken</p>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 68–69 的四张餐桌照片，桌上的食品与原图一致。</p>
+      <div class="task"><b>课本任务 1a：</b>Lebensmittel. Welche Wörter kennen Sie auf Deutsch? Verbinden Sie.（食品。哪些单词您已经会用德语说？请连线。）<b>1b：</b>Welche Wörter sind in Ihrer Muttersprache ähnlich? Sammeln Sie im Kurs.（哪些词和您的母语相似？请在课上收集。）课本旁注：<i>„Banane“ heißt auf Russisch „banan“.</i></div>
+      <button class="detail-toggle">词汇中文对照（四张图全部食品词）</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th>德语</th><th>中文</th><th>德语</th><th>中文</th></tr>
+          <tr><td class="de">die Banane</td><td>香蕉</td><td class="de">der Orangensaft</td><td>橙汁</td></tr>
+          <tr><td class="de">das Müsli</td><td>什锦麦片</td><td class="de">der Joghurt</td><td>酸奶</td></tr>
+          <tr><td class="de">der Tee</td><td>茶</td><td class="de">die Milch</td><td>牛奶</td></tr>
+          <tr><td class="de">der Käse</td><td>奶酪</td><td class="de">die Marmelade</td><td>果酱</td></tr>
+          <tr><td class="de">das Ei</td><td>鸡蛋</td><td class="de">das Brötchen</td><td>小面包</td></tr>
+          <tr><td class="de">der Apfelsaft</td><td>苹果汁</td><td class="de">die Kartoffeln</td><td>土豆</td></tr>
+          <tr><td class="de">das Salz</td><td>盐</td><td class="de">der Pfeffer</td><td>胡椒</td></tr>
+          <tr><td class="de">das Gemüse</td><td>蔬菜</td><td class="de">das Wasser</td><td>水</td></tr>
+          <tr><td class="de">der Essig</td><td>醋</td><td class="de">das Öl</td><td>油</td></tr>
+          <tr><td class="de">die Cola</td><td>可乐</td><td class="de">das Fleisch</td><td>肉</td></tr>
+          <tr><td class="de">der Kaffee</td><td>咖啡</td><td class="de">der Kuchen</td><td>蛋糕</td></tr>
+          <tr><td class="de">die Sahne</td><td>奶油</td><td class="de">die Schokolade</td><td>巧克力</td></tr>
+          <tr><td class="de">der Keks</td><td>饼干</td><td class="de">der Zucker</td><td>糖</td></tr>
+          <tr><td class="de">die Butter</td><td>黄油</td><td class="de">das Brot</td><td>面包</td></tr>
+          <tr><td class="de">die Tomate</td><td>西红柿</td><td class="de">die Gurke</td><td>黄瓜</td></tr>
+          <tr><td class="de">der Salat</td><td>沙拉</td><td class="de">die Suppe</td><td>汤</td></tr>
+          <tr><td class="de">die Wurst</td><td>香肠</td><td class="de">der Schinken</td><td>火腿</td></tr>
+        </table>
+      </div>
+    </article>
+
+
+    <!-- Lesen 01 -->
+    <article class="card" id="lesen01">
+      <span class="badge">课本 S. 70 · 练习 3a/3b</span>
+      <h3 class="ctitle">Kommt ihr? · 你们来吗？（计划一场烧烤派对）</h3>
+      <p class="csub">Die Einladung. Lesen Sie die Nachricht. Welche Antwort passt?（邀请。请读这条信息。哪条回复与之相配？）然后：Mario und Elena planen eine Grillparty. Hören und lesen Sie das Gespräch. Schreiben Sie die Einkaufszettel für Mario und Elena.（Mario 和 Elena 在计划烧烤派对。请听读对话，为两人写购物清单。）</p>
+      <p class="otext"><span class="who">Die Nachricht · 邀请信息</span><br>
+        <span class="sent">Wir grillen heute Abend bei uns.<span class="zh">我们今晚在我们家烧烤。</span></span><br>
+        <span class="sent">Kommt ihr?<span class="zh">你们来吗？</span></span></p>
+      <p class="otext"><span class="who">Drei Antworten · 三条回复（练习 3a）</span><br>
+        <b>A</b> Wo seid ihr? Wir warten schon – das Essen ist gleich fertig.<br>
+        <b>B</b> Gern. Wir kommen und kaufen Fleisch. Bis später!<br>
+        <b>C</b> Danke für die Einladung. Wir haben morgen keine Zeit. Aber vielleicht am Wochenende?</p>
+      <p class="otext"><span class="who">Mario：</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir machen den Salat und kaufen die Getränke.<span class="zh">我们做沙拉，再买饮料。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und Katrin und Lukas kaufen das Fleisch und die Würstchen.<span class="zh">Katrin 和 Lukas 买肉和香肠。</span></span><br>
+        <span class="who">Elena：</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Okay. Was brauchen wir noch für den Salat? Haben wir alles?<span class="zh">好的。做沙拉我们还缺什么？都齐了吗？</span></span><br>
+        <span class="who">Mario：</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Moment … Salat haben wir.<span class="zh">等一下……生菜我们有了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ähm, wir brauchen Tomaten, Eier, Öl und eine Gurke.<span class="zh">嗯，我们还需要西红柿、鸡蛋、油和一根黄瓜。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ach, und Käse! Wir haben keinen Käse mehr.<span class="zh">啊，还有奶酪！我们一点奶酪都没有了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hm … ah! Getränke, wir haben auch keine Getränke.<span class="zh">嗯……啊！饮料，我们也没有饮料了。</span></span><br>
+        <span class="who">Elena：</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Gut. Ich gehe zum Markt und kaufe die Eier, die Tomaten und die Gurke.<span class="zh">好。我去市场，买鸡蛋、西红柿和黄瓜。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und ein Brot kaufe ich auch.<span class="zh">我再买一个面包。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Käse ist da so teuer.<span class="zh">那里的奶酪太贵了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kaufst du den Käse im Supermarkt?<span class="zh">你在超市买奶酪吗？</span></span><br>
+        <span class="who">Mario：</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja, stimmt. Ich gehe zum Supermarkt und kaufe Käse, Öl und die Getränke.<span class="zh">对，没错。我去超市买奶酪、油和饮料。</span></span></p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap04_Lesen01_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap04_Lesen01_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p><div class="quiz">
+        <div class="qhead">✏️ 练习 3a/3b 互动版 · 先读邀请和对话，再作答。</div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">1. 练习 3a · Welche Antwort passt zur Nachricht? 哪条回复与邀请相配？</div>
+          <div class="opts"><button data-val="a">A: Wo seid ihr? Wir warten schon – das Essen ist gleich fertig.</button><button data-val="b">B: Gern. Wir kommen und kaufen Fleisch. Bis später!</button><button data-val="c">C: Danke für die Einladung. Wir haben morgen keine Zeit. Aber vielleicht am Wochenende?</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B。</b><span class="basis">原文依据：邀请是 „Wir grillen heute Abend bei uns. Kommt ihr?“</span> 解析：B 愉快接受、还说要买 Fleisch 带来——正对应对话里 Katrin und Lukas 负责买肉。A 是已经在等人的催促，C 是婉拒且说的是 morgen，和 heute Abend 对不上。官方 Lösungen 3a：B。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Wer kauft das Fleisch und die Würstchen? 谁买肉和香肠？</div>
+          <div class="opts"><button data-val="a">Katrin und Lukas</button><button data-val="b">Mario und Elena</button><button data-val="c">Mario allein</button><button data-val="d">Elena allein</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Katrin und Lukas。</b><span class="basis">原文依据：„Und Katrin und Lukas kaufen das Fleisch und die Würstchen.“</span> 解析：Mario 和 Elena 自己负责 Salat 和 Getränke。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Was brauchen Mario und Elena noch für den Salat? 做沙拉还缺什么？</div>
+          <div class="opts"><button data-val="a">Tomaten, Eier, Öl und eine Gurke</button><button data-val="b">Käse, Öl und die Getränke</button><button data-val="c">das Fleisch und die Würstchen</button><button data-val="d">Brot und Käse</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Tomaten, Eier, Öl und eine Gurke。</b><span class="basis">原文依据：„Ähm, wir brauchen Tomaten, Eier, Öl und eine Gurke.“</span> 解析：生菜（Salat）已经有了——„Salat haben wir.“；奶酪和饮料是另外想起来的，不算沙拉材料。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Wohin geht Elena? Elena 去哪里买东西？</div>
+          <div class="opts"><button data-val="a">zum Markt</button><button data-val="b">in den Supermarkt</button><button data-val="c">in die Bäckerei</button><button data-val="d">ins Café Amadeus</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：zum Markt。</b><span class="basis">原文依据：„Gut. Ich gehe zum Markt und kaufe die Eier, die Tomaten und die Gurke.“</span> 解析：去超市的是 Mario。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. Was kauft Elena auf dem Markt? Elena 在市场买什么？</div>
+          <div class="opts"><button data-val="a">die Eier, die Tomaten, die Gurke und ein Brot</button><button data-val="b">Käse, Öl und die Getränke</button><button data-val="c">das Fleisch und die Würstchen</button><button data-val="d">nur die Getränke</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：die Eier, die Tomaten, die Gurke und ein Brot。</b><span class="basis">原文依据：„Ich gehe zum Markt und kaufe die Eier, die Tomaten und die Gurke. Und ein Brot kaufe ich auch.“</span> 解析：这就是 Elena 的购物清单（Einkaufszettel）。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">6. Warum kauft Elena den Käse nicht auf dem Markt? Elena 为什么不在市场买奶酪？</div>
+          <div class="opts"><button data-val="a">Der Käse ist da so teuer.</button><button data-val="b">Es gibt da keinen Käse.</button><button data-val="c">Der Markt ist zu weit.</button><button data-val="d">Sie hat kein Geld.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Der Käse ist da so teuer.</b><span class="basis">原文依据：„Der Käse ist da so teuer. Kaufst du den Käse im Supermarkt?“</span> 解析：所以奶酪改由 Mario 在超市买。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">7. Wo kauft Mario den Käse? Mario 在哪里买奶酪？</div>
+          <div class="opts"><button data-val="a">im Supermarkt</button><button data-val="b">auf dem Markt</button><button data-val="c">in der Metzgerei</button><button data-val="d">in der Bäckerei</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im Supermarkt。</b><span class="basis">原文依据：„Ja, stimmt. Ich gehe zum Supermarkt und kaufe Käse, Öl und die Getränke.“</span> 解析：课本在对话旁印的购物清单开头正是 „Mario: Käse, … / Elena: Eier, …“。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">8. Was kauft Mario noch im Supermarkt? Mario 在超市还买什么？</div>
+          <div class="opts"><button data-val="a">Öl und die Getränke</button><button data-val="b">die Eier und die Tomaten</button><button data-val="c">das Fleisch</button><button data-val="d">ein Brot</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Öl und die Getränke。</b><span class="basis">原文依据：„Ich gehe zum Supermarkt und kaufe Käse, Öl und die Getränke.“</span> 解析：鸡蛋、西红柿、黄瓜和面包都在 Elena 的市场清单上。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 3b 购物清单（按对话整理）· die Einkaufszettel</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>Mario（去超市 im Supermarkt）：</b>Käse, Öl, Getränke<br>
+        <b>Elena（去市场 auf dem Markt）：</b>Eier, Tomaten, Gurke, Brot<br>
+        <b>Katrin und Lukas：</b>Fleisch, Würstchen<br>
+        课本在对话旁印的手写开头正是：<i>Mario: Käse, … / Elena: Eier, …</i>——照对话补全即可。</p>
+      </div>
+      <button class="detail-toggle">练习 3c 官方答案 · Was machen Mario und Elena nach dem Einkauf?</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本 3c：</b>Hören Sie noch einmal. Was machen Mario und Elena nach dem Einkauf?（请再听一遍。Mario 和 Elena 购物后做什么？）<br>
+        <b>官方 Lösungen 3c：</b>im Café Amadeus (einen) Kaffee trinken.（在 Amadeus 咖啡馆喝咖啡。）对话结尾两人约好：„Und dann gehen wir ins Café Amadeus und trinken einen Kaffee, okay?“</p>
+      </div>
+      <button class="detail-toggle">练习 3d 语法 · Akkusativ 第四格（课本原样 + 官方答案）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本 3d：</b>Akkusativ. Unterstreichen Sie die Artikel in 3b. Ergänzen Sie die Tabelle.（第四格。请划出 3b 中的冠词并补全表格。）课本例子：<br>
+        Der Käse ist gut. → Ich kaufe <b>den</b> Käse. / Das Brot ist gut. → Ich kaufe <b>das</b> Brot. / Die Gurke ist gut. → Ich kaufe <b>die</b> Gurke. / Die Tomaten sind gut. → Ich kaufe <b>die</b> Tomaten.<br>
+        <b>官方 Lösungen 3d：</b>den, einen, keinen Käse; das, ein, kein Brot; die, eine, keine Gurke; die, –, keine Tomaten。<br>
+        <b>Verben mit Akkusativ（课本语法框原样）：</b>brauchen – eine Gurke; haben – keinen Käse; machen – einen Salat; kochen – keine Suppe; essen – das Fleisch; kaufen – die Getränke。</p>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th>德语</th><th>词性</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">die Einladung, -en</td><td>名词（阴性）</td><td>邀请</td><td>Die Einladung. Lesen Sie die Nachricht.</td></tr>
+          <tr><td class="de">grillen</td><td>动词</td><td>烧烤</td><td>Wir grillen heute Abend bei uns.</td></tr>
+          <tr><td class="de">brauchen</td><td>动词</td><td>需要</td><td>Was brauchen wir noch für den Salat?</td></tr>
+          <tr><td class="de">der Markt, Märkte</td><td>名词（阳性）</td><td>市场</td><td>Ich gehe zum Markt.</td></tr>
+          <tr><td class="de">der Supermarkt, -märkte</td><td>名词（阳性）</td><td>超市</td><td>Kaufst du den Käse im Supermarkt?</td></tr>
+          <tr><td class="de">teuer</td><td>形容词</td><td>贵的</td><td>Der Käse ist da so teuer.</td></tr>
+          <tr><td class="de">das Getränk, -e</td><td>名词（中性）</td><td>饮料</td><td>wir haben auch keine Getränke</td></tr>
+        </table>
+        <p style="line-height:1.95"><b>核心句式：</b>Wir machen den Salat und kaufen die Getränke.（我们做沙拉、买饮料。）/ Was brauchen wir noch für …?（我们还需要什么来做……？）/ Ich gehe zum Markt und kaufe …（我去市场买……）/ Kaufst du den Käse im Supermarkt?（你在超市买奶酪吗？）</p>
+      </div>
+    </article>
+
+
+    <!-- Lesen 02 -->
+    <article class="card" id="lesen02">
+      <span class="badge">课本 S. 73 · 练习 9a</span>
+      <h3 class="ctitle">Was essen Sie? · 您吃什么？（三餐调查）</h3>
+      <p class="csub">Eine Umfrage: „Was essen Sie?“ Arbeiten Sie zu dritt. Jede/r liest einen Text und macht Notizen.（一个调查：„您吃什么？“请三人一组，每人读一篇并做记录。）三篇自述：Maria Hepp 讲全家的一日三餐，Ben Geiger 讲他和兄弟 Lars，Emma Baumeister 讲她一个人的吃法。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s73-hepp.jpg" alt="课本照片 · Familie Hepp"><figcaption>Maria, Nikolaj und Lina Hepp</figcaption></figure>
+        <figure><img src="assets/kb-s73-geiger.jpg" alt="课本照片 · Lars und Ben Geiger"><figcaption>Lars und Ben Geiger</figcaption></figure>
+        <figure><img src="assets/kb-s73-emma.jpg" alt="课本照片 · Emma Baumeister"><figcaption>Emma Baumeister</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 73 练习 9a 的三组讲述者。</p>
+      <p class="otext"><span class="who">Maria Hepp</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir frühstücken morgens zusammen.<span class="zh">我们早上一起吃早餐。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mein Mann und ich essen Brot mit Käse oder Schinken.<span class="zh">我丈夫和我吃面包配奶酪或火腿。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Lina isst Müsli mit Milch.<span class="zh">Lina 吃麦片配牛奶。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am Mittag isst Lina im Kindergarten und Nikolaj isst in der Arbeit nur ein Brötchen.<span class="zh">中午 Lina 在幼儿园吃，Nikolaj 在单位只吃一个小面包。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich esse in der Kantine oft Nudeln oder eine Suppe.<span class="zh">我在食堂常吃面条或一碗汤。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Nachmittags esse ich manchmal ein Stück Schokolade.<span class="zh">下午我有时吃一块巧克力。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Abends um sieben essen wir dann alle zusammen.<span class="zh">晚上七点，我们再全家一起吃晚餐。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir mögen gerne Fisch oder Fleisch mit Gemüse und Reis oder Kartoffeln.<span class="zh">我们喜欢吃鱼或肉，配蔬菜和米饭或土豆。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und wir trinken gern Saft und Wasser.<span class="zh">我们喜欢喝果汁和水。</span></span><br>
+        <span class="who">Ben Geiger</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Von Montag bis Freitag frühstücke ich nur schnell und allein.<span class="zh">周一到周五，我吃早餐又快又是一个人吃。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin schon um halb sechs wach.<span class="zh">我五点半就醒了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Vormittags esse ich dann oft noch einen Joghurt.<span class="zh">上午我还常吃一杯酸奶。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber am Wochenende essen wir zusammen.<span class="zh">但周末我们一起吃。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zum Frühstück mag ich sehr gerne Obst: Äpfel, Birnen oder Bananen.<span class="zh">早餐我非常喜欢吃水果：苹果、梨或香蕉。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Obst schmeckt gut und ist gesund.<span class="zh">水果好吃又健康。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Lars mag Brötchen mit Marmelade.<span class="zh">Lars 喜欢吃果酱小面包。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mittags essen wir meistens nichts.<span class="zh">中午我们一般什么都不吃。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am Nachmittag mögen wir gern Kuchen und abends essen wir oft Brot, Salat oder eine Suppe.<span class="zh">下午我们喜欢吃蛋糕，晚上常吃面包、沙拉或一碗汤。</span></span><br>
+        <span class="who">Emma Baumeister</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zum Frühstück esse ich zwei Brötchen mit Butter, Käse und Wurst.<span class="zh">早餐我吃两个小面包，配黄油、奶酪和香肠。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am Wochenende frühstücke ich am Morgen nicht – ich schlafe lang.<span class="zh">周末我早上不吃早餐——我睡懒觉。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mittags kaufe ich einen Döner oder eine Pizza.<span class="zh">中午我买一个土耳其烤肉卷或一张披萨。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe nur wenig Zeit und esse allein.<span class="zh">我时间很少，一个人吃。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am Abend koche ich oft Fisch, manchmal mache ich auch Sushi.<span class="zh">晚上我常做鱼，有时也做寿司。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich mag asiatisches Essen, lecker!<span class="zh">我喜欢亚洲菜，好吃！</span></span></p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap04_Lesen02_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap04_Lesen02_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p><div class="quiz">
+        <div class="qhead">✏️ 练习 9a 互动版 · Was essen und trinken die Personen? 这些人吃什么、喝什么？</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Was isst Lina morgens? Lina 早上吃什么？</div>
+          <div class="opts"><button data-val="a">Müsli mit Milch</button><button data-val="b">Brot mit Käse oder Schinken</button><button data-val="c">zwei Brötchen mit Butter</button><button data-val="d">einen Joghurt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Müsli mit Milch。</b><span class="basis">原文依据：„Lina isst Müsli mit Milch.“</span> 解析：Brot mit Käse oder Schinken 是 Maria 和丈夫吃的。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Was isst Nikolaj mittags? Nikolaj 中午吃什么？</div>
+          <div class="opts"><button data-val="a">nur ein Brötchen</button><button data-val="b">Nudeln oder eine Suppe</button><button data-val="c">einen Döner oder eine Pizza</button><button data-val="d">meistens nichts</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：nur ein Brötchen。</b><span class="basis">原文依据：„Nikolaj isst in der Arbeit nur ein Brötchen.“</span> 解析：Nudeln oder eine Suppe 是 Maria 在食堂吃的；Lina 中午在幼儿园吃。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Was isst Maria nachmittags manchmal? Maria 下午有时吃什么？</div>
+          <div class="opts"><button data-val="a">ein Stück Schokolade</button><button data-val="b">ein Stück Kuchen</button><button data-val="c">einen Apfel</button><button data-val="d">eine Suppe</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：ein Stück Schokolade。</b><span class="basis">原文依据：„Nachmittags esse ich manchmal ein Stück Schokolade.“</span> 解析：Kuchen 是 Ben 和 Lars 下午喜欢吃的。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Was essen die Hepps abends alle zusammen? Hepp 一家晚上一起吃什么？</div>
+          <div class="opts"><button data-val="a">Fisch oder Fleisch mit Gemüse und Reis oder Kartoffeln</button><button data-val="b">Brot, Salat oder eine Suppe</button><button data-val="c">Fisch oder Sushi</button><button data-val="d">einen Döner oder eine Pizza</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Fisch oder Fleisch mit Gemüse und Reis oder Kartoffeln。</b><span class="basis">原文依据：„Wir mögen gerne Fisch oder Fleisch mit Gemüse und Reis oder Kartoffeln.“</span> 解析：晚上七点全家一起吃——„Abends um sieben essen wir dann alle zusammen.“</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. Was isst Ben vormittags oft noch? Ben 上午还常吃什么？</div>
+          <div class="opts"><button data-val="a">einen Joghurt</button><button data-val="b">ein Stück Schokolade</button><button data-val="c">ein Brötchen mit Marmelade</button><button data-val="d">einen Döner</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：einen Joghurt。</b><span class="basis">原文依据：„Vormittags esse ich dann oft noch einen Joghurt.“</span> 解析：这篇以 Ben 的口吻讲述，他提到 „Lars mag Brötchen mit Marmelade.“——果酱面包是 Lars 的。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">6. Was mag Lars zum Frühstück? Lars 早餐喜欢吃什么？</div>
+          <div class="opts"><button data-val="a">Brötchen mit Marmelade</button><button data-val="b">Obst: Äpfel, Birnen oder Bananen</button><button data-val="c">Müsli mit Milch</button><button data-val="d">zwei Brötchen mit Butter, Käse und Wurst</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Brötchen mit Marmelade。</b><span class="basis">原文依据：„Lars mag Brötchen mit Marmelade.“</span> 解析：Obst 是 Ben 自己早餐的最爱——„Zum Frühstück mag ich sehr gerne Obst“。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">7. Was essen Ben und Lars mittags? Ben 和 Lars 中午吃什么？</div>
+          <div class="opts"><button data-val="a">meistens nichts</button><button data-val="b">einen Döner oder eine Pizza</button><button data-val="c">Nudeln oder eine Suppe</button><button data-val="d">Brot und Salat</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：meistens nichts。</b><span class="basis">原文依据：„Mittags essen wir meistens nichts.“</span> 解析：他们把吃的放在下午（Kuchen）和晚上（Brot, Salat oder eine Suppe）。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">8. Was kauft Emma mittags? Emma 中午买什么？</div>
+          <div class="opts"><button data-val="a">einen Döner oder eine Pizza</button><button data-val="b">einen Salat und eine Suppe</button><button data-val="c">Fisch und Sushi</button><button data-val="d">Brot mit Käse</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：einen Döner oder eine Pizza。</b><span class="basis">原文依据：„Mittags kaufe ich einen Döner oder eine Pizza. Ich habe nur wenig Zeit und esse allein.“</span> 解析：Fisch 和 Sushi 是她晚上的安排。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">9. Was kocht Emma am Abend oft? Emma 晚上常做什么？</div>
+          <div class="opts"><button data-val="a">Fisch</button><button data-val="b">Nudeln</button><button data-val="c">eine Suppe</button><button data-val="d">Kuchen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Fisch。</b><span class="basis">原文依据：„Am Abend koche ich oft Fisch, manchmal mache ich auch Sushi.“</span> 解析：她总结说：„Ich mag asiatisches Essen, lecker!“</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 9a 记录表（按三篇原文整理）· Wer isst was wann?</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th>Wer?</th><th>morgens</th><th>vormittags</th><th>mittags</th><th>nachmittags</th><th>abends</th></tr>
+          <tr><td class="de">Maria Hepp</td><td>Brot mit Käse oder Schinken</td><td>–</td><td>Nudeln oder eine Suppe (in der Kantine)</td><td>ein Stück Schokolade</td><td>Fisch oder Fleisch mit Gemüse und Reis oder Kartoffeln</td></tr>
+          <tr><td class="de">Nikolaj Hepp</td><td>Brot mit Käse oder Schinken</td><td>–</td><td>nur ein Brötchen (in der Arbeit)</td><td>–</td><td>isst mit allen zusammen</td></tr>
+          <tr><td class="de">Lina Hepp</td><td>Müsli mit Milch</td><td>–</td><td>isst im Kindergarten</td><td>–</td><td>isst mit allen zusammen</td></tr>
+          <tr><td class="de">Ben Geiger</td><td>Obst (Äpfel, Birnen oder Bananen)</td><td>einen Joghurt</td><td>meistens nichts</td><td>Kuchen</td><td>Brot, Salat oder eine Suppe</td></tr>
+          <tr><td class="de">Lars Geiger</td><td>Brötchen mit Marmelade</td><td>–</td><td>meistens nichts</td><td>Kuchen</td><td>Brot, Salat oder eine Suppe</td></tr>
+          <tr><td class="de">Emma Baumeister</td><td>zwei Brötchen mit Butter, Käse und Wurst (am Wochenende: nichts – sie schläft lang)</td><td>–</td><td>einen Döner oder eine Pizza</td><td>–</td><td>oft Fisch, manchmal Sushi</td></tr>
+        </table>
+        <p style="line-height:1.95">说明：表格逐格出自三篇原文，与官方 Lösungen 9a 一致。课本 9a 的表格只预填了 Maria Hepp 的两格（Brot mit Käse oder Schinken / Nudeln …）和 Nikolaj Hepp 的一格（Brötchen）作例子。</p>
+      </div>
+      <button class="detail-toggle">课本语法框（原样）· mögen 与 Positionen im Satz</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>mögen（喜欢）：</b>ich <b>mag</b> · du <b>magst</b> · er/es/sie <b>mag</b> · wir <b>mögen</b> · ihr <b>mögt</b> · sie/Sie <b>mögen</b><br>
+        Ich esse gern Schokolade. = Ich mag Schokolade.（两种说法意思一样。）<br>
+        <b>Positionen im Satz（句中位置）：</b>Lina <b>isst</b> morgens Müsli. / Morgens <b>isst</b> Lina Müsli.——动词永远在第二位；时间状语提前时，主语挪到动词后面。</p>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th>德语</th><th>词性</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">das Frühstück</td><td>名词（中性）</td><td>早餐</td><td>Zum Frühstück mag ich sehr gerne Obst.</td></tr>
+          <tr><td class="de">die Kantine, -n</td><td>名词（阴性）</td><td>食堂</td><td>Ich esse in der Kantine oft Nudeln.</td></tr>
+          <tr><td class="de">der Kindergarten, -gärten</td><td>名词（阳性）</td><td>幼儿园</td><td>Lina isst im Kindergarten.</td></tr>
+          <tr><td class="de">meistens</td><td>副词</td><td>大多数时候</td><td>Mittags essen wir meistens nichts.</td></tr>
+          <tr><td class="de">allein</td><td>副词</td><td>独自一人</td><td>ich esse allein</td></tr>
+          <tr><td class="de">gesund</td><td>形容词</td><td>健康的</td><td>Obst schmeckt gut und ist gesund.</td></tr>
+          <tr><td class="de">asiatisch</td><td>形容词</td><td>亚洲的</td><td>Ich mag asiatisches Essen.</td></tr>
+        </table>
+        <p style="line-height:1.95"><b>核心句式：</b>Zum Frühstück esse ich …（早餐我吃……）/ Mittags kaufe ich …（中午我买……）/ Am Abend koche ich oft …（晚上我常做……）/ Ich mag … gern.（我喜欢……）——这正是课本 9c 写作的句式框架。</p>
+      </div>
+    </article>
+
+
+    <!-- Lesen 03 -->
+    <article class="card" id="lesen03">
+      <span class="badge">课本 S. 75 · 练习 11</span>
+      <h3 class="ctitle">Koch am Bodensee · 博登湖畔的厨师（Max Schmidt）</h3>
+      <p class="csub">Koch am Bodensee. Lesen Sie den Text und die Fragen. Markieren Sie die Informationen im Text und beantworten Sie dann die Fragen.（博登湖畔的厨师。请读短文和问题，在文中标记信息，然后回答问题。）课本先给了五个 W 问题——先精读原文，再逐题作答。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s75-koch.jpg" alt="课本照片 · Max Schmidt, Koch"><figcaption>Max Schmidt · Koch（厨师）</figcaption></figure>
+        <figure><img src="assets/kb-s75-terrasse.jpg" alt="课本照片 · Restaurant-Terrasse am Bodensee"><figcaption>Das Restaurant „Esszimmer“ in Konstanz</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 75 练习 11 的厨师肖像与湖畔餐厅露台。</p>
+      <p class="otext"><span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Max Schmidt und sein Chef planen zusammen das Essen für die Woche.<span class="zh">Max Schmidt 和他的主厨一起计划一周的菜品。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dann geht Max Schmidt auf den Markt.<span class="zh">然后 Max Schmidt 去市场。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er kauft Tomaten, Champignons und Salat.<span class="zh">他买西红柿、蘑菇和生菜。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kartoffeln und Zwiebeln braucht er auch.<span class="zh">土豆和洋葱他也需要。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dann kauft er noch frischen Fisch.<span class="zh">然后他还买新鲜的鱼。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Max Schmidt arbeitet seit zwei Jahren als Koch im Restaurant „Esszimmer“ in der Altstadt von Konstanz.<span class="zh">Max Schmidt 在康斯坦茨老城的„Esszimmer“餐厅当厨师已经两年了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Da gibt es jeden Tag ein anderes Fischgericht: Fische frisch aus dem Bodensee.<span class="zh">那里每天有一道不同的鱼菜：来自博登湖的新鲜鱼。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zurück im Restaurant wäscht, schält und schneidet er das Gemüse.<span class="zh">回到餐厅，他洗、削皮、切蔬菜。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Chef bereitet den Fisch zu.<span class="zh">主厨烹制鱼。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Paula, eine Kollegin, macht das Dessert.<span class="zh">同事 Paula 做甜点。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Max mag seine Arbeit.<span class="zh">Max 喜欢他的工作。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er sagt: „Kochen ist mein Beruf, aber auch mein Hobby.“<span class="zh">他说：„做饭是我的职业，也是我的爱好。“</span></span><br>
+        <span class="who">Max Schmidt sagt：</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich arbeite gern in einem kleinen Team und die Kollegen sind sehr nett.<span class="zh">我喜欢在小团队里工作，同事们都很好。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kochen ist auch sehr kreativ – das macht viel Spaß.<span class="zh">做饭也很有创造性——这特别有乐趣。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich probiere gerne neue Gerichte.<span class="zh">我喜欢尝试新菜品。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Oft haben wir viele Gäste.<span class="zh">我们经常有很多客人。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist dann echt stressig!<span class="zh">那时候真的压力很大！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und die Arbeitszeiten sind nicht toll.<span class="zh">而且工作时间不太理想。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich arbeite normalerweise von 6 bis 15 Uhr oder von 13 bis 22 Uhr.<span class="zh">我通常从 6 点工作到 15 点，或者从 13 点到 22 点。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am Wochenende arbeite ich abends oft noch länger.<span class="zh">周末我晚上还经常工作得更晚。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist natürlich nicht so schön.<span class="zh">这当然不太好。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe nicht viel Freizeit und wenig Zeit für meine Freunde.<span class="zh">我没有多少空闲时间，陪朋友的时间也很少。</span></span></p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s75-bodensee.jpg" alt="课本照片 · Der Bodensee bei Konstanz"><figcaption>Der Bodensee · 博登湖（康斯坦茨）</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 75 短文里的博登湖全景。</p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap04_Lesen03_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap04_Lesen03_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p><div class="quiz">
+        <div class="qhead">✏️ 练习 11 互动版 · Beantworten Sie die Fragen. 请回答课本的五个 W 问题（另加两题细节题）。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Wo arbeitet Max Schmidt? Max Schmidt 在哪里工作？</div>
+          <div class="opts"><button data-val="a">im Restaurant „Esszimmer“ in der Altstadt von Konstanz</button><button data-val="b">auf dem Markt in Konstanz</button><button data-val="c">in einem Hotel am Bodensee</button><button data-val="d">in einer Bäckerei in der Altstadt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im Restaurant „Esszimmer“ in der Altstadt von Konstanz。</b><span class="basis">原文依据：„Max Schmidt arbeitet seit zwei Jahren als Koch im Restaurant „Esszimmer“ in der Altstadt von Konstanz.“</span> 解析：官方 Lösungen 11.1 同此。他每天去 Markt 只是买菜，不是工作地点。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Was macht er auf dem Markt? 他在市场做什么？</div>
+          <div class="opts"><button data-val="a">Er kauft Tomaten, Champignons, Salat, Kartoffeln, Zwiebeln und frischen Fisch.</button><button data-val="b">Er kocht das Essen für die Gäste.</button><button data-val="c">Er macht das Dessert.</button><button data-val="d">Er plant das Essen für die Woche.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Er kauft Tomaten, Champignons, Salat, Kartoffeln, Zwiebeln und frischen Fisch。</b><span class="basis">原文依据：„Er kauft Tomaten, Champignons und Salat. Kartoffeln und Zwiebeln braucht er auch. Dann kauft er noch frischen Fisch.“</span> 解析：官方 Lösungen 11.2 同此。计划菜单是他和 Chef 一起做的，地点不在市场。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Was macht er im Restaurant? 他在餐厅做什么？</div>
+          <div class="opts"><button data-val="a">Er wäscht, schält und schneidet das Gemüse.</button><button data-val="b">Er bereitet den Fisch zu.</button><button data-val="c">Er macht das Dessert.</button><button data-val="d">Er kauft frischen Fisch.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Er wäscht, schält und schneidet das Gemüse。</b><span class="basis">原文依据：„Zurück im Restaurant wäscht, schält und schneidet er das Gemüse.“</span> 解析：鱼是 Chef 做的（„Der Chef bereitet den Fisch zu.“），甜点是 Kollegin Paula 做的。官方 Lösungen 11.3 同此。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Wie findet er seinen Beruf? 他觉得自己的职业怎么样？</div>
+          <div class="opts"><button data-val="a">Er mag seine Arbeit – Kochen macht viel Spaß.</button><button data-val="b">Er findet sie langweilig.</button><button data-val="c">Er sucht einen neuen Beruf.</button><button data-val="d">Er mag sie nicht und ist nie zufrieden.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Er mag seine Arbeit – Kochen macht viel Spaß。</b><span class="basis">原文依据：„Max mag seine Arbeit. Er sagt: „Kochen ist mein Beruf, aber auch mein Hobby.““</span> 解析：他只是抱怨 Arbeitszeiten（工作时间），不是不喜欢这份工作。官方 Lösungen 11.4：Er mag seinen Beruf. Kochen macht viel Spaß.</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. Wann arbeitet er? 他什么时候工作？</div>
+          <div class="opts"><button data-val="a">von 6 bis 15 Uhr oder von 13 bis 22 Uhr</button><button data-val="b">von 9 bis 17 Uhr</button><button data-val="c">nur am Wochenende</button><button data-val="d">nur abends</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：von 6 bis 15 Uhr oder von 13 bis 22 Uhr。</b><span class="basis">原文依据：„Ich arbeite normalerweise von 6 bis 15 Uhr oder von 13 bis 22 Uhr. Am Wochenende arbeite ich abends oft noch länger.“</span> 解析：官方 Lösungen 11.5 同此。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">6. Wer macht das Dessert? 谁做甜点？</div>
+          <div class="opts"><button data-val="a">Paula, eine Kollegin</button><button data-val="b">der Chef</button><button data-val="c">Max Schmidt</button><button data-val="d">die Gäste</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Paula, eine Kollegin。</b><span class="basis">原文依据：„Paula, eine Kollegin, macht das Dessert.“</span> 解析：分工很清楚：Max 洗切蔬菜，Chef 做鱼，Paula 做甜点。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">7. Was gibt es jeden Tag im Restaurant? 餐厅每天有什么？</div>
+          <div class="opts"><button data-val="a">ein anderes Fischgericht</button><button data-val="b">ein Stück Schokolade</button><button data-val="c">einen Döner oder eine Pizza</button><button data-val="d">Müsli mit Milch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：ein anderes Fischgericht。</b><span class="basis">原文依据：„Da gibt es jeden Tag ein anderes Fischgericht: Fische frisch aus dem Bodensee.“</span> 解析：餐厅就在博登湖边，主打湖里的鲜鱼。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">课本策略框（原样）· W-Fragen helfen</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>Wichtige Informationen in Texten verstehen</b>（理解文章中的重要信息）：W-Fragen helfen: <b>Wer? Was? Wann? Wo? Wie?</b>——先看问题里的 W 词，再回原文找对应的信息句，这是本篇的阅读策略。<br>
+        短文来自课本的栏目 <b>„Berufswahl leicht gemacht – von A–Z“</b>（职业选择 A–Z），栏目里的职业是：Bäcker | Hotelfachfrau | <b>Koch</b> | Kellner | Landwirt，本篇选中的是 Koch。</p>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th>德语</th><th>词性</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">der Koch, Köche</td><td>名词（阳性）</td><td>厨师</td><td>arbeitet seit zwei Jahren als Koch</td></tr>
+          <tr><td class="de">der Chef, -s</td><td>名词（阳性）</td><td>主厨、上司</td><td>Der Chef bereitet den Fisch zu.</td></tr>
+          <tr><td class="de">das Gemüse</td><td>名词（中性）</td><td>蔬菜</td><td>wäscht, schält und schneidet er das Gemüse</td></tr>
+          <tr><td class="de">das Gericht, -e</td><td>名词（中性）</td><td>菜肴</td><td>ein anderes Fischgericht</td></tr>
+          <tr><td class="de">der Gast, Gäste</td><td>名词（阳性）</td><td>客人</td><td>Oft haben wir viele Gäste.</td></tr>
+          <tr><td class="de">die Arbeitszeit, -en</td><td>名词（阴性）</td><td>工作时间</td><td>die Arbeitszeiten sind nicht toll</td></tr>
+          <tr><td class="de">stressig</td><td>形容词</td><td>压力大的</td><td>Das ist dann echt stressig!</td></tr>
+          <tr><td class="de">kreativ</td><td>形容词</td><td>有创造性的</td><td>Kochen ist auch sehr kreativ.</td></tr>
+        </table>
+        <p style="line-height:1.95"><b>核心句式：</b>Er arbeitet als Koch in …（他在……当厨师。）/ Er kauft … auf dem Markt.（他在市场买……）/ Kochen ist mein Beruf, aber auch mein Hobby.（做饭是我的职业，也是我的爱好。）/ Ich arbeite normalerweise von … bis … Uhr.（我通常从……点工作到……点。）</p>
+      </div>
+    </article>
+
+
+    <!-- Wörter lernen · S. 74 -->
+    <article class="card" id="woerter">
+      <span class="badge">课本 S. 74 · 练习 10</span>
+      <h3 class="ctitle">Wörter lernen · 学习单词（思维导图）</h3>
+      <p class="csub">Eine Mindmap. Arbeiten Sie in Gruppen und machen Sie Plakate.（思维导图。请分组合作，制作海报。）课本的导图以 <b>Essen und Trinken</b>（吃和喝）为中心，向四周分出四支，每支已印一个例子词：</p>
+      <p class="otext" style="line-height:2.1">
+        <b>Lebensmittel</b>（食品）→ das Brot<br>
+        <b>Getränke</b>（饮料）→ das Wasser<br>
+        <b>Geschäfte</b>（商店）→ die Bäckerei<br>
+        <b>Mahlzeiten</b>（餐食）→ das Frühstück<br>
+        <span style="color:var(--sub)">中心：Essen und Trinken —— 把本章的词按这四类挂到自己的导图上，就是课本推荐的记词方法。</span>
+      </p>
+      <button class="detail-toggle">练习 10b/10c 课本例子（原样）· Wortpaare und Wortgruppen</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本 10b：</b>Welche Wörter stehen oft zusammen? Ergänzen Sie. Finden Sie eigene Paare zum Thema „Essen“.（哪些词经常一起出现？请补全。再找几组你自己的„吃“主题词对。）课本已印的例子：<i>das Brot und die Brötchen</i>；待补：der Kaffee und … / Obst und … / Essen und …<br>
+        <b>课本 10c：</b>Was passt für Sie zusammen? Bilden Sie Wortgruppen.（哪些词对您来说是一组？请组词群。）课本已印的例子：<i>der Morgen – der Abend / die Arbeit – der Beruf – das Hobby</i>；词池：der Abend | alt | die Arbeit | der Beruf | bitte | danke | essen | der Film | die Frau | hallo | Herr | das Hobby | das Kino | links | Montag | der Morgen | neu | rechts | Sonntag | trinken | tschüs | die Woche | das Wochenende。<br>
+        <b>课本小贴士 „Wörter lernen“：</b>Lernen Sie Wörter mit vielen Methoden: in thematischen Gruppen/Mindmaps – in Paaren – Sammeln Sie Wörter, die oft zusammenpassen.（用多种方法记单词：按主题分组/思维导图、成对记、收集常搭配的词。）</p>
+      </div>
+    </article>
+  </section>
+
+
+  <!-- kurz und klar · S. 77 -->
+  <section class="sec" id="kuk">
+    <div class="sec-head"><div class="sec-ico">📘</div><h2>kurz und klar · 重点句式与语法总结 <span>（课本 S. 77）</span></h2></div>
+    <article class="card">
+      <p class="csub">本章的 Redemittel（交际句式）与 Grammatik（语法）总结页。🔊 可逐句点读（合成 Katja / Conrad）。</p>
+      <h4 class="kukh">Redemittel · 交际句式</h4>
+      <p class="otext"><b>Ein Gespräch beim Einkaufen führen</b>（购物时对话）<br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bitte? Was möchten Sie?<span class="zh">请问？您想要什么？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sonst noch etwas?<span class="zh">还要别的吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ist das alles?<span class="zh">就这些了吗？</span></span><span class="sent">Guten Tag.<span class="zh">您好。</span></span><span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Können Sie wechseln?<span class="zh">您能换一下零钱吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dort rechts.<span class="zh">在右边那边。（原页还有 links / geradeaus 两个变体）</span></span><span class="sent">Ja, das ist alles.<span class="zh">是的，就这些。</span></span><span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja, Moment.<span class="zh">好的，稍等。</span></span></p>      <p class="otext"><b>Ein Gespräch über Essen führen</b>（谈论饮食）<br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Guten Appetit!<span class="zh">祝您用餐愉快！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Danke, gleichfalls!<span class="zh">谢谢，您也一样！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Nein, danke. Ich bin satt.<span class="zh">不用了，谢谢。我吃饱了。</span></span></p>      <p class="otext"><b>Vorlieben ausdrücken</b>（表达喜好）<br>
+        <span class="sent">Ich mag am liebsten … / Ich esse am liebsten …<span class="zh">我最喜欢…… / 我最爱吃……（句式框架，课本原样）</span></span><span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja, sehr gern.<span class="zh">好的，非常乐意。（原页还有 Nein, nicht so gern. 这个变体）</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Lina isst morgens Müsli.<span class="zh">Lina 早上吃麦片。</span></span></p>      <p class="otext"><b>Über Essen sprechen</b>（谈论食物）<br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Morgens isst Lina Müsli.<span class="zh">早上 Lina 吃麦片。（时间状语提前，动词仍在第二位）</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir brauchen eine Gurke.<span class="zh">我们需要一根黄瓜。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir haben keinen Käse.<span class="zh">我们没有奶酪了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir machen einen Salat.<span class="zh">我们做一份沙拉。</span></span></p>
+      <h4 class="kukh">Grammatik · 语法</h4>
+      <button class="detail-toggle">unregelmäßige Verben：essen / mögen / möchten（课本原样）</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th></th><th>essen</th><th>mögen</th><th>möchten</th></tr>
+          <tr><td class="de">ich</td><td>esse</td><td>mag</td><td>möchte</td></tr>
+          <tr><td class="de">du</td><td>isst</td><td>magst</td><td>möchtest</td></tr>
+          <tr><td class="de">er/es/sie</td><td>isst</td><td>mag</td><td>möchte</td></tr>
+          <tr><td class="de">wir</td><td>essen</td><td>mögen</td><td>möchten</td></tr>
+          <tr><td class="de">ihr</td><td>esst</td><td>mögt</td><td>möchtet</td></tr>
+          <tr><td class="de">sie/Sie</td><td>essen</td><td>mögen</td><td>möchten</td></tr>
+        </table>
+        <p style="line-height:1.95">记住：<b>essen</b> 在 du / er 形式里 e 变 i（du isst, er isst）；<b>mögen</b> 的 ich 和 er 形式一样（ich mag, er mag）；<b>möchten</b> 表„想要“，是点餐、购物的万能词。</p>
+      </div>
+      <button class="detail-toggle">Artikel im Nominativ und Akkusativ（课本原样）· 冠词主格与宾格</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th></th><th>bestimmt</th><th>unbestimmt</th><th>negativ</th></tr>
+          <tr><td class="de">Nominativ（主格）</td><td>der / das / die / die</td><td>ein / ein / eine / –</td><td>kein / kein / keine / keine</td></tr>
+          <tr><td class="de">Akkusativ（宾格）</td><td>den / das / die / die</td><td>einen / ein / eine / –</td><td>keinen / kein / keine / keine</td></tr>
+        </table>
+        <p style="line-height:1.95">只有<b>阳性</b>（der）的冠词在宾格里变：der→den、ein→einen、kein→keinen；中性、阴性、复数都不变。宾格用在„买 / 吃 / 想要 / 有“等动词后面的东西上：Ich kaufe <b>den</b> Käse.</p>
+      </div>
+      <button class="detail-toggle">Positionen im Satz（课本原样）· 句中位置</button>
+      <div class="detail">
+        <p style="line-height:1.95">Lina <b>isst</b> morgens Müsli.（Lina 早上吃麦片。）<br>Morgens <b>isst</b> Lina Müsli.（早上，Lina 吃麦片。）<br>
+        动词永远占第二位：时间状语 morgens 提前到第一位时，主语 Lina 退到动词后面。</p>
+      </div>
+      <button class="detail-toggle">Verben mit Akkusativ（课本原样）· 带宾格的动词</button>
+      <div class="detail">
+        <p style="line-height:1.95"><span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir kochen keine Suppe.<span class="zh">我们不做汤。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir essen das Fleisch.<span class="zh">我们吃肉。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir kaufen die Getränke.<span class="zh">我们买饮料。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir nehmen den Schinken.<span class="zh">我们要火腿。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir mögen Schokolade.<span class="zh">我们喜欢巧克力。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir möchten ein Würstchen.<span class="zh">我们想要一根香肠。</span></span></p>
+        <p style="line-height:1.95">这组动词后面跟的东西都要用宾格：kaufen（买）、essen（吃）、trinken（喝）、mögen（喜欢）、möchten（想要）、brauchen（需要）、haben（有）、nehmen（拿、点）、machen（做）。课本原表里„haben“的句子是 Wir haben heute keine Zeit.（我们今天没时间。）</p>
+      </div>
+    </article>
+  </section>
+
+
+  <!-- ================= Hören ================= -->
+  <section class="sec" id="hoeren">
+    <div class="sec-head"><div class="sec-ico">🎧</div><h2>Hören <span>听力（原版录音 · 6 组 / 19 轨）</span></h2></div>
+
+
+    <!-- Hören 2a -->
+    <article class="card" id="hoeren2a">
+      <span class="badge">课本 S. 70 · 练习 2a/2b/2c · 原版 1.41–1.44</span>
+      <h3 class="ctitle">In welchen Geschäften sind die Personen? · 这些人在哪些商店里？</h3>
+      <p class="csub">Hören Sie vier Gespräche. In welchen Geschäften sind die Personen? Ordnen Sie zu.（请听四段对话。这些人在哪些商店里？请配对。）先看四张店图，再听录音把对话 1–4 配到商店上；2b 是听写听到的食品词，2c 是按录音标性别（阳/阴/中）。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s68-baeckerei.jpg" alt="课本图片 · die Bäckerei"><figcaption>图 A · die Bäckerei 面包房</figcaption></figure>
+        <figure><img src="assets/kb-s68-markt.jpg" alt="课本图片 · der Markt"><figcaption>图 B · der Markt 市场</figcaption></figure>
+        <figure><img src="assets/kb-s68-metzgerei.jpg" alt="课本图片 · die Metzgerei"><figcaption>图 C · die Metzgerei 肉铺</figcaption></figure>
+        <figure><img src="assets/kb-s68-supermarkt.jpg" alt="课本图片 · der Supermarkt"><figcaption>图 D · der Supermarkt 超市</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 68 练习 1a 的四种商店（图序 A–D 为本页编排）。</p>
+      <p class="otext"><span class="who">1.41 · Gespräch 1</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-1_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext"><span class="who">1.42 · Gespräch 2</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-2_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext"><span class="who">1.43 · Gespräch 3</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-3_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext"><span class="who">1.44 · Gespräch 4</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-4_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 2a 互动版 · Ordnen Sie die Gespräche den Geschäften zu. 把对话配给商店。</div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">1. Gespräch 1: In welchem Geschäft? 第 1 段对话在哪家店？</div>
+          <div class="opts"><button data-val="a">in der Bäckerei</button><button data-val="b">auf dem Markt</button><button data-val="c">in der Metzgerei</button><button data-val="d">im Supermarkt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：in der Metzgerei（肉铺）。</b><span class="basis">录音依据：„Ich hätte gern 200 Gramm Salami. Und 300 Gramm Schinken, bitte.“——按克称卖 Salami 和 Schinken，是肉铺柜台。官方 Lösungen 2a：die Metzgerei: Gespräch 1。</span></div>
+        </div>
+        <div class="qitem" data-answer="d">
+          <div class="qstem">2. Gespräch 2: In welchem Geschäft? 第 2 段对话在哪家店？</div>
+          <div class="opts"><button data-val="a">in der Bäckerei</button><button data-val="b">auf dem Markt</button><button data-val="c">in der Metzgerei</button><button data-val="d">im Supermarkt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im Supermarkt（超市）。</b><span class="basis">录音依据：„Ich suche Marmelade. – Marmelade? Da vorne links, bei der Butter.“——在店里找货架位置，是超市。官方 Lösungen 2a：der Supermarkt: Gespräch 2。</span></div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Gespräch 3: In welchem Geschäft? 第 3 段对话在哪家店？</div>
+          <div class="opts"><button data-val="a">in der Bäckerei</button><button data-val="b">auf dem Markt</button><button data-val="c">in der Metzgerei</button><button data-val="d">im Supermarkt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：in der Bäckerei（面包房）。</b><span class="basis">录音依据：„Ich hätte gern ein Vollkornbrot und fünf Brötchen. … Ja, ich möchte noch ein Croissant.“——买全麦面包、小面包和羊角包，是面包房。官方 Lösungen 2a：die Bäckerei: Gespräch 3。</span></div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">4. Gespräch 4: In welchem Geschäft? 第 4 段对话在哪家店？</div>
+          <div class="opts"><button data-val="a">in der Bäckerei</button><button data-val="b">auf dem Markt</button><button data-val="c">in der Metzgerei</button><button data-val="d">im Supermarkt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：auf dem Markt（市场）。</b><span class="basis">录音依据：„Wie viel kosten die Tomaten? … Und ich nehme noch ein Kilo Kartoffeln und ein Kilo Zwiebeln.“——露天摊位问价买菜，是市场。官方 Lösungen 2a：der Markt: Gespräch 4。</span></div>
+        </div>
+      </div>
+      <button class="detail-toggle">听力原文（1.41–1.44）· 点击查看</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>1（1.41 · Metzgerei）：</b>■ Guten Tag. Was darf es sein? ○ Ich hätte gern 200 Gramm Salami. Und 300 Gramm Schinken, bitte. ■ Ist das alles? ○ Ja, danke. ■ Das macht dann 5 Euro 75, bitte. ○ Hier, bitte. ■ Vielen Dank. Auf Wiedersehen.<br>
+        <span class="zh">■ 您好。您要点什么？○ 我想要 200 克萨拉米肠。再来 300 克火腿，谢谢。■ 就这些吗？○ 是的，谢谢。■ 一共 5 欧元 75 分。○ 给您。■ 非常感谢。再见。</span></p>
+        <p style="line-height:1.95"><b>2（1.42 · Supermarkt）：</b>○ Entschuldigung, ich suche Marmelade. ■ Marmelade? Da vorne links, bei der Butter. ○ Ah ja. Vielen Dank.<br>
+        <span class="zh">○ 打扰一下，我找果酱。■ 果酱？在前面左边，黄油旁边。○ 啊好的。非常感谢。</span></p>
+        <p style="line-height:1.95"><b>3（1.43 · Bäckerei）：</b>■ Guten Tag. ○ Guten Tag. Ich hätte gern ein Vollkornbrot und fünf Brötchen. ■ Möchten Sie noch etwas? ○ Ja, ich möchte noch ein Croissant. ■ Ist das alles? ○ Ja, das ist alles. ■ Das macht 4 Euro 80, bitte.<br>
+        <span class="zh">■ 您好。○ 您好。我想要一个全麦面包和五个小面包。■ 您还要别的吗？○ 是的，我还要一个羊角面包。■ 就这些吗？○ 是的，就这些。■ 一共 4 欧元 80 分。</span></p>
+        <p style="line-height:1.95"><b>4（1.44 · Markt）：</b>■ Hallo, was möchten Sie? ○ Wie viel kosten die Tomaten? ■ 2 Euro 49 das Kilo. ○ Ich nehme ein Kilo. Und ich nehme noch ein Kilo Kartoffeln und ein Kilo Zwiebeln. ■ Möchten Sie noch etwas? ○ Nein, danke, das ist alles. ■ Das macht 4 Euro 98.<br>
+        <span class="zh">■ 您好，您想要什么？○ 西红柿多少钱？■ 每公斤 2 欧元 49 分。○ 我要一公斤。再来一公斤土豆和一公斤洋葱。■ 您还要别的吗？○ 不了，谢谢，就这些。■ 一共 4 欧元 98 分。</span></p>
+      </div>
+      <button class="detail-toggle">练习 2b/2c 答案 · gehörte Wörter und Genus</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>2b</b> Was hören Sie noch? Kreuzen Sie an.（您还听到了什么？请勾选。）官方答案——录音里真正出现的食品词共 9 个：<b>die Wurst · der Schinken · die Marmelade · der Käse · das Brot · das Brötchen · die Kartoffel · die Banane · der Apfel</b>（分别藏在四段对话里，Käse 和 Banane/Apfel 出现在找果酱时的顺带提及处）。<br>
+        <b>2c</b> Ordnen Sie die Wörter aus b zu: Maskulin, Feminin oder Neutrum?（把 b 的词按性别分类。）这一步就是把上面 9 个词的冠词背下来：阳性 der Schinken / der Käse / der Apfel；阴性 die Wurst / die Marmelade / die Kartoffel / die Banane；中性 das Brot / das Brötchen。</p>
+      </div>
+    </article>
+
+
+    <!-- Hören 3b -->
+    <article class="card" id="hoeren3b">
+      <span class="badge">课本 S. 70–71 · 练习 3b · 原版 1.45</span>
+      <h3 class="ctitle">Einkaufen für die Party · 为聚会采购</h3>
+      <p class="csub">Mario, Elena, Katrin und Lukas planen eine Party. Hören Sie das Gespräch aus 3a noch einmal und ergänzen Sie den Einkaufszettel.（Mario、Elena、Katrin 和 Lukas 在计划一场聚会。请再听一遍 3a 的对话，补全购物清单。）这就是 Lesen 01 里那段对话的原版录音——先精读，再对照清单听。</p>
+      <p class="otext"><span class="who">1.45 · Gespräch: Einkaufen für die Party</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-5_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+
+      <button class="detail-toggle">听力原文（1.45）· 点击查看</button>
+      <div class="detail">
+        <p style="line-height:1.95">○ Hallo, Elena. ■ Hallo, Mario. ○ So, die Party ist am Samstag. Wir brauchen noch viele Sachen. ■ Stimmt. Wir haben nichts zu essen im Kühlschrank. ○ Wir brauchen Käse. ■ Und Öl für den Salat. Und Getränke brauchen wir auch. ○ Ja, stimmt. Ich kaufe die Sachen im Supermarkt. ■ Gut. Und ich brauche Eier, Tomaten und eine Gurke. Ich kaufe die Sachen auf dem Markt. ○ Was ist mit Katrin und Lukas? ■ Die kaufen Fleisch und Würstchen. Sie gehen in die Metzgerei. ○ Und Brot brauchen wir auch. ■ Stimmt. Das kaufe ich in der Bäckerei. ○ Super, dann haben wir alles.<br>
+        <span class="zh">○ 你好，Elena。■ 你好，Mario。○ 好，聚会是周六。我们还需要很多东西。■ 没错。冰箱里什么吃的都没有。○ 我们需要奶酪。■ 还需要做沙拉的油。饮料也需要。○ 对，没错。这些东西我去超市买。■ 好。我需要鸡蛋、西红柿和一根黄瓜。这些我去市场买。○ Katrin 和 Lukas 呢？■ 他们买肉和香肠。他们去肉铺。○ 我们还需要面包。■ 没错。这个我去面包房买。○ 太好了，那我们就齐了。</span></p>
+      </div>
+      <button class="detail-toggle">练习 3b 购物清单 + 3c 答案 · Einkaufszettel</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th>Wer?</th><th>kauft …</th><th>wo?</th></tr>
+          <tr><td class="de">Mario</td><td>Käse, Öl, Getränke</td><td>im Supermarkt</td></tr>
+          <tr><td class="de">Elena</td><td>Eier, Tomaten, Gurke, Brot</td><td>auf dem Markt / in der Bäckerei</td></tr>
+          <tr><td class="de">Katrin und Lukas</td><td>Fleisch, Würstchen</td><td>in der Metzgerei</td></tr>
+        </table>
+        <p style="line-height:1.95"><b>3c</b> Was möchten Sie jetzt machen?（您现在想做什么？）官方答案：<b>im Café Amadeus (einen) Kaffee trinken</b>（去 Amadeus 咖啡馆喝咖啡）——这是 3a 选项里带咖啡馆照片的那一项。</p>
+      </div>
+    </article>
+
+
+    <!-- Hören 5 · Aussprache -->
+    <article class="card" id="hoeren5">
+      <span class="badge">课本 S. 72 · 练习 5a/5b · 原版 1.46–1.47</span>
+      <h3 class="ctitle">Aussprache: Umlaut ü · 发音：变元音 ü</h3>
+      <p class="csub">Hören Sie und sprechen Sie nach.（请听并跟读。）本节练 ü 的发音：先听单词表，再听四句带 ü 的句子，找出每句里的 ü 词。</p>
+      <p class="otext"><span class="who">1.46 · 5a Wörter mit ü</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-6_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext"><span class="who">1.47 · 5b Sätze mit ü-Wörtern</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-7_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+
+      <button class="detail-toggle">5a 单词表（课本原样）· 点击查看</button>
+      <div class="detail">
+        <p style="line-height:1.95">der <b>Zucker</b> · die <b>Würstchen</b> · die <b>Brühe</b> · die <b>Tür</b> · <b>süß</b> · die <b>Küche</b> · die <b>Nüsse</b> · die <b>Früchte</b><br>
+        <span class="zh">糖 · 小香肠 · 清汤 · 门 · 甜的 · 厨房 · 坚果 · 水果（复数）。跟读要点：ü 嘴唇要撅圆，像吹口哨一样发 „i“ 的音。</span></p>
+      </div>
+      <button class="detail-toggle">5b 答案 · In welchen Wörtern hören Sie ein ü?</button>
+      <div class="detail">
+        <p style="line-height:1.95">官方答案（每句里的 ü 词）：1. Die <b>Köchin</b> begrüßt die <b>Gäste</b>.（厨师（女）向客人们问好。）2. Ich <b>höre</b> nichts.（我什么也听不见。）3. Viel <b>Glück</b>!（祝好运！）4. Die <b>Züge</b> aus dem <b>Wörterbuch</b> kommen an der <b>Universität</b> an.（按词典的火车……此句为练习句，原文如此。）<br>
+        <span class="zh">带 ü 的词共 7 个：Köchin、Gäste、hören、Glück、Züge、Wörterbuch、Universität。</span></p>
+      </div>
+    </article>
+
+
+    <!-- Hören 6a -->
+    <article class="card" id="hoeren6a">
+      <span class="badge">课本 S. 71 · 练习 6a · 原版 1.48–1.52</span>
+      <h3 class="ctitle">Einkaufsgespräche · 购物对话配图</h3>
+      <p class="csub">Hören Sie fünf Gespräche. Welches Bild passt? Ordnen Sie zu.（请听五段对话。哪张图合适？请配对。）注意：课本图上的字母 A–E 不是对话顺序——对话 1 在图 D、对话 2 在图 E、对话 3 在图 B、对话 4 在图 C、对话 5 在图 A，听的时候别被图序带偏。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s71-bild-a.jpg" alt="课本图片 A · Kasse"><figcaption>Bild A · 在收银台结账</figcaption></figure>
+        <figure><img src="assets/kb-s71-bild-b.jpg" alt="课本图片 B · Wursttheke"><figcaption>Bild B · 香肠熟食柜台</figcaption></figure>
+        <figure><img src="assets/kb-s71-bild-c.jpg" alt="课本图片 C · Verkäuferin zeigt Ware"><figcaption>Bild C · 售货员指商品</figcaption></figure>
+        <figure><img src="assets/kb-s71-bild-d.jpg" alt="课本图片 D · Mann mit Geldschein"><figcaption>Bild D · 顾客拿着钞票</figcaption></figure>
+        <figure><img src="assets/kb-s71-bild-e.jpg" alt="课本图片 E · Getränkeregal"><figcaption>Bild E · 饮料货架</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 71 练习 6a 的五幅场景图，字母与课本印刷一致。</p>
+      <p class="otext"><span class="who">1.48 · Gespräch 1</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-8_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext"><span class="who">1.49 · Gespräch 2</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-9_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext"><span class="who">1.50 · Gespräch 3</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-10_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext"><span class="who">1.51 · Gespräch 4</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-11_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext"><span class="who">1.52 · Gespräch 5</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-12_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 6a 互动版 · Welches Bild passt? 哪张图合适？</div>
+        <div class="qitem" data-answer="d">
+          <div class="qstem">1. Gespräch 1 passt zu …? 第 1 段对话配哪张图？</div>
+          <div class="opts"><button data-val="a">Bild A</button><button data-val="b">Bild B</button><button data-val="c">Bild C</button><button data-val="d">Bild D</button><button data-val="e">Bild E</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild D。</b><span class="basis">录音依据：„Einen Orangensaft, bitte. – Das macht 1 Euro 50.“——顾客拿着钞票付 1.50 欧元，正是图 D。官方 Lösungen 6a：1D。</span></div>
+        </div>
+        <div class="qitem" data-answer="e">
+          <div class="qstem">2. Gespräch 2 passt zu …? 第 2 段对话配哪张图？</div>
+          <div class="opts"><button data-val="a">Bild A</button><button data-val="b">Bild B</button><button data-val="c">Bild C</button><button data-val="d">Bild D</button><button data-val="e">Bild E</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild E。</b><span class="basis">录音依据：„Ich suche Mineralwasser. – Dort hinten links.“——找矿泉水的位置，是饮料货架图 E。官方 Lösungen 6a：2E。</span></div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">3. Gespräch 3 passt zu …? 第 3 段对话配哪张图？</div>
+          <div class="opts"><button data-val="a">Bild A</button><button data-val="b">Bild B</button><button data-val="c">Bild C</button><button data-val="d">Bild D</button><button data-val="e">Bild E</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild B。</b><span class="basis">录音依据：„200 Gramm Käse, bitte. – Möchten Sie noch etwas? – Ja, Salami, bitte.“——按克买奶酪和萨拉米，是熟食柜台图 B。官方 Lösungen 6a：3B。</span></div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">4. Gespräch 4 passt zu …? 第 4 段对话配哪张图？</div>
+          <div class="opts"><button data-val="a">Bild A</button><button data-val="b">Bild B</button><button data-val="c">Bild C</button><button data-val="d">Bild D</button><button data-val="e">Bild E</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild C。</b><span class="basis">录音依据：„Entschuldigung, wo finde ich Eier? – Dort rechts, sehen Sie?“——售货员指方向说„那边右边“，正是图 C。官方 Lösungen 6a：4C。</span></div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. Gespräch 5 passt zu …? 第 5 段对话配哪张图？</div>
+          <div class="opts"><button data-val="a">Bild A</button><button data-val="b">Bild B</button><button data-val="c">Bild C</button><button data-val="d">Bild D</button><button data-val="e">Bild E</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild A。</b><span class="basis">录音依据：„Das macht 12 Euro 30. – Hier, bitte. – Vielen Dank. Auf Wiedersehen.“——在收银台结账告别，是图 A。官方 Lösungen 6a：5A。</span></div>
+        </div>
+      </div>
+      <button class="detail-toggle">听力原文（1.48–1.52）· 点击查看</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>1（1.48）：</b>■ Guten Tag, was darf es sein? ○ Einen Orangensaft, bitte. ■ Ist das alles? ○ Ja, das ist alles. ■ Das macht 1 Euro 50. <span class="zh">■ 您好，您要点什么？○ 一杯橙汁，谢谢。■ 就这些吗？○ 是的。■ 一共 1 欧元 50 分。</span><br>
+        <b>2（1.49）：</b>○ Entschuldigung, ich suche Mineralwasser. ■ Mineralwasser? Dort hinten links. ○ Ah, danke. <span class="zh">○ 打扰一下，我找矿泉水。■ 矿泉水？在后面左边。○ 啊，谢谢。</span><br>
+        <b>3（1.50）：</b>■ Was darf es sein? ○ 200 Gramm Käse, bitte. ■ Möchten Sie noch etwas? ○ Ja, Salami, bitte. ■ Wie viel? ○ Auch 200 Gramm. ■ Das macht dann 5 Euro 20. <span class="zh">■ 您要点什么？○ 200 克奶酪，谢谢。■ 还要别的吗？○ 要，再来萨拉米肠。■ 要多少？○ 也来 200 克。■ 一共 5 欧元 20 分。</span><br>
+        <b>4（1.51）：</b>○ Entschuldigung, wo finde ich Eier? ■ Eier? Dort rechts, sehen Sie? ○ Ah ja, danke. <span class="zh">○ 打扰一下，鸡蛋在哪儿？■ 鸡蛋？在那边右边，看见了吗？○ 啊对，谢谢。</span><br>
+        <b>5（1.52）：</b>■ Das macht 12 Euro 30. ○ Hier, bitte. ■ Vielen Dank. Auf Wiedersehen. ○ Auf Wiedersehen. <span class="zh">■ 一共 12 欧元 30 分。○ 给您。■ 非常感谢。再见。○ 再见。</span></p>
+      </div>
+      <button class="detail-toggle">课本短语框（原样）· Preise sprechen</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>Preise sprechen（说价格）：</b>1,50 € = ein Euro fünfzig · 0,89 € = neunundachtzig Cent · 12,30 € = zwölf Euro dreißig。<br>
+        <span class="zh">读价小贴士：欧元整数 + „Euro“ + 分数部分直接读数字；不足 1 欧元时只说 Cent。</span></p>
+      </div>
+    </article>
+
+
+    <!-- Hören 7a -->
+    <article class="card" id="hoeren7a">
+      <span class="badge">课本 S. 72 · 练习 7a/7b · 原版 1.53–1.56</span>
+      <h3 class="ctitle">Drei Gespräche, drei Fotos · 三段对话配三张照片</h3>
+      <p class="csub">Hören Sie drei Gespräche. Welches Foto passt zu welchem Gespräch? Ordnen Sie zu.（请听三段对话。哪张照片配哪段对话？请配对。）三张照片：A 在市场摊位、B 在面包房、C 在咖啡馆露台。第四轨 1.56 是 7b „Gut gesagt“ 的礼貌说法跟读。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s72-foto-a.jpg" alt="课本照片 A · Marktstand"><figcaption>Foto A · 市场摊位</figcaption></figure>
+        <figure><img src="assets/kb-s72-foto-b.jpg" alt="课本照片 B · Bäckerei"><figcaption>Foto B · 面包房</figcaption></figure>
+        <figure><img src="assets/kb-s72-foto-c.jpg" alt="课本照片 C · Café-Terrasse"><figcaption>Foto C · 咖啡馆露台</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 72 练习 7a 的三张照片，字母与课本一致。</p>
+      <p class="otext"><span class="who">1.53 · Gespräch 1</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-13_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext"><span class="who">1.54 · Gespräch 2</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-14_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext"><span class="who">1.55 · Gespräch 3</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-15_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext"><span class="who">1.56 · Gut gesagt (7b)</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-16_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 7a 互动版 · Welches Foto passt? 哪张照片合适？</div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">1. Gespräch 1 passt zu …? 第 1 段对话配哪张照片？</div>
+          <div class="opts"><button data-val="a">Foto A</button><button data-val="b">Foto B</button><button data-val="c">Foto C</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto B（面包房）。</b><span class="basis">录音依据：„Ich hätte gern drei Croissants und ein Brot.“——买羊角面包和面包，是面包房。官方 Lösungen 7a：1B。</span></div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Gespräch 2 passt zu …? 第 2 段对话配哪张照片？</div>
+          <div class="opts"><button data-val="a">Foto A</button><button data-val="b">Foto B</button><button data-val="c">Foto C</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto A（市场摊位）。</b><span class="basis">录音依据：„Die Äpfel sehen gut aus. Ich nehme ein Kilo.“——在摊位上按公斤买苹果，是市场。官方 Lösungen 7a：2A。</span></div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">3. Gespräch 3 passt zu …? 第 3 段对话配哪张照片？</div>
+          <div class="opts"><button data-val="a">Foto A</button><button data-val="b">Foto B</button><button data-val="c">Foto C</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto C（咖啡馆露台）。</b><span class="basis">录音依据：„Ich hätte gern einen Kaffee. – Und ich nehme einen Tee.“——坐下来点咖啡和茶，是咖啡馆。官方 Lösungen 7a：3C。</span></div>
+        </div>
+      </div>
+      <button class="detail-toggle">听力原文（1.53–1.55）+ Gut gesagt（1.56）· 点击查看</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>1（1.53）：</b>■ Guten Morgen. Was darf es sein? ○ Ich hätte gern drei Croissants und ein Brot. ■ Gern. Möchten Sie noch etwas? ○ Nein, danke. Das ist alles. <span class="zh">■ 早上好。您要点什么？○ 我想要三个羊角面包和一个面包。■ 好的。还要别的吗？○ 不了，谢谢。就这些。</span><br>
+        <b>2（1.54）：</b>■ Hallo! Was möchten Sie? ○ Die Äpfel sehen gut aus. Ich nehme ein Kilo. ■ Sehr gern. Noch etwas? ○ Nein, danke. <span class="zh">■ 您好！您想要什么？○ 这些苹果看着不错。我要一公斤。■ 好的。还要别的吗？○ 不了，谢谢。</span><br>
+        <b>3（1.55）：</b>■ Guten Tag. Was darf es sein? ○ Ich hätte gern einen Kaffee. ● Und ich nehme einen Tee, bitte. ■ Kommt sofort. <span class="zh">■ 您好。您要点什么？○ 我想要一杯咖啡。● 我来一杯茶，谢谢。■ 马上就来。</span><br>
+        <b>Gut gesagt（1.56 · 7b）：</b>礼貌说法跟读——„Ich hätte gern …“ 比 „Ich will …“ 礼貌得多；点东西时用 hätte gern / möchte / nehme，是本节的口语重点。</p>
+      </div>
+    </article>
+
+
+    <!-- Hören 8a -->
+    <article class="card" id="hoeren8a">
+      <span class="badge">课本 S. 72 · 练习 8a · 原版 1.57–1.59</span>
+      <h3 class="ctitle">Im Café · 在咖啡馆（填空听写）</h3>
+      <p class="csub">Hören Sie drei Gespräche im Café und ergänzen Sie die Sätze.（请听三段咖啡馆对话，补全句子。）这是课本原题的填空练习——先自己听着填，再展开答案核对。</p>
+      <p class="otext"><span class="who">1.57 · Gespräch 1</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-17_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext"><span class="who">1.58 · Gespräch 2</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-18_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext"><span class="who">1.59 · Gespräch 3</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_4-19_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+
+      <p class="otext" style="line-height:2.1"><b>课本原题（8a）：</b><br>
+        1. Ich möchte ein … <span style="color:var(--sub)">（听第 1 段，填饮品名）</span><br>
+        2. Ich nehme einen … <span style="color:var(--sub)">（听第 2 段，填饮品名）</span><br>
+        3. Ich hätte gern ein Stück … <span style="color:var(--sub)">（听第 3 段，填食品名）</span>
+      </p>
+      <button class="detail-toggle">练习 8a 答案 + 原文依据 · 点击查看</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>1. Steak</b>——录音依据（1.57）：„Ich möchte ein Steak, bitte.“<br>
+        <b>2. Orangensaft</b>——录音依据（1.58）：„Ich nehme einen Orangensaft.“<br>
+        <b>3. Schokolade</b>——录音依据（1.59）：„Ich hätte gern ein Stück Schokolade.“<br>
+        <span class="zh">官方 Lösungen 8a：1. Steak, 2. Orangensaft, 3. Schokolade，与录音逐字一致。</span></p>
+      </div>
+      <button class="detail-toggle">听力原文（1.57–1.59）· 点击查看</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>1（1.57）：</b>■ Guten Tag. Was darf es sein? ○ Ich möchte ein Steak, bitte. ■ Gern. Und zu trinken? ○ Ein Wasser, bitte. <span class="zh">■ 您好。您要点什么？○ 我想要一份牛排，谢谢。■ 好的。喝点什么？○ 一杯水，谢谢。</span><br>
+        <b>2（1.58）：</b>■ Hallo. Was möchten Sie? ○ Ich nehme einen Orangensaft. ■ Kommt sofort. <span class="zh">■ 您好。您想要什么？○ 我来一杯橙汁。■ 马上就来。</span><br>
+        <b>3（1.59）：</b>■ Was darf es sein? ○ Ich hätte gern ein Stück Schokolade. ■ Sehr gern. <span class="zh">■ 您要点什么？○ 我想要一块巧克力。■ 好的。</span></p>
+      </div>
+      <button class="detail-toggle">语法小框 · möchten 变位（本节三句的骨架）</button>
+      <div class="detail">
+        <p style="line-height:1.95">ich <b>möchte</b> · du <b>möchtest</b> · er/es/sie <b>möchte</b> · wir <b>möchten</b> · ihr <b>möchtet</b> · sie/Sie <b>möchten</b>。<br>
+        三种点单说法可以互换：Ich <b>möchte</b> einen Kaffee. / Ich <b>hätte gern</b> einen Kaffee. / Ich <b>nehme</b> einen Kaffee.——注意后面的东西要用宾格（einen）。</p>
+      </div>
+    </article>
+  </section>
+
+
+  <div class="endnote">
+    📌 本章未收录：课本 S. 76 的 Netzwerk-WG 板块（练习 12–13，hören und sehen 视频练习）按精讲规范不收录；S. 78 起的 Kapitelwortschatz（章节词汇表）不在 Lesen &amp; Hören 精讲范围内。
+  </div>
+  <div class="end-card">🎉 Kapitel 4 „Guten Appetit!“ 完成！本章你学会了：四种商店与食品词汇、购物对话（Ich hätte gern …）、宾格冠词（den / einen / keinen）、essen / mögen / möchten 的变位、谈论一日三餐与喜好。</div>
+  <div class="end-next">下一章（Kapitel 5 „Alltag und Familie“）</div>
+  <footer>Netzwerk neu A1 · 第 4 章 Lesen &amp; Hören 精讲 · Margitta专研</footer>
+</div>
+
+<script>
+// 逐句点译
+document.querySelectorAll('.sent').forEach(function(s){
+  s.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('.sentplay')) return;
+    s.classList.toggle('open');
+  });
+});
+// 阅读朗读按钮（单音频管理）
+var curAudio = null, curBtn = null;
+function resetPlayBtn(btn){
+  btn.classList.remove('playing');
+  btn.querySelector('.tri').textContent = '▶';
+}
+document.querySelectorAll('.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var src = btn.getAttribute('data-src');
+    if (curBtn === btn && curAudio){
+      if (curAudio.paused){ curAudio.play(); btn.classList.add('playing'); btn.querySelector('.tri').textContent = '❚❚'; }
+      else { curAudio.pause(); resetPlayBtn(btn); }
+      return;
+    }
+    if (curAudio){ curAudio.pause(); }
+    if (curBtn){ resetPlayBtn(curBtn); }
+    curAudio = new Audio(src);
+    curBtn = btn;
+    btn.classList.add('playing');
+    btn.querySelector('.tri').textContent = '❚❚';
+    curAudio.addEventListener('ended', function(){ resetPlayBtn(btn); curAudio = null; curBtn = null; });
+    curAudio.play();
+  });
+});
+// 原版音频变速（仍为原版录音）
+document.querySelectorAll('.rate-row').forEach(function(row){
+  var card = row.closest('.card');
+  var audio = card ? card.querySelector('audio.orig') : null;
+  if (!audio) return;
+  // 同一卡有两条音频时（1.3/1.4），rate-row 紧跟其前一条音频
+  var prev = row.previousElementSibling;
+  if (prev && prev.tagName === 'AUDIO') audio = prev;
+  row.querySelectorAll('.rate-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      audio.playbackRate = parseFloat(b.getAttribute('data-rate'));
+      row.querySelectorAll('.rate-btn').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+    });
+  });
+});
+// 单选互动题：即时判对错
+document.querySelectorAll('.qitem').forEach(function(item){
+  var answer = item.getAttribute('data-answer');
+  var opts = item.querySelectorAll('.opts button');
+  var fb = item.querySelector('.feedback');
+  var an = item.querySelector('.analysis');
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (item.classList.contains('done')) return;
+      item.classList.add('done');
+      var val = btn.getAttribute('data-val');
+      opts.forEach(function(b){
+        b.disabled = true;
+        if (b.getAttribute('data-val') === answer) b.classList.add('right');
+      });
+      if (val === answer){
+        fb.textContent = '✓ 回答正确！';
+        fb.className = 'feedback ok';
+      } else {
+        btn.classList.add('wrong');
+        fb.textContent = '✗ 不对，看看下面的解析。';
+        fb.className = 'feedback no';
+      }
+      if (an) an.classList.add('open');
+    });
+  });
+});
+// 多选题检查（练习 8b）
+document.querySelectorAll('.qmulti').forEach(function(q){
+  var correct = q.getAttribute('data-correct').split(',');
+  var btn = q.querySelector('.check-btn');
+  var score = q.querySelector('.score');
+  var an = q.querySelector('.analysis');
+  btn.addEventListener('click', function(){
+    var got = 0, total = correct.length;
+    q.querySelectorAll('.mlist li').forEach(function(li){
+      var cb = li.querySelector('input[type=checkbox]');
+      var should = correct.indexOf(cb.value) >= 0;
+      li.classList.remove('right','wrong','missed');
+      if (cb.checked && should){ li.classList.add('right'); got++; }
+      else if (cb.checked && !should){ li.classList.add('wrong'); }
+      else if (!cb.checked && should){ li.classList.add('missed'); }
+    });
+    score.textContent = '答对 ' + got + ' / ' + total + ' 句（绿色 = 选对，黄色 = 漏选，红色 = 多选）';
+    score.classList.add('show');
+    if (an) an.classList.add('open');
+  });
+});
+
+// 逐句点读（句首 🔊 小喇叭；与整篇播放器互斥，点按钮不触发翻译展开）
+var sentAudio = null, sentBtn = null;
+function resetSentBtn(){ if (sentBtn){ sentBtn.classList.remove('playing'); sentBtn = null; } }
+document.querySelectorAll('.sentplay').forEach(function(b){
+  b.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (typeof curAudio !== 'undefined' && curAudio){ curAudio.pause(); if (curBtn) resetPlayBtn(curBtn); curAudio = null; curBtn = null; }
+    if (sentBtn === b && sentAudio){
+      if (sentAudio.paused){ sentAudio.play(); b.classList.add('playing'); }
+      else { sentAudio.pause(); b.classList.remove('playing'); }
+      return;
+    }
+    if (sentAudio){ sentAudio.pause(); }
+    resetSentBtn();
+    sentAudio = new Audio(b.getAttribute('data-src'));
+    sentBtn = b;
+    b.classList.add('playing');
+    sentAudio.addEventListener('ended', function(){ b.classList.remove('playing'); if (sentBtn === b){ sentAudio = null; sentBtn = null; } });
+    sentAudio.play();
+  });
+});
+// 「看答案与解析」入口：未作答也可点开（默认全部隐藏）
+document.querySelectorAll('.qitem, .qmulti').forEach(function(item){
+  var an = item.querySelector('.analysis');
+  if (!an) return;
+  var rb = document.createElement('button');
+  rb.className = 'reveal-btn';
+  rb.type = 'button';
+  rb.textContent = '👀 看答案与解析';
+  rb.addEventListener('click', function(){
+    an.classList.toggle('open');
+    if (item.classList.contains('qitem') && an.classList.contains('open')){
+      var ans = item.getAttribute('data-answer');
+      item.querySelectorAll('.opts button').forEach(function(b){
+        if (b.getAttribute('data-val') === ans) b.classList.add('right');
+      });
+    }
+  });
+  an.parentNode.insertBefore(rb, an);
+});
+// 展开 / 收起
+document.querySelectorAll('.detail-toggle').forEach(function(t){
+  t.addEventListener('click', function(){
+    var d = t.nextElementSibling;
+    if (d && d.classList.contains('detail')) d.classList.toggle('open');
+  });
+});
+// 模块导航
+var navBtns = document.querySelectorAll('#modnav button');
+navBtns.forEach(function(b){
+  b.addEventListener('click', function(){
+    navBtns.forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on');
+    var el = document.getElementById(b.getAttribute('data-go'));
+    if (el) el.scrollIntoView({behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
