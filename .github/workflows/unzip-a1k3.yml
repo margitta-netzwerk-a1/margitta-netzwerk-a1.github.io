@@ -1,0 +1,31 @@
+name: Unzip A1 Kapitel 3
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Unzip Kapitel 3 parts
+        run: |
+          ls -lh a1k3-part1.zip a1k3-part2.zip
+          unzip -o a1k3-part1.zip
+          unzip -o a1k3-part2.zip
+          rm a1k3-part1.zip a1k3-part2.zip
+          find netzwerk-a1-kapitel3 -type f | wc -l
+          ls netzwerk-a1-kapitel3
+      - name: Commit unpacked files
+        run: |
+          git config user.name "margitta-netzwerk-a1"
+          git config user.email "margitta-netzwerk-a1@users.noreply.github.com"
+          git add netzwerk-a1-kapitel3
+          git add -A
+          git status --short
+          git commit -m "Add Netzwerk neu A1 Kapitel 3" || echo "Nothing to commit"
+          git push
