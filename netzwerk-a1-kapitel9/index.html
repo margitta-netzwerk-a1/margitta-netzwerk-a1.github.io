@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netzwerk neu A1 · Kapitel 9 „Meine Wohnung“ · Lesen &amp; Hören 精讲</title>
+<style>
+:root{
+  --red:#DB2753; --red-d:#B81B41; --red-dd:#96122F; --red-deep:#74091F;
+  --teal:#1FA8A0; --orange:#F7941E; --orange-d:#E07B00; --yellow:#FFD98A;
+  --bg:#FDEEEC; --card:#FFFDF6; --ink:#2B2416; --sub:#6E6250; --line:#EFC9C2;
+  --cream:#FFF2EF; --mint:#FBE9E7; --shadow:0 6px 20px rgba(130,25,45,.14);
+  --top-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:env(safe-area-inset-bottom,0px)}
+button{font-family:inherit;cursor:pointer;border:none;background:none;min-height:2rem}
+a{color:inherit;text-decoration:none}
+img{display:block}
+/* ===== 顶栏（同 A2 单词带读站） ===== */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;color:#fff;background:linear-gradient(90deg,var(--red-deep) 0%,var(--red-dd) 22%,#CE1F47 55%,var(--red-dd) 85%,var(--red-deep) 100%);box-shadow:0 2px 10px rgba(116,9,31,.35)}
+.topbar-in{max-width:1160px;margin:0 auto;height:var(--top-h);display:flex;align-items:center;gap:12px;padding:0 18px}
+.brand-pill{background:#fff;color:var(--red-dd);font-weight:900;font-size:15px;border-radius:999px;padding:5px 14px;white-space:nowrap}
+.brand-pill .a1{color:var(--orange-d)}
+.topbar .tag{font-size:14.5px;font-weight:700;white-space:nowrap}
+.topbar .spacer{flex:1}
+.margitta{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.margitta img{width:34px;height:34px;flex:0 0 auto;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.margitta .pill{background:linear-gradient(180deg,#FFB02E,#F7941E);color:#fff;font-weight:900;font-size:14px;border-radius:999px;padding:6px 15px;box-shadow:0 3px 8px rgba(0,0,0,.22)}
+main{max-width:1160px;margin:0 auto;padding:calc(var(--top-h) + 26px) 20px 0}
+/* ===== 章首（同 A2 单元页头） ===== */
+.unit-head{text-align:center;padding:8px 6px 0}
+.unit-head .no{font-size:12.5px;font-weight:900;letter-spacing:2.5px;color:var(--red-dd)}
+.unit-head h1{font-size:clamp(28px,4.6vw,40px);font-weight:900;color:var(--red-deep);margin-top:10px;line-height:1.25}
+.unit-head .zh{font-size:17px;font-weight:700;color:var(--orange-d);margin-top:6px}
+.unit-head p{margin:14px auto 0;font-size:15px;color:#55403C;max-width:860px;line-height:1.85}
+.stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:20px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font-size:23px;color:var(--red-dd);font-weight:900}
+.stat span{font-size:13.5px;color:var(--sub)}
+.sec-title{font-size:clamp(23px,3.4vw,30px);font-weight:900;color:var(--red-deep);text-align:center;margin:44px 0 6px}
+.sec-sub{text-align:center;color:var(--sub);font-size:14px;margin-bottom:22px}
+/* ===== 五维横条（同 A2 站） ===== */
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;width:100%;max-width:1120px;margin:28px auto 0}
+.fcard{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%);border:3px solid var(--red);border-radius:16px;box-shadow:var(--shadow);padding:10px 10px 14px;text-align:center;overflow:hidden;transition:transform .22s ease,box-shadow .22s ease}
+.fcard:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 10px 26px rgba(130,25,45,.2)}
+.fcard img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:10px;background:var(--mint)}
+.fname{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 4px 0;line-height:1.35}
+.fname strong{font-size:17px;font-weight:900;color:var(--red-deep);letter-spacing:.02em}
+.fname span{font-size:13px;font-weight:400;color:var(--sub);line-height:1.35}
+@media(max-width:820px){
+  .five{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+  .fcard:last-child{grid-column:1/-1;width:calc((100% - 14px)/2);justify-self:center}
+  .fname strong{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.fcard{transition:none}.fcard:hover{transform:none}}
+.five .f{display:flex;align-items:stretch}
+.five .thumb{flex:0 0 138px;background:#fff;border-radius:16px 0 0 16px;padding:8px;display:flex}
+.five .thumb img{width:100%;height:100%;min-height:96px;object-fit:cover;border-radius:11px}
+.five .fbody{flex:1;background:linear-gradient(90deg,#CE1F47 0%,var(--red-dd) 55%,var(--red-deep) 100%);color:#fff;border-radius:0 16px 16px 0;padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
+.five .fbody h3{font-size:19px;font-weight:900;display:flex;align-items:baseline;gap:12px}
+.five .num{font-size:15px;font-weight:900;color:var(--yellow)}
+.five .fbody p{font-size:14.5px;margin-top:7px;opacity:.96;line-height:1.7}
+/* ===== 模块导航（同 A2 站） ===== */
+.modnav{position:sticky;top:var(--top-h);z-index:50;background:rgba(253,238,236,.96);backdrop-filter:blur(8px);margin:26px -20px 0;padding:12px 20px;display:flex;gap:9px;overflow-x:auto;scrollbar-width:none}
+.modnav::-webkit-scrollbar{display:none}
+.modnav button{flex:0 0 auto;padding:10px 18px;border-radius:999px;background:#fff;border:1.5px solid var(--red-d);font-size:15px;font-weight:700;color:var(--red-deep);min-height:44px;white-space:nowrap}
+.modnav button.on{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+.module{scroll-margin-top:calc(var(--top-h) + 72px)}
+.mod-head{margin:34px 2px 16px;text-align:center}
+.mod-head h2{font-size:25px;font-weight:900;color:var(--red-deep)}
+.mod-head .meta{color:var(--sub);font-size:14px;margin-top:6px;line-height:1.7;max-width:860px;margin-left:auto;margin-right:auto}
+.mod-head .meta b{color:var(--red-dd)}
+/* ===== 内容大卡（同 A2 站） ===== */
+.cards{display:flex;flex-direction:column;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);padding:22px 24px 24px;position:relative}
+.badge{display:inline-block;background:var(--red-dd);color:#fff;font-size:13px;font-weight:900;padding:6px 13px;border-radius:999px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.badge.orig{background:linear-gradient(180deg,#FFB02E,#F7941E)}
+.badge .star{color:#FFD23F}
+.card h3.ctitle{font-size:clamp(21px,3.6vw,26px);font-weight:900;line-height:1.35;color:var(--red-deep);margin-top:13px}
+.card .csub{font-size:14.5px;color:var(--sub);margin-top:5px;line-height:1.7}
+.task{margin-top:14px;background:var(--mint);border-radius:13px;padding:12px 15px;font-size:14.5px;line-height:1.75;color:#4A2126}
+.task b{color:var(--red-dd)}
+/* 原文与逐句对照 */
+.otext{margin-top:15px;font-size:16.5px;line-height:1.95}
+.otext .who{font-weight:900;color:var(--red-dd)}
+.sent{cursor:pointer;border-bottom:1.5px dotted #DCA9A2;border-radius:4px;padding:1px 1px}
+.sent:active{background:#FFE9E4}
+.sent .zh{display:none;font-size:14.5px;color:#8A5A00;background:#FFF2EF;border:1px solid #F3D2C8;border-radius:9px;padding:3px 10px;margin:3px 0 7px;line-height:1.6}
+.sent.open{background:#FFE9E4}
+.sent.open .zh{display:block}
+.hintline{font-size:12.5px;color:#B08A84;font-weight:700;margin-top:8px}
+/* 播放按钮（同 A2 站） */
+.btns{display:flex;gap:11px;margin-top:16px;flex-wrap:wrap}
+.play{background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:15.5px;font-weight:900;padding:12px 20px;border-radius:999px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 12px rgba(150,18,47,.3)}
+.play:active{filter:brightness(1.1)}
+.play.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.play .tri{font-size:12px}
+.passage{margin-top:16px;background:#FDF0F1;border:1.5px dashed #F2B8C4;border-radius:14px;padding:12px 14px}
+.passage-label{font-size:14px;font-weight:900;color:var(--red-dd);margin-bottom:9px}
+.passage .btns{margin-top:0}
+.sentplay{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:13px;border:none;cursor:pointer;vertical-align:middle;margin-right:5px;padding:0;box-shadow:0 2px 5px rgba(150,18,47,.3);flex:none}
+.sentplay:active{filter:brightness(1.15)}
+.sentplay.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.reveal-btn{margin-top:10px;background:#fff;border:1.5px solid var(--orange);color:var(--orange-d,#D97A06);font-weight:900;font-size:13.5px;border-radius:999px;padding:7px 16px;cursor:pointer}
+
+.audio-note{font-size:12.5px;color:#B08A84;font-weight:700;margin-top:9px}
+audio.orig{width:100%;margin-top:14px;height:44px}
+.rate-row{display:flex;gap:9px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.rate-row .rlab{font-size:13px;color:var(--sub);font-weight:700}
+.rate-btn{padding:7px 15px;border-radius:999px;background:#fff;border:1.5px solid var(--red-d);font-size:13.5px;font-weight:700;color:var(--red-deep);min-height:36px}
+.rate-btn.on{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+/* 互动题 */
+.quiz{margin-top:18px;border-top:1.5px dashed var(--line);padding-top:16px}
+.quiz .qhead{font-size:15.5px;font-weight:900;color:var(--red-dd);margin-bottom:6px}
+.qitem{padding:11px 0 4px}
+.qitem + .qitem{border-top:1px dashed #F6E0DA}
+.qstem{font-size:15.5px;font-weight:700;line-height:1.65}
+.qstem .de{font-weight:700}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.opts button{padding:9px 15px;border-radius:999px;background:#fff;border:1.5px solid #DCA9A2;border:1.5px solid #DCA9A2;font-size:14.5px;font-weight:700;color:var(--ink);min-height:42px}
+.opts button.right{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+.opts button.wrong{background:#C0392B;border-color:#C0392B;color:#fff}
+.opts button:disabled{opacity:.55;cursor:default}
+.opts button.right:disabled,.opts button.wrong:disabled{opacity:1}
+.feedback{font-size:14px;font-weight:900;margin-top:8px;display:none}
+.feedback.ok{display:block;color:var(--red-dd)}
+.feedback.no{display:block;color:#C0392B}
+.analysis{display:none;margin-top:9px;background:var(--cream);border:1px solid #F3D2C8;border-radius:13px;padding:12px 15px;font-size:14px;line-height:1.8;color:#55403C}
+.analysis.open{display:block}
+.analysis b{color:var(--red-deep)}
+.analysis .basis{color:#7A4d00}
+/* 多选题 */
+.qmulti .mlist{list-style:none;margin-top:8px}
+.qmulti .mlist li{padding:7px 10px;border-radius:10px;font-size:15px}
+.qmulti .mlist label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55}
+.qmulti input[type=checkbox]{width:19px;height:19px;margin-top:2px;accent-color:var(--red-dd);flex:0 0 auto}
+.qmulti li.right{background:var(--mint)}
+.qmulti li.wrong{background:#FDECEA}
+.qmulti li.missed{background:#FFE9E4}
+.check-btn{margin-top:12px;background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:15px;font-weight:900;padding:11px 26px;border-radius:999px;min-height:46px;box-shadow:0 4px 12px rgba(150,18,47,.3)}
+.score{font-size:14.5px;font-weight:900;color:var(--red-dd);margin-top:10px;display:none}
+.score.show{display:block}
+/* 展开区（同 A2 站） */
+.detail-toggle{margin-top:16px;width:100%;padding:13px;border-radius:999px;border:2px solid var(--red-d);color:var(--red-dd);font-size:15.5px;font-weight:900;background:#fff;min-height:50px}
+.detail-toggle:active{background:var(--mint)}
+.detail{display:none;margin-top:15px;border-top:1.5px dashed var(--line);padding-top:15px}
+.detail.open{display:block}
+.detail h4{font-size:15px;font-weight:900;color:var(--red-dd);margin:16px 0 6px;display:flex;align-items:center;gap:7px}
+.detail h4:first-child{margin-top:0}
+.detail h4 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:0 0 auto}
+.detail p{font-size:14.5px;line-height:1.8;color:#45322E}
+table.vocab{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+table.vocab th{background:var(--mint);color:var(--red-deep);text-align:left;padding:8px 10px;font-weight:900;border:1px solid #F3D3D9}
+table.vocab td{padding:8px 10px;border:1px solid #F6E0DA;vertical-align:top;line-height:1.6}
+table.vocab td.de{font-weight:700;color:var(--red-deep);white-space:nowrap}
+.pat{margin-top:9px;background:#FFE9E4;border:1px solid #F2C4B8;border-radius:13px;padding:11px 14px}
+.pat .pde{font-size:15px;font-weight:900;color:#7A2436}
+.pat .pzh{font-size:13.5px;color:#6E4A44;margin-top:2px;line-height:1.65}
+.wordnet{font-size:14px;line-height:1.9;color:#45322E}
+.wordnet b{color:var(--red-dd)}
+.end-card{margin-top:40px;text-align:center;background:var(--card);border:1.5px solid var(--red-d);border-radius:20px;padding:32px 22px}
+.end-card h3{font-size:21px;font-weight:900;color:var(--red-deep)}
+.end-card p{color:var(--sub);font-size:14.5px;margin:9px 0 4px;line-height:1.75}
+/* ===== 页脚（同 A2 站） ===== */
+.foot{margin-top:56px;background:#3A3A3A;color:#EDEDED;text-align:center;padding:26px 18px}
+.foot .l1{font-size:14px;font-weight:700}
+.foot .l2{font-size:12.5px;color:#BDBDBD;margin-top:6px;line-height:1.7}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+@media(max-width:600px){
+  main{padding-left:14px;padding-right:14px}
+  .modnav{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
+  .topbar .tag{display:none}
+  .topbar-in{padding:0 12px;gap:8px}
+  .brand-pill{font-size:14px;padding:5px 11px}
+  .margitta .pill{font-size:13px;padding:6px 12px}
+  .margitta img{width:34px;height:34px}
+  .five .thumb{flex-basis:104px}
+  .five .fbody{padding:16px 18px}
+  .five .fbody h3{font-size:17px}
+  .five .fbody p{font-size:13.5px}
+  .stats{gap:18px}
+  .card{padding:18px 16px 20px}
+  table.vocab td.de{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.kbfig{margin:14px 0 8px}
+.kbfig img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.kbfig figcaption,.kbcaption{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.6}
+.kbrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px;margin:14px 0 4px}
+.kbrow figure{margin:0}
+.kbrow img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.kbrow figcaption{font-size:12.5px;color:var(--sub);margin-top:5px;text-align:center}
+.uline{display:inline-block;min-width:230px;border-bottom:2px solid #E5A3B4;height:.9em;vertical-align:bottom}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand-pill">Netzwerk neu <span class="a1">A1</span></span>
+    <span class="tag">第 9 章 · Lesen &amp; Hören 精讲</span>
+    <span class="spacer"></span>
+    <span class="margitta"><img src="assets/margitta-avatar.jpg" alt="Margitta"><span class="pill">Margitta专研</span></span>
+  </div>
+</header>
+<main class="wrap">
+  <section class="unit-head">
+    <div class="unit-kicker">NETZWERK NEU A1 · KAPITEL 9</div>
+    <h1>Kapitel 9 „Meine Wohnung“<span class="h1sub">我的房子 · Lesen &amp; Hören 精讲</span></h1>
+    <p class="unit-sub">课本第 151–159 页：找房子、布置新家、乔迁派对、颜色与方位介词、五种居住形式——阅读逐句精讲 + 原版听力，每道题都有原文依据。</p>
+    <div class="unit-stats"><span>📖 3 篇阅读</span><span>🎧 8 组原版听力（15 轨）</span><span>✏️ 66 道互动小题</span><span>🔊 69 条逐句朗读</span></div>
+  </section>
+  <section class="five" aria-label="五维精讲">
+    <div class="fcard"><img src="assets/five-1.jpg" alt="朗读真人秀 Reading Show"><div class="fname"><strong>朗读真人秀</strong><span>Reading Show</span></div></div>
+    <div class="fcard"><img src="assets/five-2.jpg" alt="听力大侦探 Listening Detective"><div class="fname"><strong>听力大侦探</strong><span>Listening Detective</span></div></div>
+    <div class="fcard"><img src="assets/five-3.jpg" alt="语法小工坊 Grammar Workshop"><div class="fname"><strong>语法小工坊</strong><span>Grammar Workshop</span></div></div>
+    <div class="fcard"><img src="assets/five-4.jpg" alt="词汇探险家 Vocabulary Explorer"><div class="fname"><strong>词汇探险家</strong><span>Vocabulary Explorer</span></div></div>
+    <div class="fcard"><img src="assets/five-5.jpg" alt="句型游乐场 Sentence Playground"><div class="fname"><strong>句型游乐场</strong><span>Sentence Playground</span></div></div>
+  </section>
+  <nav class="modnav"><a href="#lesen">📖 阅读精讲</a><a href="#kuk">🧩 句式与语法</a><a href="#hoeren">🎧 听力精讲</a></nav>
+  <section id="lesen">
+    <h2 class="modtitle">📖 Lesen 阅读精讲<span class="modtitle-sub">逐句点读 · 逐句翻译 · 互动练习</span></h2>
+
+    <!-- 章首词汇 · S. 151 -->
+    <article class="card" id="vokabeln">
+      <span class="badge">课本 S. 151 · 章首导入</span>
+      <h3 class="ctitle">Möbel und Zimmer · 家具与房间</h3>
+      <p class="csub">本章从一套房子的户型图和九件家具开始。先看图认词：房间名写在户型图里，家具名写在图下面。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s151-grundriss.jpg" alt="课本户型图 · die Küche, das Wohnzimmer, der Balkon"><figcaption>户型图 · die Küche / das Wohnzimmer / der Balkon</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 依课本原图重绘 · S. 151 的户型图：厨房在上，客厅在左下，阳台在右侧；客厅里手写的 „das Sofa“ 是课本给的例子。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s151-moebel.jpg" alt="课本家具图 · 九件家具带名称"><figcaption>练习 1 的家具 · 九件家具与名称</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 151 的九件家具：das Sofa, der Teppich, der Schrank, die Lampe, der Herd, das Regal, der Schreibtisch, die Kaffeemaschine, das Bett。</p>
+      <div class="task"><b>课本任务 1：</b>Sehen Sie das Bild an. Welche Möbel sind im Wohnzimmer, welche in der Küche …?（请看图。哪些家具在客厅，哪些在厨房……？）——课本在户型图的客厅里写了一个例子：<i>das Sofa</i>。其余请自己对着家具图说一遍：家具名 + 房间名，本章听力 2a 马上会用到这些房间词。</div>
+    </article>
+
+    <!-- Lesen 01 -->
+    <article class="card" id="lesen01">
+      <span class="badge">课本 S. 152 · 练习 3a</span>
+      <h3 class="ctitle">Die Wohnungssuche · 找房子（Carla 和 Alex 的寻房信息）</h3>
+      <p class="csub">Carla und Alex suchen eine Wohnung. Lesen Sie die Nachricht. Markieren Sie alle wichtigen Informationen über die Wohnung.（Carla 和 Alex 在找房子。请读这条信息，标出关于房子的所有重要信息。）</p>
+      <p class="otext"><span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen01_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hallo, wir möchten endlich zusammen wohnen!<span class="zh">你好，我们终于想住到一起了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen01_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir suchen eine 3-Zimmer-Wohnung: Küche, Bad, Schlafzimmer, Wohnzimmer und ein Arbeitszimmer, ungefähr 80 qm für maximal 800 Euro und im Zentrum.<span class="zh">我们在找一套三居室：厨房、浴室、卧室、客厅和一间工作间，约 80 平方米，租金最高 800 欧元，位于市中心。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen01_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Gerne mit Balkon oder Terrasse – ruhig und hell!<span class="zh">最好带阳台或露台——安静、明亮！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen01_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ruft uns an oder schreibt!<span class="zh">给我们打电话或写信吧！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen01_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Danke und viele Grüße von Carla und Alex<span class="zh">谢谢，Carla 和 Alex 向你们问好。</span></span></p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap09_Lesen01_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap09_Lesen01_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p><div class="quiz">
+        <div class="qhead">✏️ 练习 3a 互动版 · Markieren Sie alle wichtigen Informationen. 标出所有重要信息。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Wie viele Zimmer suchen Carla und Alex? 他们找几居室？</div>
+          <div class="opts"><button data-val="a">3 Zimmer</button><button data-val="b">2 Zimmer</button><button data-val="c">4 Zimmer</button><button data-val="d">5 Zimmer</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：3 Zimmer。</b><span class="basis">原文依据：„Wir suchen eine 3-Zimmer-Wohnung“</span> 解析：厨房、浴室之外，Schlafzimmer、Wohnzimmer、Arbeitszimmer 正好是三个房间。官方 Lösungen 3a：3 Zimmer。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Wie groß soll die Wohnung ungefähr sein? 房子大约要多大？</div>
+          <div class="opts"><button data-val="a">ungefähr 80 qm</button><button data-val="b">ungefähr 60 qm</button><button data-val="c">ungefähr 100 qm</button><button data-val="d">ungefähr 50 qm</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：ungefähr 80 qm。</b><span class="basis">原文依据：„ungefähr 80 qm für maximal 800 Euro“</span> 解析：官方 Lösungen 3a：ungefähr 80 qm。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Wie viel darf die Miete maximal sein? 租金最高多少？</div>
+          <div class="opts"><button data-val="a">maximal 800 Euro</button><button data-val="b">maximal 500 Euro</button><button data-val="c">maximal 950 Euro</button><button data-val="d">maximal 1000 Euro</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：maximal 800 Euro。</b><span class="basis">原文依据：„für maximal 800 Euro“</span> 解析：950 Euro 是练习 3c 里那套太贵的房子，别混。官方 Lösungen 3a：maximal 800 Euro。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Wo soll die Wohnung sein? 房子要在哪里？</div>
+          <div class="opts"><button data-val="a">im Zentrum</button><button data-val="b">am Stadtrand</button><button data-val="c">in der Nähe vom Bahnhof</button><button data-val="d">auf dem Land</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im Zentrum。</b><span class="basis">原文依据：„und im Zentrum“</span> 解析：官方 Lösungen 3a：im Zentrum。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. Was wünschen sich Carla und Alex? 他们希望房子有什么？</div>
+          <div class="opts"><button data-val="a">einen Balkon oder eine Terrasse</button><button data-val="b">einen Garten</button><button data-val="c">einen Aufzug</button><button data-val="d">eine Garage</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：einen Balkon oder eine Terrasse。</b><span class="basis">原文依据：„Gerne mit Balkon oder Terrasse – ruhig und hell!“</span> 解析：另外两个愿望是 ruhig（安静）和 hell（明亮）。官方 Lösungen 3a：gerne Balkon/Terrasse, ruhig und hell。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 3b 原题与官方答案 · den Zettel ergänzen（补全超市小纸条）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本原题 3b：</b>Carla und Alex hängen auch einen Zettel im Supermarkt auf. Ergänzen Sie den Zettel.（Carla 和 Alex 还在超市贴了一张小纸条。请补全纸条。）<br>
+        <b>Wir suchen eine Wohnung!</b><br>
+        Zimmer: ___　Größe: ___　Miete maximal: ___　Ort: ___　Wünsche: ___<br>
+        Wir freuen uns auf Angebote: Carla und Alex　Tel.: 0176-8944189<br>
+        <b>官方 Lösungen 3b：</b>3 Zimmer, 80 qm, maximal 800 Euro, im Zentrum, Balkon oder Terrasse, ruhig und hell。</p>
+      </div>
+      <button class="detail-toggle">练习 3d 官方结论 · Welche Wohnung passt zu Carla und Alex?（哪套最合适）</button>
+      <div class="detail">
+        <p style="line-height:1.95">课本 S. 152 练习 3c/3d 的五则广告（课本原样）：<br>
+        1. Ideal für Studenten: Apartment mit Dusche, Nähe Universität — 410 Euro Miete, 27 qm, 1 Zimmer<br>
+        2. 3-Zimmer-Wohnung, schön, sehr ruhig, Terrasse, mit der S-Bahn nur 30 Minuten bis ins Zentrum — 550 Euro, 79 qm, 3 Zimmer<br>
+        3. Elegante Wohnung im Zentrum mit Balkon, 6. Stock mit Aufzug — 950 Euro, 68 qm, 3 Zimmer<br>
+        4. Helle Wohnung – super für junge Leute – im Zentrum, direkt an der Hauptstraße beim Bahnhof — 800 Euro, 93 qm, 3 Zimmer<br>
+        5. Wir vermieten: Wohnung mit Süd-Balkon, top renoviert, hell, zentral und ruhig — 630 Euro, 81 qm, 3 Zimmer<br>
+        <b>官方 Lösungen 3d：Wohnung 5。</b>解析：只有 5 号同时满足全部条件——3 个房间、约 80 qm（81 qm）、租金 630 Euro 不超 800、zentral（位置中心）、hell（明亮）、ruhig（安静），还有 Balkon。2 号不在中心（坐 S-Bahn 要 30 分钟），4 号在大街旁（laut，不安静）。</p>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th>德语</th><th>词性</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">die Wohnung, -en</td><td>名词（阴性）</td><td>住宅、公寓</td><td>Wir suchen eine 3-Zimmer-Wohnung</td></tr>
+          <tr><td class="de">ungefähr</td><td>副词</td><td>大约</td><td>ungefähr 80 qm</td></tr>
+          <tr><td class="de">maximal</td><td>副词</td><td>最多、最高</td><td>für maximal 800 Euro</td></tr>
+          <tr><td class="de">die Miete, -n</td><td>名词（阴性）</td><td>租金</td><td>950 Euro Miete（练习 3c）</td></tr>
+          <tr><td class="de">ruhig</td><td>形容词</td><td>安静的</td><td>ruhig und hell</td></tr>
+          <tr><td class="de">hell</td><td>形容词</td><td>明亮的</td><td>ruhig und hell</td></tr>
+        </table>
+        <p style="line-height:1.95"><b>核心句式：</b>Wir suchen eine …-Wohnung.（我们在找一套……的房子。）/ Gerne mit Balkon oder Terrasse.（最好带阳台或露台。）/ Ruft uns an oder schreibt!（给我们打电话或写信！anrufen 的命令式）</p>
+      </div>
+    </article>
+
+    <!-- Lesen 02 -->
+    <article class="card" id="lesen02">
+      <span class="badge">课本 S. 153 · 练习 5a</span>
+      <h3 class="ctitle">Die Einladung · 乔迁邀请（缺了什么信息？）</h3>
+      <p class="csub">Lesen Sie die Einladung. Welche Informationen fehlen?（请读邀请。缺了哪些信息？）——先读邀请，再想一想：朋友们看了这张邀请，能按时到场吗？</p>
+      <p class="otext"><span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hallo Freunde, das Wochenende kommt, die Sonne scheint und unsere Wohnung ist fertig!<span class="zh">朋友们好，周末到了，阳光明媚，我们的房子也弄好了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir feiern am Samstag in der Hansastraße 11a!<span class="zh">我们周六在 Hansa 大街 11a 号庆祝！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hoffentlich habt ihr Zeit.<span class="zh">希望你们有时间。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir freuen uns schon! Carla und Alex<span class="zh">我们已经很期待了！Carla 和 Alex</span></span></p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap09_Lesen02_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap09_Lesen02_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 5a 互动版 · Welche Informationen fehlen? 缺了哪些信息？</div>
+        <div class="qmulti" data-correct="s1,s2">
+          <div class="qstem">1. 练习 5a · Was fehlt in der Einladung? 邀请里缺了什么？（多选，点「检查」看结果）</div>
+          <ul class="mlist">
+            <li><label><input type="checkbox" value="s1">1. das Datum</label></li>
+            <li><label><input type="checkbox" value="s2">2. die Uhrzeit</label></li>
+            <li><label><input type="checkbox" value="s3">3. die Adresse</label></li>
+            <li><label><input type="checkbox" value="s4">4. der Wochentag</label></li>
+            <li><label><input type="checkbox" value="s5">5. die Namen von Carla und Alex</label></li>
+          </ul>
+          <button class="check-btn">检查</button>
+          <div class="score"></div>
+          <div class="analysis"><b>正确答案：1 和 2（das Datum + die Uhrzeit）。</b><span class="basis">原文依据：邀请里只有 „am Samstag“（星期六）和地址 „in der Hansastraße 11a“，没有写是哪个周六、几点开始。</span> 解析：官方 Lösungen 5a：Es fehlt, wann die Feier stattfindet (Datum und Uhrzeit). 地址、星期、署名都写了，唯独缺日期和时间——听力 5b 里 Vanessa 打电话问到的正是这两项：3. Juni, 19 Uhr。</div>
+        </div>
+<div class="qitem" data-answer="a">
+          <div class="qstem">2. An welchem Wochentag ist die Feier? 聚会在星期几？</div>
+          <div class="opts"><button data-val="a">am Samstag</button><button data-val="b">am Freitag</button><button data-val="c">am Sonntag</button><button data-val="d">am Montag</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：am Samstag。</b><span class="basis">原文依据：„Wir feiern am Samstag in der Hansastraße 11a!“</span> 解析：星期写了，缺的是具体日期（der 3. Juni，见听力 5b）。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Wo ist die Feier? 聚会在哪里？</div>
+          <div class="opts"><button data-val="a">in der Hansastraße 11a</button><button data-val="b">im Zentrum</button><button data-val="c">in der Universität</button><button data-val="d">im Supermarkt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：in der Hansastraße 11a。</b><span class="basis">原文依据：„Wir feiern am Samstag in der Hansastraße 11a!“</span> 解析：地址是全的，所以 5a 里 die Adresse 不是缺失项。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th>德语</th><th>词性</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">die Einladung, -en</td><td>名词（阴性）</td><td>邀请</td><td>Lesen Sie die Einladung</td></tr>
+          <tr><td class="de">feiern</td><td>动词</td><td>庆祝</td><td>Wir feiern am Samstag</td></tr>
+          <tr><td class="de">hoffentlich</td><td>副词</td><td>但愿、希望</td><td>Hoffentlich habt ihr Zeit</td></tr>
+          <tr><td class="de">sich freuen</td><td>反身动词</td><td>高兴、期待</td><td>Wir freuen uns schon</td></tr>
+        </table>
+        <p style="line-height:1.95"><b>核心句式：</b>Wir feiern am Samstag in …（我们周六在……庆祝。）/ Hoffentlich habt ihr Zeit.（希望你们有时间。）/ Wir freuen uns schon!（我们已经很期待了！）回信句式见本章 kurz und klar 板块。</p>
+      </div>
+    </article>
+
+    <!-- Lesen 03 -->
+    <article class="card" id="lesen03">
+      <span class="badge">课本 S. 157 · 练习 11a</span>
+      <h3 class="ctitle">Wie wohnen Sie? · 你们住得怎么样？（三位市民自述）</h3>
+      <p class="csub">Lesen Sie die Texte. Was passt auch zu Ihrer Wohn-Situation? Markieren Sie.（请读短文。哪句也符合你的居住情况？请标记。）——„Das sagen Menschen in unserer Stadt.“ 三个人，三种住法。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s157-noah.jpg" alt="课本照片 · Noah, 26 Jahre"><figcaption>Noah, 26 Jahre</figcaption></figure>
+        <figure><img src="assets/kb-s157-kim.jpg" alt="课本照片 · Kim, 20 Jahre"><figcaption>Kim, 20 Jahre</figcaption></figure>
+        <figure><img src="assets/kb-s157-max.jpg" alt="课本照片 · Maximilian, 45 Jahre"><figcaption>Maximilian, 45 Jahre</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 157 练习 11a 的三位讲述者。</p>
+      <p class="otext"><span class="who">Noah, 26 Jahre</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Meine Wohnung in einem Hochhaus ist schön, aber klein.<span class="zh">我住在一栋高层住宅里，房子很漂亮，但很小。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe eine Küche, ein Bad und ein Wohn-/Schlafzimmer.<span class="zh">我有一间厨房、一间浴室和一间卧室兼客厅。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Küche und das Bad sind sehr klein.<span class="zh">厨房和浴室都很小。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber ich habe auch einen Balkon.<span class="zh">但我还有一个阳台。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der ist sehr groß und schön mit Blumen und Blick auf die Bäume vor dem Haus.<span class="zh">阳台很大很漂亮，有花，还能看到房子前面的树。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Wohnung ist zentral, aber ruhig.<span class="zh">房子位置很中心，但很安静。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin zufrieden.<span class="zh">我很满意。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich wohne gern hier.<span class="zh">我喜欢住在这里。</span></span><br>
+        <span class="who">Kim, 20 Jahre</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zurzeit habe ich ein Zimmer in einer WG.<span class="zh">目前我住在一间合租房里的一个房间。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir wohnen in einem Fachwerkhaus.<span class="zh">我们住在一栋木框架房子里。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Zimmer ist gemütlich, aber dunkel und laut.<span class="zh">房间很舒适，但又暗又吵。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe nie Sonne im Zimmer, das ist nicht so schön.<span class="zh">我的房间里从来照不到太阳，这一点不太好。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Lage ist auch nicht so gut: im Erdgeschoss und an einer Straße.<span class="zh">位置也不太好：在一楼，还临街。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber es ist nicht weit zur Uni, das finde ich perfekt.<span class="zh">但离大学不远，我觉得这太完美了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Nachbarn sind sehr nett, das ist auch toll.<span class="zh">邻居们都很友好，这也很棒。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und das Zimmer ist nicht teuer.<span class="zh">而且房间不贵。</span></span><br>
+        <span class="who">Maximilian, 45 Jahre</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Unser Reihenhaus ist wirklich schön.<span class="zh">我们的联排别墅真的很漂亮。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Zimmer sind alle groß und hell, auch die Küche und das Bad.<span class="zh">所有房间都又大又亮，厨房和浴室也是。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir haben auch eine Terrasse.<span class="zh">我们还有一个露台。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Im Sommer ist das sehr schön.<span class="zh">夏天的时候特别好。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Leider ist das Haus nicht in der Stadt und ich muss immer mit dem Auto fahren.<span class="zh">可惜房子不在城里，我总得开车。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das mag ich nicht so gern.<span class="zh">这一点我不太喜欢。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Vielleicht suchen wir in ein paar Jahren eine Wohnung in der Stadt.<span class="zh">也许过几年我们会在城里找一套房子。</span></span></p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap09_Lesen03_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap09_Lesen03_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p><div class="quiz">
+        <div class="qhead">✏️ 练习 11a 互动版 · Lesen Sie die Texte. 请读短文。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Wo wohnt Noah? Noah 住在哪里？</div>
+          <div class="opts"><button data-val="a">in einem Hochhaus</button><button data-val="b">in einem Fachwerkhaus</button><button data-val="c">in einem Reihenhaus</button><button data-val="d">in einem Loft</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：in einem Hochhaus。</b><span class="basis">原文依据：„Meine Wohnung in einem Hochhaus ist schön, aber klein.“</span> 解析：Hochhaus 是高层住宅楼。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Was ist bei Noah sehr klein? Noah 那里什么很小？</div>
+          <div class="opts"><button data-val="a">die Küche und das Bad</button><button data-val="b">der Balkon</button><button data-val="c">das Wohnzimmer</button><button data-val="d">der Flur</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：die Küche und das Bad。</b><span class="basis">原文依据：„Die Küche und das Bad sind sehr klein.“</span> 解析：阳台恰恰相反——„sehr groß und schön“。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Wie ist Noahs Balkon? Noah 的阳台怎么样？</div>
+          <div class="opts"><button data-val="a">sehr groß und schön</button><button data-val="b">sehr klein und dunkel</button><button data-val="c">ruhig und hell</button><button data-val="d">alt und kaputt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：sehr groß und schön。</b><span class="basis">原文依据：„Der ist sehr groß und schön mit Blumen und Blick auf die Bäume vor dem Haus.“</span> 解析：所以 Noah 总结说 „Ich bin zufrieden.“</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. In was für einem Haus wohnt Kim mit ihrer WG? Kim 和合租伙伴住在什么房子里？</div>
+          <div class="opts"><button data-val="a">in einem Fachwerkhaus</button><button data-val="b">in einem Hochhaus</button><button data-val="c">in einem Reihenhaus</button><button data-val="d">in einem Loft</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：in einem Fachwerkhaus。</b><span class="basis">原文依据：„Wir wohnen in einem Fachwerkhaus.“</span> 解析：Kim 自己住的是 WG 里的一个房间（„ein Zimmer in einer WG“）。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. Was ist an Kims Zimmer nicht gut? Kim 的房间有什么不好？</div>
+          <div class="opts"><button data-val="a">Es ist dunkel und laut.</button><button data-val="b">Es ist zu teuer.</button><button data-val="c">Es ist sehr klein.</button><button data-val="d">Es ist nicht gemütlich.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Es ist dunkel und laut.</b><span class="basis">原文依据：„Das Zimmer ist gemütlich, aber dunkel und laut.“</span> 解析：房间其实 gemütlich（舒适）、也不贵，问题是暗、吵、没阳光。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">6. Was findet Kim perfekt? Kim 觉得什么很完美？</div>
+          <div class="opts"><button data-val="a">Es ist nicht weit zur Uni.</button><button data-val="b">Die Lage ist sehr gut.</button><button data-val="c">Das Zimmer ist sehr groß.</button><button data-val="d">Die Nachbarn sind sehr laut.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Es ist nicht weit zur Uni.</b><span class="basis">原文依据：„Aber es ist nicht weit zur Uni, das finde ich perfekt.“</span> 解析：die Lage（位置）反而 „nicht so gut“——在一楼、临街。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">7. Was hat Maximilians Reihenhaus auch? Maximilian 的联排别墅还有什么？</div>
+          <div class="opts"><button data-val="a">eine Terrasse</button><button data-val="b">einen Aufzug</button><button data-val="c">einen Balkon</button><button data-val="d">einen Garten im Zentrum</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：eine Terrasse。</b><span class="basis">原文依据：„Wir haben auch eine Terrasse. Im Sommer ist das sehr schön.“</span> 解析：Aufzug 是练习 3c 广告 3 里老楼的电梯。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">8. Was muss Maximilian immer machen? Maximilian 总是必须做什么？</div>
+          <div class="opts"><button data-val="a">mit dem Auto fahren</button><button data-val="b">mit der S-Bahn fahren</button><button data-val="c">zu Fuß gehen</button><button data-val="d">mit dem Fahrrad fahren</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：mit dem Auto fahren。</b><span class="basis">原文依据：„das Haus ist nicht in der Stadt und ich muss immer mit dem Auto fahren“</span> 解析：这正是他 „nicht so gern“ 的一点。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">9. Was suchen Maximilian und seine Familie vielleicht in ein paar Jahren? 他们过几年也许会找什么？</div>
+          <div class="opts"><button data-val="a">eine Wohnung in der Stadt</button><button data-val="b">ein Haus auf dem Land</button><button data-val="c">ein Zimmer in einer WG</button><button data-val="d">ein Apartment mit Dusche</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：eine Wohnung in der Stadt。</b><span class="basis">原文依据：„Vielleicht suchen wir in ein paar Jahren eine Wohnung in der Stadt.“</span> 解析：注意 suchen wir 和本章开头 Carla und Alex 的 „Wir suchen …“ 是同一个说法。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 11b/c 提示 · Textbausteine（写作积木，课本原样）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本 11b：</b>Notieren Sie Ihre Textbausteine.（请记下你的写作积木。）课本给的例子：<i>Meine Wohnung ist schön, aber … / Die Lage ist nicht so gut. …</i><br>
+        <b>课本 11c：</b>Schreiben Sie einen kurzen Text über Ihre Wohnung oder eine Fantasie-Wohnung.（请写一篇关于你的房子或想象中的房子的短文。）——本篇三段就是范文：先说住房形式，再说大小和房间，再说 Lage（位置）和满意度。</p>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th>德语</th><th>词性</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">das Hochhaus, -häuser</td><td>名词（中性）</td><td>高层住宅楼</td><td>Meine Wohnung in einem Hochhaus</td></tr>
+          <tr><td class="de">die WG, -s</td><td>名词（阴性）</td><td>合租公寓</td><td>ein Zimmer in einer WG</td></tr>
+          <tr><td class="de">das Fachwerkhaus, -häuser</td><td>名词（中性）</td><td>木框架房</td><td>Wir wohnen in einem Fachwerkhaus</td></tr>
+          <tr><td class="de">das Reihenhaus, -häuser</td><td>名词（中性）</td><td>联排别墅</td><td>Unser Reihenhaus ist wirklich schön</td></tr>
+          <tr><td class="de">die Lage</td><td>名词（阴性）</td><td>位置、地段</td><td>Die Lage ist auch nicht so gut</td></tr>
+          <tr><td class="de">zufrieden</td><td>形容词</td><td>满意的</td><td>Ich bin zufrieden</td></tr>
+          <tr><td class="de">das Erdgeschoss</td><td>名词（中性）</td><td>一楼、底层</td><td>im Erdgeschoss und an einer Straße</td></tr>
+        </table>
+        <p style="line-height:1.95"><b>核心句式：</b>Meine Wohnung ist schön, aber klein.（我的房子很漂亮，但很小。）/ Ich wohne gern hier.（我喜欢住在这里。）/ Das mag ich nicht so gern.（这一点我不太喜欢。）</p>
+      </div>
+    </article>
+
+    <!-- Alles fertig · Farben -->
+    <article class="card" id="bilder">
+      <span class="badge">课本 S. 154–155 · 练习 6 与 9a</span>
+      <h3 class="ctitle">Alles fertig &amp; Farben · 都弄好了 &amp; 颜色</h3>
+      <p class="csub">练习 6a 的乔迁派对大图：先看图说位置（Der Kühlschrank steht im Flur. / Das Sofa ist im …）。练习 6b 的九个方位介词看红点图。练习 9a 把家具和颜色配对。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s154-party.jpg" alt="课本插图 · Die Einweihungsfeier 乔迁派对"><figcaption>练习 6a · Die Einweihungsfeier（乔迁派对）</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 154 练习 6a 的派对全景：冰箱站在走廊里，沙发在客厅的大红地毯旁。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s154-praepositionen.jpg" alt="练习 6b · 九个方位介词示意图"><figcaption>练习 6b · an, auf, hinter, in, neben, über, unter, vor, zwischen</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 依课本原图重绘 · S. 154 练习 6b 的红点示意图，九个红点的位置与原图一致。</p>
+      <button class="detail-toggle">练习 6a/6b 课本例子（原样）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本给的例子：</b>Der Kühlschrank steht im Flur.（冰箱在走廊里。）/ Das Sofa ist im Wohnzimmer.（沙发在客厅里。）/ Der Teppich ist im Wohnzimmer unter dem Sofa.（地毯在客厅里、沙发下面。）<br>
+        说位置用 <b>Wo? + in + Dativ</b>：der Flur → im Flur；das Bad → im Bad；die Küche → in der Küche；die Regale → in den Regalen。九个介词 an, auf, hinter, in, neben, über, unter, vor, zwischen 同样接 Dativ 回答 Wo?（见本章 kurz und klar）。</p>
+      </div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s155-farben.jpg" alt="练习 9a · 十件家具与电器的颜色"><figcaption>练习 9a · Farben（颜色）</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 155 练习 9a 的十件物品，颜色与原图一致。</p>
+      <div class="task"><b>课本任务 9a：</b>Farben. Sehen Sie die Möbel und Geräte an. Verbinden Sie sie mit den Farben.（颜色。请看这些家具和电器，将它们与颜色配对。）颜色词（课本原样）：schwarz | braun | grau | rot | orange | gelb | blau | grün | lila | weiß。课本给的例子：<i>Der Sessel ist rot.</i></div>
+      <button class="detail-toggle">👀 看练习 9a 参考配对</button>
+      <div class="detail">
+        <p style="line-height:1.95">Das Sofa ist <b>gelb</b>. Die Kaffeemaschine ist <b>blau</b>. Der Tisch ist <b>braun</b>. Der Laptop ist <b>grau</b>. Der Fernseher ist <b>schwarz</b>. Der Teppich ist <b>grün</b>. Der Stuhl ist <b>lila</b>. Die Lampe ist <b>rot</b>. Die Spülmaschine ist <b>weiß</b>. Der Sessel ist <b>rot</b>（课本例子）。<br>
+        <span style="color:var(--sub)">说明：官方答案册（Lösungen）未单列练习 9a，以上按课本 S. 155 图中物品颜色整理。</span></p>
+      </div>
+    </article>
+  </section>
+
+    <!-- kurz und klar -->
+    <article class="card" id="kuk">
+      <span class="badge">课本 S. 159 · kurz und klar</span>
+      <h3 class="ctitle">本章重点句式与语法总结</h3>
+      <p class="csub">课本第 159 页 kurz und klar 的内容：Redemittel（交际句式）+ Grammatik（语法）。带 🔊 的句子都可以点读；带 „/“ 的句式录音读第一个版本，纯框架碎片（如 „Liebe …, lieber …,“）不配音。</p>
+      <p class="otext">
+        <br><span class="who">Redemittel · eine Wohnung beschreiben（描述一套房子）</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Wohnung ist ruhig.<span class="zh">这套房子很安静。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Wohnung ist im Zentrum.<span class="zh">这套房子在市中心。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Wohnung ist zentral.<span class="zh">这套房子位置很中心。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Wohnung ist zu teuer.<span class="zh">这套房子太贵了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Wohnung ist zu laut.<span class="zh">这套房子太吵了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Wohnung ist zu klein.<span class="zh">这套房子太小了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Wohnung ist sehr hell.<span class="zh">这套房子非常明亮。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Wohnung ist nicht groß.<span class="zh">这套房子不大。</span></span>
+        <br><span class="who">Redemittel · eine Einladung beantworten — Sie können kommen（能来）</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Glückwunsch, ich komme sehr gern.<span class="zh">祝贺你们，我非常乐意来。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich freue mich auf die Feier.<span class="zh">我期待着这次聚会。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich freue mich schon auf Samstag und komme sehr gern.<span class="zh">我已经盼着周六了，非常乐意来。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kann ich etwas mitbringen?<span class="zh">我可以带点什么来吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bringe einen Kuchen mit, okay?<span class="zh">我带一个蛋糕来，好吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kann meine Freundin mitkommen?<span class="zh">我的女朋友可以一起来吗？</span></span>
+        <br><span class="who">Redemittel · eine Einladung beantworten — Sie können nicht kommen（不能来）</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Es tut mir leid, aber ich kann nicht kommen.<span class="zh">很抱歉，我不能来。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich kann leider nicht kommen.<span class="zh">很遗憾，我不能来。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe leider keine Zeit.<span class="zh">很遗憾，我没有时间。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich muss am Samstag arbeiten.<span class="zh">我周六必须工作。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe am Samstag eine Verabredung.<span class="zh">我周六有约了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hoffentlich sehen wir uns bald.<span class="zh">希望我们很快再见。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Viel Spaß!<span class="zh">玩得开心！</span></span>
+        <br><span class="who">Redemittel · Gefallen ausdrücken（表示喜欢）</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Wohnzimmer ist ja super.<span class="zh">客厅真是太棒了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Lampe ist doch toll, sie ist nicht langweilig.<span class="zh">这盏灯真不错，一点也不单调。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Terrasse ist wirklich super.<span class="zh">露台真的很棒。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S25.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich finde die Wohnung echt gemütlich!<span class="zh">我觉得这套房子真的很舒适！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S26.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist total schön.<span class="zh">这真是太美了。</span></span>
+        <br><span class="who">Redemittel · Missfallen ausdrücken（表示不喜欢）</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S27.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Tisch ist nicht mehr schön.<span class="zh">这张桌子不再好看了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S28.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich finde die Lampe hässlich.<span class="zh">我觉得这盏灯很难看。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S29.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich mag es nicht besonders.<span class="zh">我不是特别喜欢它。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S30.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich finde die Wohnung zu klein.<span class="zh">我觉得这套房子太小了。</span></span>
+        <br><span class="who">Grammatik · sein + Adjektiv 例句</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S31.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Wohnung ist teuer.<span class="zh">这套房子很贵。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S32.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Wohnung ist nicht billig.<span class="zh">这套房子不便宜。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S33.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Wohnung ist sehr teuer.<span class="zh">这套房子非常贵。</span></span>
+        <br><span class="who">Grammatik · Wechselpräpositionen 例句（问与答）</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S34.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wohin stellen wir den Stuhl? In den Flur.<span class="zh">我们把椅子放到哪儿？放到走廊里。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S35.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wohin stellen wir die Bücher? In die Regale.<span class="zh">我们把书放到哪儿？放到书架上。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S36.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wo steht der Schrank? Im Flur.<span class="zh">柜子在哪儿？在走廊里。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S37.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wo sind die Bücher? In den Regalen.<span class="zh">书在哪儿？在书架上。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读（合成音频，AI 配音，非原版录音）；点句子本身，展开 / 收起中文。</p>
+      <button class="detail-toggle">语法表（课本原样）· Wechselpräpositionen: Wohin? / Wo?</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>Wohin? → in + Akkusativ</b>（放去哪里：宾格）<br>
+        Wohin stellen wir den Stuhl? der Flur → <b>In den</b> Flur. / das Bad → <b>Ins</b> Bad. / die Küche → <b>In die</b> Küche.<br>
+        Wohin stellen wir die Bücher? die Regale → <b>In die</b> Regale.<br>
+        <b>Wo? → in + Dativ</b>（在哪里：第三格）<br>
+        Wo steht/ist der Schrank? der Flur → <b>Im</b> Flur. / das Bad → <b>Im</b> Bad. / die Küche → <b>In der</b> Küche.<br>
+        Wo sind die Bücher? die Regale → <b>In den</b> Regalen.<br>
+        <b>Kurzformen（缩合形式）：</b>in + dem → <b>im</b>；in + das → <b>ins</b>。<br>
+        auch nach: an, auf, hinter, neben, über, unter, vor, zwischen（这九个介词都这样用：Wohin? 接 Akkusativ，Wo? 接 Dativ。）</p>
+      </div>
+      <button class="detail-toggle">语法要点速记（中文）</button>
+      <div class="detail">
+        <p style="line-height:1.95">
+        <b>1. sein + Adjektiv</b>：Die Wohnung ist teuer. 否定和程度靠小词：nicht（Die Wohnung ist <b>nicht</b> billig.）、sehr（<b>sehr</b> teuer）、zu（<b>zu</b> teuer = 太贵了，带抱怨）。<br>
+        <b>2. 换格介词（Wechselpräpositionen）</b>：in, an, auf, hinter, neben, über, unter, vor, zwischen。问 Wohin?（往哪儿放，动作方向）→ Akkusativ：Ich stelle den Computer <b>ins Arbeitszimmer</b>。问 Wo?（在哪儿，静止位置）→ Dativ：Der Computer steht <b>im Arbeitszimmer</b>。<br>
+        <b>3. 动词搭配</b>：stellen（放、竖着摆）配 Wohin?；stehen（站着、在某处）配 Wo?。本章听力 4a 全是 stellen，6a/6b 全是 stehen/ist。<br>
+        <b>4. Kurzformen</b>：in dem → im，in das → ins，口语书面都常用，别写全。</p>
+      </div>
+    </article>
+  </section>
+  <section id="hoeren">
+    <h2 class="modtitle">🎧 Hören 听力精讲<span class="modtitle-sub">原版录音 · 原文与答案都藏在折叠里，先听再看</span></h2>
+
+    <!-- Hören 01 -->
+    <article class="card" id="hoeren01">
+      <span class="badge">课本 S. 151 · 练习 2a · 录音 2.23</span>
+      <h3 class="ctitle">Lieblingsorte · 最爱的地方（原版录音）</h3>
+      <p class="csub">Wo sind die Leute besonders gern in ihrer Wohnung?（这些人在自己家里最喜欢待在哪儿？）四个人依次说：Eva Neumann（记者）、Jan Petersen（老师）、Maike Barnes（大学生）、Leo Babel（IT 工程师）。课本上第 1 个人的答案已经给了例子：Arbeitszimmer。</p>
+      <div class="task"><b>课本任务 2a：</b>Lieblingsorte. Wo sind die Leute besonders gern in ihrer Wohnung? Hören Sie und notieren Sie.（最爱的地方。这些人在家里最喜欢哪里？请听并记录。）</div>
+<p class="otext"><span class="who">Übung 2a · Lieblingsorte（原版录音 2.23）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_9-1_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译；空格处就是要听出的房间名）</button>
+        <div class="detail"><p class="otext"><br><span class="who">1. Eva Neumann, Journalistin：</span>
+        <span class="sent">Tja, ich bin Journalistin.<span class="zh">嗯，我是一名记者。</span></span>
+        <span class="sent">Wenn ich zu Hause bin, bin ich da eigentlich die meiste Zeit im ___.<span class="zh">我在家的时候，其实大部分时间都待在 ___。</span></span>
+        <span class="sent">Ich arbeite da am Computer, schreibe E-Mails, recherchiere Informationen im Internet und schreibe die Texte für die Zeitung.<span class="zh">我在那里用电脑工作，写邮件，在网上查资料，写报纸的文章。</span></span><br><span class="who">2. Jan Petersen, Lehrer：</span>
+        <span class="sent">Also, die ganze Familie sitzt da jeden Abend zusammen.<span class="zh">全家人每天晚上都聚在那里。</span></span>
+        <span class="sent">Wir kochen, essen etwas Gutes, sitzen alle an einem großen Tisch und erzählen.<span class="zh">我们做饭、吃好吃的，都围着一张大桌子坐着聊天。</span></span>
+        <span class="sent">Die ___ ist eigentlich das Zentrum unserer Wohnung.<span class="zh">这个 ___ 其实是我们家的中心。</span></span><br><span class="who">3. Maike Barnes, Studentin：</span>
+        <span class="sent">Nach einem langen Tag an der Uni entspanne ich total gern in meinem ___.<span class="zh">在大学里忙了一整天之后，我特别喜欢在我的 ___ 里放松。</span></span>
+        <span class="sent">Es ist sehr klein, aber schön.<span class="zh">它很小，但很漂亮。</span></span>
+        <span class="sent">Ich habe ein sehr bequemes Sofa, da kann man gut lesen oder Filme sehen.<span class="zh">我有一张很舒服的沙发，在上面可以好好地看书或看电影。</span></span><br><span class="who">4. Leo Babel, Informatiker：</span>
+        <span class="sent">Im Sommer bin ich besonders oft und gern auf dem ___.<span class="zh">夏天我特别常去、也特别喜欢待在 ___ 上。</span></span>
+        <span class="sent">Also, natürlich nur, wenn das Wetter schön ist.<span class="zh">当然，只在天气好的时候。</span></span>
+        <span class="sent">Man kann in der Sonne sitzen, lesen, Kaffee trinken.<span class="zh">可以坐在阳光里，看书，喝咖啡。</span></span>
+        <span class="sent">Und am Wochenende grillen wir oft.<span class="zh">周末我们还经常烧烤。</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 2a 互动版 · Hören Sie und notieren Sie. 请听并选出房间。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Eva Neumann ist zu Hause die meiste Zeit ___. Eva 在家大部分时间待在哪里？</div>
+          <div class="opts"><button data-val="a">im Arbeitszimmer</button><button data-val="b">in der Küche</button><button data-val="c">im Wohnzimmer</button><button data-val="d">auf dem Balkon</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im Arbeitszimmer。</b><span class="basis">原文依据：„Ich arbeite da am Computer, schreibe E-Mails … und schreibe die Texte für die Zeitung.“</span> 解析：这是课本上已经给出的例子（Beispiel）。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Jan Petersen ist am liebsten ___. Jan 最喜欢待在哪里？</div>
+          <div class="opts"><button data-val="a">in der Küche</button><button data-val="b">im Arbeitszimmer</button><button data-val="c">im Wohnzimmer</button><button data-val="d">auf dem Balkon</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：in der Küche。</b><span class="basis">原文依据：„Wir kochen, essen etwas Gutes, sitzen alle an einem großen Tisch und erzählen. Die ___ ist eigentlich das Zentrum unserer Wohnung.“</span> 解析：做饭、围着大桌子吃饭聊天的地方是厨房。官方 Lösungen 2a：2. Küche。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Maike Barnes entspannt gern ___. Maike 喜欢在哪里放松？</div>
+          <div class="opts"><button data-val="a">im Wohnzimmer</button><button data-val="b">in der Küche</button><button data-val="c">im Arbeitszimmer</button><button data-val="d">auf dem Balkon</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im Wohnzimmer。</b><span class="basis">原文依据：„Ich habe ein sehr bequemes Sofa, da kann man gut lesen oder Filme sehen.“</span> 解析：官方 Lösungen 2a：3. Wohnzimmer。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Leo Babel ist im Sommer gern ___. Leo 夏天喜欢待在哪里？</div>
+          <div class="opts"><button data-val="a">auf dem Balkon</button><button data-val="b">in der Küche</button><button data-val="c">im Wohnzimmer</button><button data-val="d">im Arbeitszimmer</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：auf dem Balkon。</b><span class="basis">原文依据：„Man kann in der Sonne sitzen, lesen, Kaffee trinken. Und am Wochenende grillen wir oft.“</span> 解析：官方 Lösungen 2a：4. Balkon。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 2a 课本原题（笔记式 · 原样呈现）</button>
+      <div class="detail">
+        <p style="line-height:1.95">1. Eva Neumann, Journalistin: <i>Arbeitszimmer</i>（课本例子）<br>2. Jan Petersen, Lehrer: ______<br>3. Maike Barnes, Studentin: ______<br>4. Leo Babel, Informatiker: ______<br>
+        <b>课本 2b：</b>Was ist Ihr Lieblingszimmer? Was machen Sie dort gern? Erzählen Sie.（你最喜欢的房间是什么？你喜欢在那里做什么？请讲述。）课本给的开头：<i>Mein Lieblingszimmer ist …</i></p>
+      </div>
+    </article>
+
+    <!-- Hören 02 -->
+    <article class="card" id="hoeren02">
+      <span class="badge">课本 S. 152 · 练习 3c · 录音 2.24</span>
+      <h3 class="ctitle">Wohnungsanzeigen lesen · 读房产广告（原版录音）</h3>
+      <p class="csub">Carla und Alex lesen Wohnungsanzeigen. Über welche Wohnung sprechen sie? Ist die Wohnung passend für sie? Warum (nicht)?（Carla 和 Alex 在读房产广告。他们谈的是哪一套？这套房适合他们吗？为什么（不）？）五则广告在上方 Lesen 01 的折叠里。</p>
+      <div class="task"><b>课本任务 3c：</b>Hören Sie das Gespräch. Über welche Wohnung sprechen sie? Ist die Wohnung passend für sie? Warum (nicht)?（请听对话。他们谈的是哪套房子？适合他们吗？为什么？）</div>
+<p class="otext"><span class="who">Übung 3c · Wohnungsanzeigen（原版录音 2.24）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_9-2_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><span class="sent">Schau mal hier, das klingt gut.<span class="zh">你看这则，听起来不错。</span></span>
+        <span class="sent">Elegante Wohnung im Zentrum mit Balkon, 6. Stock mit Aufzug.<span class="zh">市中心的雅致公寓，带阳台，六楼，有电梯。</span></span>
+        <span class="sent">Das ist doch super, oder?<span class="zh">这不是很棒吗？</span></span>
+        <span class="sent">Ja, aber lies mal weiter: 950 Euro Miete!<span class="zh">是啊，但你往下读：租金 950 欧元！</span></span>
+        <span class="sent">Oh, stimmt, die ist zu teuer.<span class="zh">哦，真的，这套太贵了。</span></span>
+        <span class="sent">Hmh, und die hier …<span class="zh">嗯，那这套呢……</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 3c 互动版 · Über welche Wohnung sprechen sie? 他们谈的是哪套？</div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">1. Über welche Anzeige sprechen Carla und Alex? 他们谈的是哪则广告？</div>
+          <div class="opts"><button data-val="a">Anzeige 1</button><button data-val="b">Anzeige 2</button><button data-val="c">Anzeige 3</button><button data-val="d">Anzeige 5</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Anzeige 3。</b><span class="basis">原文依据：„Elegante Wohnung im Zentrum mit Balkon, 6. Stock mit Aufzug.“</span> 解析：这正是广告 3 的原文。官方 Lösungen 3c：Wohnung 3。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Ist die Wohnung passend für sie? Warum nicht? 这套房适合他们吗？为什么不？</div>
+          <div class="opts"><button data-val="a">Nein, sie ist zu teuer.</button><button data-val="b">Nein, sie ist zu klein.</button><button data-val="c">Nein, sie ist zu laut.</button><button data-val="d">Ja, sie ist perfekt.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Nein, sie ist zu teuer.</b><span class="basis">原文依据：„950 Euro Miete! – Oh, stimmt, die ist zu teuer.“</span> 解析：他们最多付 800 Euro（见 Lesen 01），950 超了。官方 Lösungen 3c：Nein, sie ist zu teuer。</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Hören 03 -->
+    <article class="card" id="hoeren03">
+      <span class="badge">课本 S. 153 · 练习 5b · 录音 2.26</span>
+      <h3 class="ctitle">Die fehlenden Informationen · 补上缺的信息（原版录音）</h3>
+      <p class="csub">Vanessa 收到邀请后打电话给 Carla：邀请里没写日期和时间，她要问清楚。Hören Sie das Gespräch. Notieren Sie die fehlenden Informationen.（请听对话，记下缺失的信息。）</p>
+      <div class="task"><b>课本任务 5b：</b>Hören Sie das Gespräch. Notieren Sie die fehlenden Informationen.（请听对话。请记录缺失的信息。）</div>
+<p class="otext"><span class="who">Übung 5b · Vanessa ruft an（原版录音 2.26）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_9-4_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><span class="sent">Carla Schneider.<span class="zh">我是 Carla Schneider。</span></span>
+        <span class="sent">Hallo Carla, hier ist Vanessa.<span class="zh">你好 Carla，我是 Vanessa。</span></span>
+        <span class="sent">Ach, hallo Vanessa, wie geht’s dir?<span class="zh">啊，你好 Vanessa，你怎么样？</span></span>
+        <span class="sent">Ja, gut. Du, vielen Dank für die Einladung zu eurer Party.<span class="zh">挺好的。哎，谢谢你们邀请我参加派对。</span></span>
+        <span class="sent">Gerne. Ich hoffe, du kommst?<span class="zh">不客气。我希望你能来？</span></span>
+        <span class="sent">Ja, natürlich. Aber an welchem Samstag ist die Feier denn? In der Einladung steht gar kein Datum.<span class="zh">当然。不过派对到底是哪个周六呢？邀请上根本没写日期。</span></span>
+        <span class="sent">Oh nein, wirklich? Also, am 3. Juni.<span class="zh">哦不，真的吗？是 6 月 3 号。</span></span>
+        <span class="sent">Und um wie viel Uhr?<span class="zh">那几点开始呢？</span></span>
+        <span class="sent">Oh Mann! Steht das auch nicht in der Nachricht? Also, um 19 Uhr.<span class="zh">天哪！这个也没写吗？是 19 点。</span></span>
+        <span class="sent">Super. Dann sehen wir uns am Samstag. Du, sag mal, …<span class="zh">太好了。那周六见。哎，我说……</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 5b 互动版 · Notieren Sie die fehlenden Informationen. 记下缺失的信息。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. An welchem Datum ist die Feier? 聚会是几月几号？</div>
+          <div class="opts"><button data-val="a">am 3. Juni</button><button data-val="b">am 13. Juni</button><button data-val="c">am 3. Juli</button><button data-val="d">am 30. Juni</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：am 3. Juni。</b><span class="basis">原文依据：„Also, am 3. Juni.“</span> 解析：官方 Lösungen 5b：Datum: 3. Juni。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Um wie viel Uhr ist die Feier? 聚会几点开始？</div>
+          <div class="opts"><button data-val="a">um 19 Uhr</button><button data-val="b">um 9 Uhr</button><button data-val="c">um 17 Uhr</button><button data-val="d">um 20 Uhr</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：um 19 Uhr。</b><span class="basis">原文依据：„Also, um 19 Uhr.“</span> 解析：官方 Lösungen 5b：Uhrzeit: 19 Uhr。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 5c 提示 · eine Antwort schreiben（写回信）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本 5c：</b>Schreiben Sie eine Antwort.（请写一封回信。）回信的句式全在课本 S. 153 的框里，也收进了本章 kurz und klar 板块：能来——„Glückwunsch, ich komme sehr gern. / Ich freue mich schon auf Samstag …“；不能来——„Ich kann leider nicht kommen. / Ich muss am Samstag arbeiten. …“ 写之前先去总结板块点读几遍。</p>
+      </div>
+    </article>
+
+    <!-- Hören 04 -->
+    <article class="card" id="hoeren04">
+      <span class="badge">课本 S. 153 · 练习 4a · 录音 2.25</span>
+      <h3 class="ctitle">Was kommt wohin? · 什么东西放哪里？（原版录音）</h3>
+      <p class="csub">Alex und Carla haben eine neue Wohnung. Was kommt wohin? Was möchte Alex? Was möchte Carla?（Alex 和 Carla 有了新房子。什么东西放哪里？Alex 想要怎样？Carla 想要怎样？）五件东西：der Computer | der Fernseher | die Lampe | das Regal | der Kühlschrank——两个人的意见处处不一样。</p>
+      <div class="task"><b>课本任务 4a：</b>Hören Sie das Gespräch. Was kommt wohin? Was möchte Alex? Was möchte Carla? Ergänzen Sie die Tabelle und berichten Sie.（请听对话。什么东西放哪里？Alex 想要什么？Carla 想要什么？请补全表格并讲述。）课本给的例子：<i>Carla will den Computer in die Küche stellen.</i></div>
+<p class="otext"><span class="who">Übung 4a · Was kommt wohin?（原版录音 2.25）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_9-3_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><span class="sent">So, wie machen wir das jetzt? Hmh, ich denke, den Computer, den stellen wir in die Küche.<span class="zh">好，我们现在怎么安排呢？嗯，我觉得电脑嘛，我们放到厨房去。</span></span>
+        <span class="sent">Da ist es schön hell, da kann ich gut arbeiten.<span class="zh">那里光线好，我可以好好工作。</span></span>
+        <span class="sent">In die Küche? Mensch, Carla, jetzt haben wir endlich ein Arbeitszimmer.<span class="zh">放厨房？哎，Carla，我们现在终于有工作间了。</span></span>
+        <span class="sent">Und der Computer kommt natürlich ins Arbeitszimmer.<span class="zh">电脑当然要放进工作间。</span></span>
+        <span class="sent">Findest du? Na gut. Aber den Fernseher stellen wir ins Schlafzimmer.<span class="zh">你觉得呢？那好吧。但电视我们放到卧室去。</span></span>
+        <span class="sent">Da kann ich im Bett fernsehen. Das ist doch sehr gemütlich!<span class="zh">这样我可以躺在床上看电视。多舒服啊！</span></span>
+        <span class="sent">Was? Also wirklich nicht. Der Fernseher muss natürlich ins Wohnzimmer!<span class="zh">什么？那可不行。电视当然必须放客厅！</span></span>
+        <span class="sent">Wir haben doch ein neues Sofa, da kann man super fernsehen!<span class="zh">我们不是有新沙发嘛，坐在上面看电视超棒！</span></span>
+        <span class="sent">Aber dann stellen wir die Lampe ins Wohnzimmer. Neben das Sofa.<span class="zh">那我们就把灯放到客厅，沙发旁边。</span></span>
+        <span class="sent">Die Lampe? Nein, die brauche ich im Schlafzimmer. Ich will am Abend noch lesen.<span class="zh">灯？不行，我卧室里需要灯。我晚上还要看书。</span></span>
+        <span class="sent">Aber dieses Regal hier stellen wir in den Flur. Da ist viel Platz.<span class="zh">但这个书架我们放到走廊去。那里地方大。</span></span>
+        <span class="sent">Das Regal? Auf keinen Fall! Das Regal stellen wir ins Arbeitszimmer.<span class="zh">书架？绝对不行！书架我们放到工作间去。</span></span>
+        <span class="sent">Das ist viel zu groß für den Flur.<span class="zh">它对走廊来说太大了。</span></span>
+        <span class="sent">Aber den Kühlschrank können wir in den Flur stellen. Dann haben wir in der Küche mehr Platz.<span class="zh">但冰箱我们可以放到走廊去。这样厨房里地方就大了。</span></span>
+        <span class="sent">Den Kühlschrank in den Flur? Warum das denn? Den Kühlschrank stellen wir natürlich in die Küche!<span class="zh">冰箱放走廊？为什么呀？冰箱当然放到厨房！</span></span>
+        <span class="sent">Kühlschränke stehen immer in der Küche.<span class="zh">冰箱总是放在厨房里的。</span></span>
+        <span class="sent">Mensch, Alex, du bist immer so langweilig.<span class="zh">哎，Alex，你总是这么无趣。</span></span>
+        <span class="sent">Also, Carla, wirklich!<span class="zh">真是的，Carla！</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 4a 互动版 · Was möchte Carla? Was möchte Alex? 两人各想把东西放哪里？</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Wohin will Carla den Computer stellen? Carla 想把电脑放哪里？</div>
+          <div class="opts"><button data-val="a">in die Küche</button><button data-val="b">ins Arbeitszimmer</button><button data-val="c">ins Wohnzimmer</button><button data-val="d">ins Schlafzimmer</button><button data-val="e">in den Flur</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：in die Küche。</b><span class="basis">原文依据：„den Computer, den stellen wir in die Küche. Da ist es schön hell, da kann ich gut arbeiten.“</span> 解析：这也是课本 4a 给的例子句。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">2. Wohin will Alex den Computer stellen? Alex 想把电脑放哪里？</div>
+          <div class="opts"><button data-val="a">in die Küche</button><button data-val="b">ins Arbeitszimmer</button><button data-val="c">ins Wohnzimmer</button><button data-val="d">ins Schlafzimmer</button><button data-val="e">in den Flur</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：ins Arbeitszimmer。</b><span class="basis">原文依据：„Und der Computer kommt natürlich ins Arbeitszimmer.“</span> 解析：官方 Lösungen 4a：ins Arbeitszimmer: Alex – Computer。</div>
+        </div>
+        <div class="qitem" data-answer="d">
+          <div class="qstem">3. Wohin will Carla den Fernseher stellen? Carla 想把电视放哪里？</div>
+          <div class="opts"><button data-val="a">in die Küche</button><button data-val="b">ins Arbeitszimmer</button><button data-val="c">ins Wohnzimmer</button><button data-val="d">ins Schlafzimmer</button><button data-val="e">in den Flur</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：ins Schlafzimmer。</b><span class="basis">原文依据：„den Fernseher stellen wir ins Schlafzimmer. Da kann ich im Bett fernsehen.“</span> 解析：官方 Lösungen 4a：ins Schlafzimmer: Carla − Fernseher。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">4. Wohin will Alex den Fernseher stellen? Alex 想把电视放哪里？</div>
+          <div class="opts"><button data-val="a">in die Küche</button><button data-val="b">ins Arbeitszimmer</button><button data-val="c">ins Wohnzimmer</button><button data-val="d">ins Schlafzimmer</button><button data-val="e">in den Flur</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：ins Wohnzimmer。</b><span class="basis">原文依据：„Der Fernseher muss natürlich ins Wohnzimmer! Wir haben doch ein neues Sofa …“</span> 解析：官方 Lösungen 4a：ins Wohnzimmer: Alex – Fernseher。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">5. Wohin will Carla die Lampe stellen? Carla 想把灯放哪里？</div>
+          <div class="opts"><button data-val="a">in die Küche</button><button data-val="b">ins Arbeitszimmer</button><button data-val="c">ins Wohnzimmer</button><button data-val="d">ins Schlafzimmer</button><button data-val="e">in den Flur</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：ins Wohnzimmer。</b><span class="basis">原文依据：„Aber dann stellen wir die Lampe ins Wohnzimmer. Neben das Sofa.“</span> 解析：官方 Lösungen 4a：ins Wohnzimmer: Carla – Lampe。</div>
+        </div>
+        <div class="qitem" data-answer="d">
+          <div class="qstem">6. Wo braucht Alex die Lampe? Alex 在哪里需要灯？</div>
+          <div class="opts"><button data-val="a">in die Küche</button><button data-val="b">ins Arbeitszimmer</button><button data-val="c">ins Wohnzimmer</button><button data-val="d">ins Schlafzimmer</button><button data-val="e">in den Flur</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im Schlafzimmer（ins Schlafzimmer）。</b><span class="basis">原文依据：„die brauche ich im Schlafzimmer. Ich will am Abend noch lesen.“</span> 解析：选项用的是 stellen 的方向说法（ins Schlafzimmer）；官方 Lösungen 4a：ins Schlafzimmer: Alex – Lampe。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">7. Wohin will Carla das Regal stellen? Carla 想把书架放哪里？</div>
+          <div class="opts"><button data-val="a">in die Küche</button><button data-val="b">ins Arbeitszimmer</button><button data-val="c">ins Wohnzimmer</button><button data-val="d">ins Schlafzimmer</button><button data-val="e">in den Flur</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：ins Arbeitszimmer。</b><span class="basis">原文依据：„Das Regal stellen wir ins Arbeitszimmer. Das ist viel zu groß für den Flur.“</span> 解析：官方 Lösungen 4a：ins Arbeitszimmer: Carla – Regal。</div>
+        </div>
+        <div class="qitem" data-answer="e">
+          <div class="qstem">8. Wohin will Alex das Regal stellen? Alex 想把书架放哪里？</div>
+          <div class="opts"><button data-val="a">in die Küche</button><button data-val="b">ins Arbeitszimmer</button><button data-val="c">ins Wohnzimmer</button><button data-val="d">ins Schlafzimmer</button><button data-val="e">in den Flur</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：in den Flur。</b><span class="basis">原文依据：„dieses Regal hier stellen wir in den Flur. Da ist viel Platz.“</span> 解析：官方 Lösungen 4a：in den Flur: Alex – Regal。</div>
+        </div>
+        <div class="qitem" data-answer="e">
+          <div class="qstem">9. Wohin will Carla den Kühlschrank stellen? Carla 想把冰箱放哪里？</div>
+          <div class="opts"><button data-val="a">in die Küche</button><button data-val="b">ins Arbeitszimmer</button><button data-val="c">ins Wohnzimmer</button><button data-val="d">ins Schlafzimmer</button><button data-val="e">in den Flur</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：in den Flur。</b><span class="basis">原文依据：„den Kühlschrank können wir in den Flur stellen. Dann haben wir in der Küche mehr Platz.“</span> 解析：官方 Lösungen 4a：in den Flur: Carla – Kühlschrank。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">10. Wohin will Alex den Kühlschrank stellen? Alex 想把冰箱放哪里？</div>
+          <div class="opts"><button data-val="a">in die Küche</button><button data-val="b">ins Arbeitszimmer</button><button data-val="c">ins Wohnzimmer</button><button data-val="d">ins Schlafzimmer</button><button data-val="e">in den Flur</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：in die Küche。</b><span class="basis">原文依据：„Den Kühlschrank stellen wir natürlich in die Küche! Kühlschränke stehen immer in der Küche.“</span> 解析：官方 Lösungen 4a：in die Küche: Alex – Kühlschrank。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 4a 官方表格（Lösungen · 按目的地整理）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>ins Schlafzimmer:</b> Carla − Fernseher, Alex – Lampe<br>
+        <b>ins Wohnzimmer:</b> Carla – Lampe, Alex – Fernseher<br>
+        <b>in die Küche:</b> Alex – Kühlschrank（Carla 想把 Computer 放厨房，见录音原文第一句与课本例子）<br>
+        <b>ins Arbeitszimmer:</b> Carla – Regal, Alex – Computer<br>
+        <b>in den Flur:</b> Carla – Kühlschrank, Alex – Regal<br>
+        <span style="color:var(--sub)">小注：官方答案册的表格里 „in die Küche“ 一行只列了 Alex – Kühlschrank；但录音原文与课本例子都明确说 Carla 想把 Computer 放进厨房（„Carla will den Computer in die Küche stellen.“），本页按录音原文呈现。</span></p>
+      </div>
+      <button class="detail-toggle">课本语法框（原样）· Wohin? → in + Akkusativ</button>
+      <div class="detail">
+        <p class="wordnet">Wohin stellen wir den Stuhl?<br>der Flur → <b>In den</b> Flur. / das Bad → <b>Ins</b> Bad. / die Küche → <b>In die</b> Küche.<br>Wohin stellen wir die Bücher? die Regale → <b>In die</b> Regale.</p>
+      </div>
+    </article>
+
+    <!-- Hören 05 -->
+    <article class="card" id="hoeren05">
+      <span class="badge">课本 S. 155 · 练习 7a · 录音 2.27–2.28</span>
+      <h3 class="ctitle">Wer sagt was? · 谁说了什么？（原版录音）</h3>
+      <p class="csub">Philipp 和 Vanessa 来参加乔迁派对，Carla 带他们参观新房。九句话里，哪些是 Carla（主人）说的，哪些是 Vanessa（客人）说的？第 1 句课本已经标了例子（Vanessa）。</p>
+      <div class="task"><b>课本任务 7a：</b>Hören Sie das Gespräch. Wer sagt was?（请听对话。谁说了什么？）</div>
+<p class="otext"><span class="who">Übung 7a · Die Wohnung zeigen（原版录音 2.27）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_9-5_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><span class="sent">Hallo Philipp, hallo Vanessa, schön, dass ihr da seid!<span class="zh">Philipp、Vanessa，你们好，你们能来太好了！</span></span>
+        <span class="sent">Hallo Carla, danke für die Einladung. Hier, das ist ein Geschenk für euch.<span class="zh">你好 Carla，谢谢邀请。给，这是送你们的礼物。</span></span>
+        <span class="sent">Danke, das ist aber nett! Kommt rein!<span class="zh">谢谢，太客气了！快进来！</span></span>
+        <span class="sent">Soll ich euch mal die Wohnung zeigen?<span class="zh">我带你们参观一下房子吧？</span></span>
+        <span class="sent">Das Wohnzimmer ist ja super und die Küche auch. Toll, das ist alles so hell. Die Wohnung ist wirklich schön!<span class="zh">客厅太棒了，厨房也是。真好，一切都这么明亮。这房子真的很漂亮！</span></span>
+        <span class="sent">Ja, uns gefällt es hier auch gut. Na ja, die Lampe hier in der Küche finde ich nicht so schön.<span class="zh">是啊，我们也很喜欢这里。嗯，就是厨房里这盏灯我不太喜欢。</span></span>
+        <span class="sent">Da suchen wir noch was anderes.<span class="zh">我们还在找别的。</span></span>
+        <span class="sent">Also, ich finde die Lampe lustig.<span class="zh">我倒觉得这盏灯挺有意思的。</span></span>
+        <span class="sent">Ach, die Lampe ist doch toll, sie ist nicht langweilig.<span class="zh">哎，这盏灯很不错呀，一点也不单调。</span></span>
+        <span class="sent">Stimmt, sie ist nicht langweilig, aber hässlich. Na ja, wir suchen noch eine. Viele Lampen sind zu teuer.<span class="zh">没错，它是不单调，但难看。算了，我们还在找。很多灯都太贵了。</span></span>
+        <span class="sent">Und hier ist unser Schlafzimmer. Es ist sehr groß und hell.<span class="zh">这里是我们的卧室。很大，很明亮。</span></span>
+        <span class="sent">Das stimmt. Und das Bild über dem Fernseher sieht schön aus.<span class="zh">确实。而且电视上方那幅画看起来很漂亮。</span></span>
+        <span class="sent">Findest du? Das Bild ist von Alex. Ich mag es nicht besonders, aber Alex findet es toll.<span class="zh">你觉得吗？这画是 Alex 的。我不是特别喜欢，但 Alex 觉得很棒。</span></span>
+        <span class="sent">So, und hier geht es dann auf die Terrasse. Die ist klein, aber fein.<span class="zh">好，这边出去就是露台。虽小但精致。</span></span>
+        <span class="sent">Die Terrasse ist wirklich super. Wir brauchen noch neue Möbel für die Terrasse.<span class="zh">露台真的很棒。我们还得给露台买新家具。</span></span>
+        <span class="sent">Der Tisch hier ist nicht mehr schön. Der ist schon so alt und auch kaputt.<span class="zh">这里这张桌子不好看了。已经很旧了，还坏了。</span></span>
+        <span class="sent">Aber die Sachen kaufen wir erst später.<span class="zh">不过这些东西我们以后再买。</span></span>
+        <span class="sent">Ja, klar. Ach, die Terrasse ist ganz toll.<span class="zh">是啊，当然。啊，露台真是太棒了。</span></span>
+        <span class="sent">Super, sehr schön! Ich finde die Wohnung echt gemütlich.<span class="zh">太棒了，非常漂亮！我觉得这套房子真的很舒适。</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 7a 互动版 · Wer sagt was? 谁说了什么？</div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">1. „Das Wohnzimmer ist ja super.“</div>
+          <div class="opts"><button data-val="a">Carla</button><button data-val="b">Vanessa</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Vanessa。</b><span class="basis">原文依据：参观一开始 Vanessa 说 „Das Wohnzimmer ist ja super und die Küche auch.“</span> 解析：这是课本上已标出的例子。官方 Lösungen 7a：Vanessa: 2, 4, 8, 9（第 1 句为例）。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">2. „Die Lampe ist doch toll, sie ist nicht langweilig.“</div>
+          <div class="opts"><button data-val="a">Carla</button><button data-val="b">Vanessa</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Vanessa。</b><span class="basis">原文依据：„Ach, die Lampe ist doch toll, sie ist nicht langweilig.“</span> 解析：官方 Lösungen 7a：Vanessa: 2。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. „Sie ist nicht langweilig, aber hässlich.“</div>
+          <div class="opts"><button data-val="a">Carla</button><button data-val="b">Vanessa</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Carla。</b><span class="basis">原文依据：„Stimmt, sie ist nicht langweilig, aber hässlich. Na ja, wir suchen noch eine.“</span> 解析：官方 Lösungen 7a：Carla: 3。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">4. „Das Bild über dem Fernseher sieht schön aus.“</div>
+          <div class="opts"><button data-val="a">Carla</button><button data-val="b">Vanessa</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Vanessa。</b><span class="basis">原文依据：„Und das Bild über dem Fernseher sieht schön aus.“</span> 解析：官方 Lösungen 7a：Vanessa: 4。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. „Ich mag es nicht besonders.“</div>
+          <div class="opts"><button data-val="a">Carla</button><button data-val="b">Vanessa</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Carla。</b><span class="basis">原文依据：„Das Bild ist von Alex. Ich mag es nicht besonders, aber Alex findet es toll.“</span> 解析：官方 Lösungen 7a：Carla: 5。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">6. „Die Terrasse ist wirklich super.“</div>
+          <div class="opts"><button data-val="a">Carla</button><button data-val="b">Vanessa</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Carla。</b><span class="basis">原文依据：„Die Terrasse ist wirklich super. Wir brauchen noch neue Möbel für die Terrasse.“</span> 解析：官方 Lösungen 7a：Carla: 6。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">7. „Der Tisch hier ist nicht mehr schön.“</div>
+          <div class="opts"><button data-val="a">Carla</button><button data-val="b">Vanessa</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Carla。</b><span class="basis">原文依据：„Der Tisch hier ist nicht mehr schön. Der ist schon so alt und auch kaputt.“</span> 解析：官方 Lösungen 7a：Carla: 7。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">8. „Die Terrasse ist ganz toll.“</div>
+          <div class="opts"><button data-val="a">Carla</button><button data-val="b">Vanessa</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Vanessa。</b><span class="basis">原文依据：„Ach, die Terrasse ist ganz toll. Findest du nicht, Philipp?“</span> 解析：注意和第 6 句区分：wirklich super 是 Carla，ganz toll 是 Vanessa。官方 Lösungen 7a：Vanessa: 8。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">9. „Ich finde die Wohnung echt gemütlich!“</div>
+          <div class="opts"><button data-val="a">Carla</button><button data-val="b">Vanessa</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Vanessa。</b><span class="basis">原文依据：„Super, sehr schön! Ich finde die Wohnung echt gemütlich.“</span> 解析：官方 Lösungen 7a：Vanessa: 9。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 7b 参考 · Welche Äußerung ist positiv, welche negativ?（哪些是正面、哪些是负面）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>positiv（正面 ☺）：</b>1. Das Wohnzimmer ist ja super. / 2. Die Lampe ist doch toll … / 4. Das Bild … sieht schön aus. / 6. Die Terrasse ist wirklich super. / 8. Die Terrasse ist ganz toll. / 9. Ich finde die Wohnung echt gemütlich!<br>
+        <b>negativ（负面 ☹）：</b>3. Sie ist nicht langweilig, aber hässlich. / 5. Ich mag es nicht besonders. / 7. Der Tisch hier ist nicht mehr schön.<br>
+        <span style="color:var(--sub)">按句子含义整理；同类句式见 kurz und klar 板块的 Gefallen/Missfallen ausdrücken。</span></p>
+      </div>
+<p class="otext"><span class="who">Gut gesagt: Begeisterung ausdrücken（原版录音 2.28）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_9-6_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext" style="text-align:center;font-size:17px;line-height:2"><b>Das ist ganz toll. · Ich finde das echt super. · Das finde ich wirklich schön. · Das sieht total gut aus.</b></p>
+      <p class="csub">表达赞叹的四个说法（课本 S. 155 边栏 „Gut gesagt“）：ganz / echt / wirklich / total 都是加强语气的词。听原版 2.28，跟读几遍。</p>
+    </article>
+
+    <!-- Hören 06 -->
+    <article class="card" id="hoeren06">
+      <span class="badge">课本 S. 155 · 练习 8 · 录音 2.29–2.30</span>
+      <h3 class="ctitle">Langes e oder kurzes e? · 长 e 还是短 e？（原版录音）</h3>
+      <p class="csub">发音练习：十二个词里的 e，有的读长音 [eː]，有的读短音 [ɛ]。先听 2.29 逐词判断，再看折叠里的规律。</p>
+      <div class="task"><b>课本任务 8a：</b>Langes e oder kurzes e? Welches e hören Sie? Kreuzen Sie an.（长 e 还是短 e？您听到了哪个 e？请打叉。）<b>8b：</b>Wie ist die Regel? Kreuzen Sie an.（规律是怎样的？请打叉。）<b>8c：</b>Hören Sie und sprechen Sie nach.（请听并跟读。）</div>
+<p class="otext"><span class="who">Übung 8a · zwölf Wörter（原版录音 2.29）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_9-7_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><div class="quiz">
+        <div class="qhead">✏️ 练习 8a 互动版 · Langes e oder kurzes e? 长 e 还是短 e？</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. gemütlich</div>
+          <div class="opts"><button data-val="a">kurzes e</button><button data-val="b">langes e</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：kurzes e。</b><span class="basis">原文依据：原版录音 2.29 第 1 个词 „gemütlich“。</span> 解析：官方 Lösungen 8a+b：kurzes e: 1, 3, 5, 6, 11, 12 – langes e: 2, 4, 7, 8, 9, 10。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">2. mehr</div>
+          <div class="opts"><button data-val="a">kurzes e</button><button data-val="b">langes e</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：langes e。</b><span class="basis">原文依据：原版录音 2.29 第 2 个词 „mehr“。</span> 解析：官方 Lösungen 8a+b：kurzes e: 1, 3, 5, 6, 11, 12 – langes e: 2, 4, 7, 8, 9, 10。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. hell</div>
+          <div class="opts"><button data-val="a">kurzes e</button><button data-val="b">langes e</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：kurzes e。</b><span class="basis">原文依据：原版录音 2.29 第 3 个词 „hell“。</span> 解析：官方 Lösungen 8a+b：kurzes e: 1, 3, 5, 6, 11, 12 – langes e: 2, 4, 7, 8, 9, 10。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">4. sehr</div>
+          <div class="opts"><button data-val="a">kurzes e</button><button data-val="b">langes e</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：langes e。</b><span class="basis">原文依据：原版录音 2.29 第 4 个词 „sehr“。</span> 解析：官方 Lösungen 8a+b：kurzes e: 1, 3, 5, 6, 11, 12 – langes e: 2, 4, 7, 8, 9, 10。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. Teppich</div>
+          <div class="opts"><button data-val="a">kurzes e</button><button data-val="b">langes e</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：kurzes e。</b><span class="basis">原文依据：原版录音 2.29 第 5 个词 „Teppich“。</span> 解析：官方 Lösungen 8a+b：kurzes e: 1, 3, 5, 6, 11, 12 – langes e: 2, 4, 7, 8, 9, 10。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">6. Regal</div>
+          <div class="opts"><button data-val="a">kurzes e</button><button data-val="b">langes e</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：kurzes e。</b><span class="basis">原文依据：原版录音 2.29 第 6 个词 „Regal“。</span> 解析：官方 Lösungen 8a+b：kurzes e: 1, 3, 5, 6, 11, 12 – langes e: 2, 4, 7, 8, 9, 10。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">7. Idee</div>
+          <div class="opts"><button data-val="a">kurzes e</button><button data-val="b">langes e</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：langes e。</b><span class="basis">原文依据：原版录音 2.29 第 7 个词 „Idee“。</span> 解析：官方 Lösungen 8a+b：kurzes e: 1, 3, 5, 6, 11, 12 – langes e: 2, 4, 7, 8, 9, 10。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">8. neben</div>
+          <div class="opts"><button data-val="a">kurzes e</button><button data-val="b">langes e</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：langes e。</b><span class="basis">原文依据：原版录音 2.29 第 8 个词 „neben“。</span> 解析：官方 Lösungen 8a+b：kurzes e: 1, 3, 5, 6, 11, 12 – langes e: 2, 4, 7, 8, 9, 10。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">9. steht</div>
+          <div class="opts"><button data-val="a">kurzes e</button><button data-val="b">langes e</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：langes e。</b><span class="basis">原文依据：原版录音 2.29 第 9 个词 „steht“。</span> 解析：官方 Lösungen 8a+b：kurzes e: 1, 3, 5, 6, 11, 12 – langes e: 2, 4, 7, 8, 9, 10。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">10. reden</div>
+          <div class="opts"><button data-val="a">kurzes e</button><button data-val="b">langes e</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：langes e。</b><span class="basis">原文依据：原版录音 2.29 第 10 个词 „reden“。</span> 解析：官方 Lösungen 8a+b：kurzes e: 1, 3, 5, 6, 11, 12 – langes e: 2, 4, 7, 8, 9, 10。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">11. Zentrum</div>
+          <div class="opts"><button data-val="a">kurzes e</button><button data-val="b">langes e</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：kurzes e。</b><span class="basis">原文依据：原版录音 2.29 第 11 个词 „Zentrum“。</span> 解析：官方 Lösungen 8a+b：kurzes e: 1, 3, 5, 6, 11, 12 – langes e: 2, 4, 7, 8, 9, 10。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">12. Bett</div>
+          <div class="opts"><button data-val="a">kurzes e</button><button data-val="b">langes e</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：kurzes e。</b><span class="basis">原文依据：原版录音 2.29 第 12 个词 „Bett“。</span> 解析：官方 Lösungen 8a+b：kurzes e: 1, 3, 5, 6, 11, 12 – langes e: 2, 4, 7, 8, 9, 10。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 8b 规律（课本原题 + 结论）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本原题 8b：</b>eh oder ee spricht man □ immer lang. □ immer kurz. □ lang oder kurz. / e allein spricht man □ immer lang. □ immer kurz. □ lang oder kurz.<br>
+        <b>结论（从 8a 的答案归纳）：</b><i>eh</i> oder <i>ee</i> spricht man <b>immer lang</b>（mehr, sehr, steht 里的 eh 都读长音）；<i>e</i> allein spricht man <b>lang oder kurz</b>（reden, neben, Idee 读长音；gemütlich, hell, Bett, Zentrum 读短音，两种都有）。</p>
+      </div>
+<p class="otext"><span class="who">Übung 8c · Hören Sie und sprechen Sie nach（原版录音 2.30）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_9-8_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext" style="line-height:2">1. Der Student wohnt in einem Apartment im Zentrum.<br>2. Der Herd steht neben dem Regal.<br>3. Der Sessel ist gemütlich. Er steht vor dem Fenster.</p>
+      <p class="csub">练习 8c 的三句跟读材料（课本原样）：注意 Zentrum 里的短 e、neben 里的长 e、gemütlich 里的短 e。</p>
+    </article>
+
+    <!-- Hören 07 -->
+    <article class="card" id="hoeren07">
+      <span class="badge">课本 S. 156–157 · 练习 10 · 录音 2.31–2.35</span>
+      <h3 class="ctitle">Wer wohnt denn da? · 谁住在这里呀？（原版录音）</h3>
+      <p class="csub">先看 S. 156 的五张照片，把五条标题配给照片（练习 10a）；再听五位住户自述（10b，录音 2.31–2.35），每种住法都有优点和缺点。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s156-foto-a.jpg" alt="Foto A · Altbau 房子正面"><figcaption>A</figcaption></figure>
+        <figure><img src="assets/kb-s156-foto-b.jpg" alt="Foto B · Hochhaus 高层住宅"><figcaption>B</figcaption></figure>
+        <figure><img src="assets/kb-s156-foto-c.jpg" alt="Foto C · Fachwerkhaus 木框架房"><figcaption>C</figcaption></figure>
+      </div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s156-foto-d.jpg" alt="Foto D · Reihenhaus 联排别墅"><figcaption>D</figcaption></figure>
+        <figure><img src="assets/kb-s156-foto-e.jpg" alt="Foto E · Loft  loft 公寓"><figcaption>E</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 156 练习 10a 的五张照片，建筑特征与原图一致。</p>
+      <div class="task"><b>课本任务 10a：</b>Sehen Sie die Fotos an und ordnen Sie die Überschriften zu.（请看照片并匹配标题。）标题（课本原样）：1. Im Hochhaus zu Hause – ich sehe die ganze Stadt　2. Cool – wohnen im Loft, alles in einem Raum　3. Hallo Herr Nachbar! – Wohnen im Reihenhaus mit Garten　4. Altbauwohnung in der Stadt – Treppen aus Holz und hohe Decken　5. Fachwerkhaus – alles klein: Zimmer und Fenster</div>
+<div class="quiz">
+        <div class="qhead">✏️ 练习 10a 互动版 · Ordnen Sie die Überschriften zu. 给照片配标题。</div>
+        <div class="qitem" data-answer="d">
+          <div class="qstem">1. 图 A · 一栋华丽的老式公寓楼（Altbau，老楼立面）</div>
+          <div class="opts"><button data-val="a">1. Im Hochhaus zu Hause – ich sehe die ganze Stadt</button><button data-val="b">2. Cool – wohnen im Loft, alles in einem Raum</button><button data-val="c">3. Hallo Herr Nachbar! – Wohnen im Reihenhaus mit Garten</button><button data-val="d">4. Altbauwohnung in der Stadt – Treppen aus Holz und hohe Decken</button><button data-val="e">5. Fachwerkhaus – alles klein: Zimmer und Fenster</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：4. Altbauwohnung in der Stadt。</b><span class="basis">原文依据：照片 A 是典型的 Altbau 老楼；标题 4 说 „Treppen aus Holz und hohe Decken“。</span> 解析：官方 Lösungen 10a：A4。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. 图 B · 一栋高层住宅楼（Hochhaus，很多层）</div>
+          <div class="opts"><button data-val="a">1. Im Hochhaus zu Hause – ich sehe die ganze Stadt</button><button data-val="b">2. Cool – wohnen im Loft, alles in einem Raum</button><button data-val="c">3. Hallo Herr Nachbar! – Wohnen im Reihenhaus mit Garten</button><button data-val="d">4. Altbauwohnung in der Stadt – Treppen aus Holz und hohe Decken</button><button data-val="e">5. Fachwerkhaus – alles klein: Zimmer und Fenster</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：1. Im Hochhaus zu Hause。</b><span class="basis">原文依据：标题 1 „ich sehe die ganze Stadt“ 只有住在高层才看得到全城。</span> 解析：官方 Lösungen 10a：B1。</div>
+        </div>
+        <div class="qitem" data-answer="e">
+          <div class="qstem">3. 图 C · 木框架老房子（Fachwerkhaus，木梁外露）</div>
+          <div class="opts"><button data-val="a">1. Im Hochhaus zu Hause – ich sehe die ganze Stadt</button><button data-val="b">2. Cool – wohnen im Loft, alles in einem Raum</button><button data-val="c">3. Hallo Herr Nachbar! – Wohnen im Reihenhaus mit Garten</button><button data-val="d">4. Altbauwohnung in der Stadt – Treppen aus Holz und hohe Decken</button><button data-val="e">5. Fachwerkhaus – alles klein: Zimmer und Fenster</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：5. Fachwerkhaus – alles klein。</b><span class="basis">原文依据：照片 C 的木梁结构就是 Fachwerk；标题 5 说 „alles klein: Zimmer und Fenster“。</span> 解析：官方 Lösungen 10a：C5。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">4. 图 D · 一排相连的房子带小花园（Reihenhaus，联排）</div>
+          <div class="opts"><button data-val="a">1. Im Hochhaus zu Hause – ich sehe die ganze Stadt</button><button data-val="b">2. Cool – wohnen im Loft, alles in einem Raum</button><button data-val="c">3. Hallo Herr Nachbar! – Wohnen im Reihenhaus mit Garten</button><button data-val="d">4. Altbauwohnung in der Stadt – Treppen aus Holz und hohe Decken</button><button data-val="e">5. Fachwerkhaus – alles klein: Zimmer und Fenster</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：3. Hallo Herr Nachbar! – Wohnen im Reihenhaus mit Garten。</b><span class="basis">原文依据：照片 D 一户挨着一户，正是 Reihenhaus；标题 3 提到 mit Garten。</span> 解析：官方 Lösungen 10a：D3。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">5. 图 E · 一个开敞的大房间（Loft，全部在一个空间里）</div>
+          <div class="opts"><button data-val="a">1. Im Hochhaus zu Hause – ich sehe die ganze Stadt</button><button data-val="b">2. Cool – wohnen im Loft, alles in einem Raum</button><button data-val="c">3. Hallo Herr Nachbar! – Wohnen im Reihenhaus mit Garten</button><button data-val="d">4. Altbauwohnung in der Stadt – Treppen aus Holz und hohe Decken</button><button data-val="e">5. Fachwerkhaus – alles klein: Zimmer und Fenster</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：2. Cool – wohnen im Loft。</b><span class="basis">原文依据：标题 2 „alles in einem Raum“ 与照片 E 的开敞空间完全对应。</span> 解析：官方 Lösungen 10a：E2。</div>
+        </div>
+      </div>
+      <div class="task"><b>课本任务 10b：</b>Hören Sie die Bewohner. Machen Sie Notizen zu den Wohnungen und Häusern: Was sind die Vorteile? Was sind die Nachteile?（请听住户们说。记录这些住宅的信息：优点是什么？缺点是什么？）下面五段录音与照片一一对应（顺序打乱了，听的时候自己对号）。</div>
+<p class="otext"><span class="who">Bewohner 1 · Im Hochhaus zu Hause（原版录音 2.31）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_9-9_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><p class="otext"><span class="who">Bewohner 2 · Cool – wohnen im Loft（原版录音 2.32）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_9-10_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><p class="otext"><span class="who">Bewohner 3 · Hallo Herr Nachbar!（原版录音 2.33）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_9-11_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><p class="otext"><span class="who">Bewohner 4 · Altbauwohnung in der Stadt（原版录音 2.34）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_9-12_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><p class="otext"><span class="who">Bewohner 5 · Fachwerkhaus – alles klein（原版录音 2.35）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_9-13_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><div class="quiz">
+        <div class="qhead">✏️ 练习 10b 互动版 · Was sind die Nachteile? 各有什么缺点？</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">6. Bewohner 1 (Hochhaus): Was ist nicht gut? 高层住宅有什么不好？</div>
+          <div class="opts"><button data-val="a">Hier wohnen so viele Menschen. Ich kenne meine Nachbarn nicht.</button><button data-val="b">Die Zimmer sind dunkel.</button><button data-val="c">Die Wohnung ist im Winter kalt.</button><button data-val="d">Es gibt keinen Balkon.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Hier wohnen so viele Menschen. Ich kenne meine Nachbarn nicht.</b><span class="basis">原文依据（2.31）：„Was nicht so gut ist? Hier wohnen so viele Menschen. Meine Nachbarn kenne ich leider nicht, das finde ich nicht so schön.“</span> 解析：优点是看得到全城、房间亮。官方 Lösungen 10b（Hochhaus）：Nachteile: viele Menschen, man kennt die Nachbarn nicht。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">7. Bewohner 2 (Loft): Was ist nicht gut? Loft 有什么不好？</div>
+          <div class="opts"><button data-val="a">Im Winter ist die Wohnung oft kalt.</button><button data-val="b">Der Raum ist zu klein.</button><button data-val="c">Die Fenster sind zu klein.</button><button data-val="d">Die Nachbarn sind zu laut.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Im Winter ist die Wohnung oft kalt.</b><span class="basis">原文依据（2.32）：„Na ja, okay, im Winter ist die Wohnung oft kalt.“</span> 解析：优点是 Raum groß、Fenster groß、viel Platz、hell。官方 Lösungen 10b（Loft）：Nachteile: im Winter oft kalt。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">8. Bewohner 3 (Reihenhaus): Was ist nicht gut? 联排别墅有什么不好？</div>
+          <div class="opts"><button data-val="a">Die Häuser sehen alle gleich aus. Das ist ein bisschen langweilig.</button><button data-val="b">Der Garten ist zu groß.</button><button data-val="c">Die Kinder können nicht spielen.</button><button data-val="d">Das Haus ist zu alt.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Die Häuser sehen alle gleich aus. Das ist ein bisschen langweilig.</b><span class="basis">原文依据（2.33）：„die Häuser sehen alle gleich aus, das ist ein bisschen langweilig. Und … im Garten ist man nie wirklich allein.“</span> 解析：官方 Lösungen 10b（Reihenhaus）：Nachteile: alles sieht gleich aus, langweilig, man ist nie allein。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">9. Bewohner 4 (Altbauwohnung): Was ist nicht gut? 老式公寓有什么不好？</div>
+          <div class="opts"><button data-val="a">Man hört die Nachbarn und es gibt keinen Aufzug.</button><button data-val="b">Die Zimmer sind klein und dunkel.</button><button data-val="c">Die Decken sind zu niedrig.</button><button data-val="d">Die Nachbarn sind nicht nett.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Man hört die Nachbarn und es gibt keinen Aufzug.</b><span class="basis">原文依据（2.34）：„Man hört die Nachbarn und sie hören uns … Und es gibt keinen Aufzug, nur eine Treppe.“</span> 解析：优点是 Zimmer groß、Decken hoch、Nachbarn nett。官方 Lösungen 10b（Altbauwohnung）：Nachteile: man hört die Nachbarn, kein Aufzug。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">10. Bewohner 5 (Fachwerkhaus): Was ist nicht gut? 木框架房有什么不好？</div>
+          <div class="opts"><button data-val="a">Die Zimmer sind klein und etwas dunkel.</button><button data-val="b">Das Haus ist nicht schön.</button><button data-val="c">Das Haus hat keine Geschichte.</button><button data-val="d">Die Wohnung ist zu teuer.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Die Zimmer sind klein und etwas dunkel.</b><span class="basis">原文依据（2.35）：„die Zimmer sind klein und leider etwas dunkel. Und man muss an einem so alten Haus immer was machen.“</span> 解析：优点是 Haus hat Geschichte（über 200 Jahre alt）、sehr schön und gemütlich。官方 Lösungen 10b（Fachwerkhaus）：Nachteile 见折叠表。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 10b 官方笔记表（Lösungen · Vorteile / Nachteile）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>die Wohnung im Hochhaus:</b> Vorteile: man sieht über die ganze Stadt, Zimmer hell; Nachteile: viele Menschen, man kennt die Nachbarn nicht.<br>
+        <b>das Loft:</b> Vorteile: großes Zimmer und große Fenster, viel Platz, hell; Nachteile: im Winter oft kalt.<br>
+        <b>das Reihenhaus:</b> Vorteile: Haus mit Garten, gut für die Kinder, man kann grillen; Nachteile: alles sieht gleich aus, langweilig, man ist nie allein.<br>
+        <b>die Altbauwohnung:</b> Vorteile: schön, Zimmer groß, Decken hoch, Nachbarn nett, man kennt sich; Nachteile: man hört die Nachbarn, kein Aufzug.<br>
+        <b>das Fachwerkhaus:</b> Vorteile: Haus hat Geschichte, sehr schön und gemütlich; Nachteile: Zimmer klein und dunkel, man muss immer etwas am Haus machen（据录音 2.35 与答案册 Fachwerkhaus 条整理）。</p>
+      </div>
+    </article>
+
+    <!-- Hören 08 -->
+    <article class="card" id="hoeren08">
+      <span class="badge">Plattform 3 · 录音 2.36–2.37</span>
+      <h3 class="ctitle">Imperative &amp; Lied · 命令式复习与歌曲（原版录音）</h3>
+      <p class="csub">Plattform 3 是第 7–9 章的复习平台：2.36 是六句 „Wohin?“ 命令式（stellen + Akkusativ），正好复习本章语法；2.37 是本章的歌曲。</p>
+<p class="otext"><span class="who">Plattform 3 · Imperative（原版录音 2.36）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_9-14_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext" style="line-height:2">Stell den Computer ins Schlafzimmer, bitte.<br>Bringt den Herd in die Küche, bitte.<br>Bring die Lampe bitte ins Arbeitszimmer.<br>Bitte stellt das Regal in den Flur.<br>Stellt den Sessel ins Wohnzimmer.<br>Bitte bring den Teppich ins Schlafzimmer.</p>
+      <p class="csub">六句原文（课本 Transkript 原样）：注意命令式对 du 是 Stell/Bring，对 ihr 是 Bringt/Stellt；目的地一律 in + Akkusativ（ins / in den / in die）。</p>
+<p class="otext"><span class="who">Lied · „Like, like“ von Einshoch6（原版录音 2.37）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_9-15_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="csub">🎵 本章歌曲 „Like, like“（乐队 Einshoch6）。官方听力原文（Transkript）只标注了歌名与乐队，没有收录歌词文本，本页按惯例只放原版录音、不配逐句文本。听旋律、抓抓得住的词就好。</p>
+    </article>
+    <p style="text-align:center;color:var(--sub);font-size:13.5px;margin:6px 0 0">📌 课本 S. 158 的 „Die Netzwerk-WG“（练习 13–16，hören und sehen 视频部分）按本系列惯例不收录；S. 160–163 是 Kapitelwortschatz（章节词汇表），不在本页范围。</p>
+  </section>
+  <section class="end-card">
+    <div class="end-emoji">🎉</div>
+    <p>Kapitel 9 完成！本章的住房话题（找房、布置、方位介词与颜色、五种居住形式）都过了一遍。</p>
+    <p class="end-next">下一章（Kapitel 10 „Studium und Beruf“）</p>
+  </section>
+  <footer>Netzwerk neu A1 · 第 9 章 Lesen &amp; Hören 精讲 · Margitta专研</footer>
+</main>
+<script>
+// 逐句点译
+document.querySelectorAll('.sent').forEach(function(s){
+  s.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('.sentplay')) return;
+    s.classList.toggle('open');
+  });
+});
+// 阅读朗读按钮（单音频管理）
+var curAudio = null, curBtn = null;
+function resetPlayBtn(btn){
+  btn.classList.remove('playing');
+  btn.querySelector('.tri').textContent = '▶';
+}
+document.querySelectorAll('.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var src = btn.getAttribute('data-src');
+    if (curBtn === btn && curAudio){
+      if (curAudio.paused){ curAudio.play(); btn.classList.add('playing'); btn.querySelector('.tri').textContent = '❚❚'; }
+      else { curAudio.pause(); resetPlayBtn(btn); }
+      return;
+    }
+    if (curAudio){ curAudio.pause(); }
+    if (curBtn){ resetPlayBtn(curBtn); }
+    curAudio = new Audio(src);
+    curBtn = btn;
+    btn.classList.add('playing');
+    btn.querySelector('.tri').textContent = '❚❚';
+    curAudio.addEventListener('ended', function(){ resetPlayBtn(btn); curAudio = null; curBtn = null; });
+    curAudio.play();
+  });
+});
+// 原版音频变速（仍为原版录音）
+document.querySelectorAll('.rate-row').forEach(function(row){
+  var card = row.closest('.card');
+  var audio = card ? card.querySelector('audio.orig') : null;
+  if (!audio) return;
+  // 同一卡有两条音频时（1.3/1.4），rate-row 紧跟其前一条音频
+  var prev = row.previousElementSibling;
+  if (prev && prev.tagName === 'AUDIO') audio = prev;
+  row.querySelectorAll('.rate-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      audio.playbackRate = parseFloat(b.getAttribute('data-rate'));
+      row.querySelectorAll('.rate-btn').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+    });
+  });
+});
+// 单选互动题：即时判对错
+document.querySelectorAll('.qitem').forEach(function(item){
+  var answer = item.getAttribute('data-answer');
+  var opts = item.querySelectorAll('.opts button');
+  var fb = item.querySelector('.feedback');
+  var an = item.querySelector('.analysis');
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (item.classList.contains('done')) return;
+      item.classList.add('done');
+      var val = btn.getAttribute('data-val');
+      opts.forEach(function(b){
+        b.disabled = true;
+        if (b.getAttribute('data-val') === answer) b.classList.add('right');
+      });
+      if (val === answer){
+        fb.textContent = '✓ 回答正确！';
+        fb.className = 'feedback ok';
+      } else {
+        btn.classList.add('wrong');
+        fb.textContent = '✗ 不对，看看下面的解析。';
+        fb.className = 'feedback no';
+      }
+      if (an) an.classList.add('open');
+    });
+  });
+});
+// 多选题检查（练习 8b）
+document.querySelectorAll('.qmulti').forEach(function(q){
+  var correct = q.getAttribute('data-correct').split(',');
+  var btn = q.querySelector('.check-btn');
+  var score = q.querySelector('.score');
+  var an = q.querySelector('.analysis');
+  btn.addEventListener('click', function(){
+    var got = 0, total = correct.length;
+    q.querySelectorAll('.mlist li').forEach(function(li){
+      var cb = li.querySelector('input[type=checkbox]');
+      var should = correct.indexOf(cb.value) >= 0;
+      li.classList.remove('right','wrong','missed');
+      if (cb.checked && should){ li.classList.add('right'); got++; }
+      else if (cb.checked && !should){ li.classList.add('wrong'); }
+      else if (!cb.checked && should){ li.classList.add('missed'); }
+    });
+    score.textContent = '答对 ' + got + ' / ' + total + ' 句（绿色 = 选对，黄色 = 漏选，红色 = 多选）';
+    score.classList.add('show');
+    if (an) an.classList.add('open');
+  });
+});
+
+// 逐句点读（句首 🔊 小喇叭；与整篇播放器互斥，点按钮不触发翻译展开）
+var sentAudio = null, sentBtn = null;
+function resetSentBtn(){ if (sentBtn){ sentBtn.classList.remove('playing'); sentBtn = null; } }
+document.querySelectorAll('.sentplay').forEach(function(b){
+  b.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (typeof curAudio !== 'undefined' && curAudio){ curAudio.pause(); if (curBtn) resetPlayBtn(curBtn); curAudio = null; curBtn = null; }
+    if (sentBtn === b && sentAudio){
+      if (sentAudio.paused){ sentAudio.play(); b.classList.add('playing'); }
+      else { sentAudio.pause(); b.classList.remove('playing'); }
+      return;
+    }
+    if (sentAudio){ sentAudio.pause(); }
+    resetSentBtn();
+    sentAudio = new Audio(b.getAttribute('data-src'));
+    sentBtn = b;
+    b.classList.add('playing');
+    sentAudio.addEventListener('ended', function(){ b.classList.remove('playing'); if (sentBtn === b){ sentAudio = null; sentBtn = null; } });
+    sentAudio.play();
+  });
+});
+// 「看答案与解析」入口：未作答也可点开（默认全部隐藏）
+document.querySelectorAll('.qitem, .qmulti').forEach(function(item){
+  var an = item.querySelector('.analysis');
+  if (!an) return;
+  var rb = document.createElement('button');
+  rb.className = 'reveal-btn';
+  rb.type = 'button';
+  rb.textContent = '👀 看答案与解析';
+  rb.addEventListener('click', function(){
+    an.classList.toggle('open');
+    if (item.classList.contains('qitem') && an.classList.contains('open')){
+      var ans = item.getAttribute('data-answer');
+      item.querySelectorAll('.opts button').forEach(function(b){
+        if (b.getAttribute('data-val') === ans) b.classList.add('right');
+      });
+    }
+  });
+  an.parentNode.insertBefore(rb, an);
+});
+// 展开 / 收起
+document.querySelectorAll('.detail-toggle').forEach(function(t){
+  t.addEventListener('click', function(){
+    var d = t.nextElementSibling;
+    if (d && d.classList.contains('detail')) d.classList.toggle('open');
+  });
+});
+// 模块导航
+var navBtns = document.querySelectorAll('#modnav button');
+navBtns.forEach(function(b){
+  b.addEventListener('click', function(){
+    navBtns.forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on');
+    var el = document.getElementById(b.getAttribute('data-go'));
+    if (el) el.scrollIntoView({behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
