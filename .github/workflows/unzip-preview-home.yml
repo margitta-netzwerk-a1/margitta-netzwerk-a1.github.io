@@ -8,6 +8,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Unzip preview
         run: |
           unzip -o homepage-preview.zip -d .
@@ -23,4 +25,5 @@ jobs:
           git add -A
           git status --short
           git commit -m "Add homepage preview (preview-home)" || echo "Nothing to commit"
+          git pull --rebase
           git push
