@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netzwerk neu A1 · Kapitel 6 „Zeit mit Freunden“ · Lesen &amp; Hören 精讲</title>
+<style>
+:root{
+  --red:#DB2753; --red-d:#B81B41; --red-dd:#96122F; --red-deep:#74091F;
+  --teal:#1FA8A0; --orange:#F7941E; --orange-d:#E07B00; --yellow:#FFD98A;
+  --bg:#FDEEEC; --card:#FFFDF6; --ink:#2B2416; --sub:#6E6250; --line:#EFC9C2;
+  --cream:#FFF2EF; --mint:#FBE9E7; --shadow:0 6px 20px rgba(130,25,45,.14);
+  --top-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:env(safe-area-inset-bottom,0px)}
+button{font-family:inherit;cursor:pointer;border:none;background:none;min-height:2rem}
+a{color:inherit;text-decoration:none}
+img{display:block}
+/* ===== 顶栏（同 A2 单词带读站） ===== */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;color:#fff;background:linear-gradient(90deg,var(--red-deep) 0%,var(--red-dd) 22%,#CE1F47 55%,var(--red-dd) 85%,var(--red-deep) 100%);box-shadow:0 2px 10px rgba(116,9,31,.35)}
+.topbar-in{max-width:1160px;margin:0 auto;height:var(--top-h);display:flex;align-items:center;gap:12px;padding:0 18px}
+.brand-pill{background:#fff;color:var(--red-dd);font-weight:900;font-size:15px;border-radius:999px;padding:5px 14px;white-space:nowrap}
+.brand-pill .a1{color:var(--orange-d)}
+.topbar .tag{font-size:14.5px;font-weight:700;white-space:nowrap}
+.topbar .spacer{flex:1}
+.margitta{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.margitta img{width:34px;height:34px;flex:0 0 auto;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.margitta .pill{background:linear-gradient(180deg,#FFB02E,#F7941E);color:#fff;font-weight:900;font-size:14px;border-radius:999px;padding:6px 15px;box-shadow:0 3px 8px rgba(0,0,0,.22)}
+main{max-width:1160px;margin:0 auto;padding:calc(var(--top-h) + 26px) 20px 0}
+/* ===== 章首（同 A2 单元页头） ===== */
+.unit-head{text-align:center;padding:8px 6px 0}
+.unit-head .no{font-size:12.5px;font-weight:900;letter-spacing:2.5px;color:var(--red-dd)}
+.unit-head h1{font-size:clamp(28px,4.6vw,40px);font-weight:900;color:var(--red-deep);margin-top:10px;line-height:1.25}
+.unit-head .zh{font-size:17px;font-weight:700;color:var(--orange-d);margin-top:6px}
+.unit-head p{margin:14px auto 0;font-size:15px;color:#55403C;max-width:860px;line-height:1.85}
+.stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:20px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font-size:23px;color:var(--red-dd);font-weight:900}
+.stat span{font-size:13.5px;color:var(--sub)}
+.sec-title{font-size:clamp(23px,3.4vw,30px);font-weight:900;color:var(--red-deep);text-align:center;margin:44px 0 6px}
+.sec-sub{text-align:center;color:var(--sub);font-size:14px;margin-bottom:22px}
+/* ===== 五维横条（同 A2 站） ===== */
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;width:100%;max-width:1120px;margin:28px auto 0}
+.fcard{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%);border:3px solid var(--red);border-radius:16px;box-shadow:var(--shadow);padding:10px 10px 14px;text-align:center;overflow:hidden;transition:transform .22s ease,box-shadow .22s ease}
+.fcard:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 10px 26px rgba(130,25,45,.2)}
+.fcard img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:10px;background:var(--mint)}
+.fname{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 4px 0;line-height:1.35}
+.fname strong{font-size:17px;font-weight:900;color:var(--red-deep);letter-spacing:.02em}
+.fname span{font-size:13px;font-weight:400;color:var(--sub);line-height:1.35}
+@media(max-width:820px){
+  .five{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+  .fcard:last-child{grid-column:1/-1;width:calc((100% - 14px)/2);justify-self:center}
+  .fname strong{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.fcard{transition:none}.fcard:hover{transform:none}}
+.five .f{display:flex;align-items:stretch}
+.five .thumb{flex:0 0 138px;background:#fff;border-radius:16px 0 0 16px;padding:8px;display:flex}
+.five .thumb img{width:100%;height:100%;min-height:96px;object-fit:cover;border-radius:11px}
+.five .fbody{flex:1;background:linear-gradient(90deg,#CE1F47 0%,var(--red-dd) 55%,var(--red-deep) 100%);color:#fff;border-radius:0 16px 16px 0;padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
+.five .fbody h3{font-size:19px;font-weight:900;display:flex;align-items:baseline;gap:12px}
+.five .num{font-size:15px;font-weight:900;color:var(--yellow)}
+.five .fbody p{font-size:14.5px;margin-top:7px;opacity:.96;line-height:1.7}
+/* ===== 模块导航（同 A2 站） ===== */
+.modnav{position:sticky;top:var(--top-h);z-index:50;background:rgba(253,238,236,.96);backdrop-filter:blur(8px);margin:26px -20px 0;padding:12px 20px;display:flex;gap:9px;overflow-x:auto;scrollbar-width:none}
+.modnav::-webkit-scrollbar{display:none}
+.modnav button{flex:0 0 auto;padding:10px 18px;border-radius:999px;background:#fff;border:1.5px solid var(--red-d);font-size:15px;font-weight:700;color:var(--red-deep);min-height:44px;white-space:nowrap}
+.modnav button.on{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+.module{scroll-margin-top:calc(var(--top-h) + 72px)}
+.mod-head{margin:34px 2px 16px;text-align:center}
+.mod-head h2{font-size:25px;font-weight:900;color:var(--red-deep)}
+.mod-head .meta{color:var(--sub);font-size:14px;margin-top:6px;line-height:1.7;max-width:860px;margin-left:auto;margin-right:auto}
+.mod-head .meta b{color:var(--red-dd)}
+/* ===== 内容大卡（同 A2 站） ===== */
+.cards{display:flex;flex-direction:column;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);padding:22px 24px 24px;position:relative}
+.badge{display:inline-block;background:var(--red-dd);color:#fff;font-size:13px;font-weight:900;padding:6px 13px;border-radius:999px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.badge.orig{background:linear-gradient(180deg,#FFB02E,#F7941E)}
+.badge .star{color:#FFD23F}
+.card h3.ctitle{font-size:clamp(21px,3.6vw,26px);font-weight:900;line-height:1.35;color:var(--red-deep);margin-top:13px}
+.card .csub{font-size:14.5px;color:var(--sub);margin-top:5px;line-height:1.7}
+.task{margin-top:14px;background:var(--mint);border-radius:13px;padding:12px 15px;font-size:14.5px;line-height:1.75;color:#4A2126}
+.task b{color:var(--red-dd)}
+/* 原文与逐句对照 */
+.otext{margin-top:15px;font-size:16.5px;line-height:1.95}
+.otext .who{font-weight:900;color:var(--red-dd)}
+.sent{cursor:pointer;border-bottom:1.5px dotted #DCA9A2;border-radius:4px;padding:1px 1px}
+.sent:active{background:#FFE9E4}
+.sent .zh{display:none;font-size:14.5px;color:#8A5A00;background:#FFF2EF;border:1px solid #F3D2C8;border-radius:9px;padding:3px 10px;margin:3px 0 7px;line-height:1.6}
+.sent.open{background:#FFE9E4}
+.sent.open .zh{display:block}
+.hintline{font-size:12.5px;color:#B08A84;font-weight:700;margin-top:8px}
+/* 播放按钮（同 A2 站） */
+.btns{display:flex;gap:11px;margin-top:16px;flex-wrap:wrap}
+.play{background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:15.5px;font-weight:900;padding:12px 20px;border-radius:999px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 12px rgba(150,18,47,.3)}
+.play:active{filter:brightness(1.1)}
+.play.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.play .tri{font-size:12px}
+.passage{margin-top:16px;background:#FDF0F1;border:1.5px dashed #F2B8C4;border-radius:14px;padding:12px 14px}
+.passage-label{font-size:14px;font-weight:900;color:var(--red-dd);margin-bottom:9px}
+.passage .btns{margin-top:0}
+.sentplay{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:13px;border:none;cursor:pointer;vertical-align:middle;margin-right:5px;padding:0;box-shadow:0 2px 5px rgba(150,18,47,.3);flex:none}
+.sentplay:active{filter:brightness(1.15)}
+.sentplay.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.reveal-btn{margin-top:10px;background:#fff;border:1.5px solid var(--orange);color:var(--orange-d,#D97A06);font-weight:900;font-size:13.5px;border-radius:999px;padding:7px 16px;cursor:pointer}
+
+.audio-note{font-size:12.5px;color:#B08A84;font-weight:700;margin-top:9px}
+audio.orig{width:100%;margin-top:14px;height:44px}
+.rate-row{display:flex;gap:9px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.rate-row .rlab{font-size:13px;color:var(--sub);font-weight:700}
+.rate-btn{padding:7px 15px;border-radius:999px;background:#fff;border:1.5px solid var(--red-d);font-size:13.5px;font-weight:700;color:var(--red-deep);min-height:36px}
+.rate-btn.on{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+/* 互动题 */
+.quiz{margin-top:18px;border-top:1.5px dashed var(--line);padding-top:16px}
+.quiz .qhead{font-size:15.5px;font-weight:900;color:var(--red-dd);margin-bottom:6px}
+.qitem{padding:11px 0 4px}
+.qitem + .qitem{border-top:1px dashed #F6E0DA}
+.qstem{font-size:15.5px;font-weight:700;line-height:1.65}
+.qstem .de{font-weight:700}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.opts button{padding:9px 15px;border-radius:999px;background:#fff;border:1.5px solid #DCA9A2;border:1.5px solid #DCA9A2;font-size:14.5px;font-weight:700;color:var(--ink);min-height:42px}
+.opts button.right{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+.opts button.wrong{background:#C0392B;border-color:#C0392B;color:#fff}
+.opts button:disabled{opacity:.55;cursor:default}
+.opts button.right:disabled,.opts button.wrong:disabled{opacity:1}
+.feedback{font-size:14px;font-weight:900;margin-top:8px;display:none}
+.feedback.ok{display:block;color:var(--red-dd)}
+.feedback.no{display:block;color:#C0392B}
+.analysis{display:none;margin-top:9px;background:var(--cream);border:1px solid #F3D2C8;border-radius:13px;padding:12px 15px;font-size:14px;line-height:1.8;color:#55403C}
+.analysis.open{display:block}
+.analysis b{color:var(--red-deep)}
+.analysis .basis{color:#7A4d00}
+/* 多选题 */
+.qmulti .mlist{list-style:none;margin-top:8px}
+.qmulti .mlist li{padding:7px 10px;border-radius:10px;font-size:15px}
+.qmulti .mlist label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55}
+.qmulti input[type=checkbox]{width:19px;height:19px;margin-top:2px;accent-color:var(--red-dd);flex:0 0 auto}
+.qmulti li.right{background:var(--mint)}
+.qmulti li.wrong{background:#FDECEA}
+.qmulti li.missed{background:#FFE9E4}
+.check-btn{margin-top:12px;background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:15px;font-weight:900;padding:11px 26px;border-radius:999px;min-height:46px;box-shadow:0 4px 12px rgba(150,18,47,.3)}
+.score{font-size:14.5px;font-weight:900;color:var(--red-dd);margin-top:10px;display:none}
+.score.show{display:block}
+/* 展开区（同 A2 站） */
+.detail-toggle{margin-top:16px;width:100%;padding:13px;border-radius:999px;border:2px solid var(--red-d);color:var(--red-dd);font-size:15.5px;font-weight:900;background:#fff;min-height:50px}
+.detail-toggle:active{background:var(--mint)}
+.detail{display:none;margin-top:15px;border-top:1.5px dashed var(--line);padding-top:15px}
+.detail.open{display:block}
+.detail h4{font-size:15px;font-weight:900;color:var(--red-dd);margin:16px 0 6px;display:flex;align-items:center;gap:7px}
+.detail h4:first-child{margin-top:0}
+.detail h4 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:0 0 auto}
+.detail p{font-size:14.5px;line-height:1.8;color:#45322E}
+table.vocab{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+table.vocab th{background:var(--mint);color:var(--red-deep);text-align:left;padding:8px 10px;font-weight:900;border:1px solid #F3D3D9}
+table.vocab td{padding:8px 10px;border:1px solid #F6E0DA;vertical-align:top;line-height:1.6}
+table.vocab td.de{font-weight:700;color:var(--red-deep);white-space:nowrap}
+.pat{margin-top:9px;background:#FFE9E4;border:1px solid #F2C4B8;border-radius:13px;padding:11px 14px}
+.pat .pde{font-size:15px;font-weight:900;color:#7A2436}
+.pat .pzh{font-size:13.5px;color:#6E4A44;margin-top:2px;line-height:1.65}
+.wordnet{font-size:14px;line-height:1.9;color:#45322E}
+.wordnet b{color:var(--red-dd)}
+.end-card{margin-top:40px;text-align:center;background:var(--card);border:1.5px solid var(--red-d);border-radius:20px;padding:32px 22px}
+.end-card h3{font-size:21px;font-weight:900;color:var(--red-deep)}
+.end-card p{color:var(--sub);font-size:14.5px;margin:9px 0 4px;line-height:1.75}
+/* ===== 页脚（同 A2 站） ===== */
+.foot{margin-top:56px;background:#3A3A3A;color:#EDEDED;text-align:center;padding:26px 18px}
+.foot .l1{font-size:14px;font-weight:700}
+.foot .l2{font-size:12.5px;color:#BDBDBD;margin-top:6px;line-height:1.7}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+@media(max-width:600px){
+  main{padding-left:14px;padding-right:14px}
+  .modnav{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
+  .topbar .tag{display:none}
+  .topbar-in{padding:0 12px;gap:8px}
+  .brand-pill{font-size:14px;padding:5px 11px}
+  .margitta .pill{font-size:13px;padding:6px 12px}
+  .margitta img{width:34px;height:34px}
+  .five .thumb{flex-basis:104px}
+  .five .fbody{padding:16px 18px}
+  .five .fbody h3{font-size:17px}
+  .five .fbody p{font-size:13.5px}
+  .stats{gap:18px}
+  .card{padding:18px 16px 20px}
+  table.vocab td.de{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.kbfig{margin:14px 0 8px}
+.kbfig img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.kbfig figcaption,.kbcaption{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.6}
+.kbrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px;margin:14px 0 4px}
+.kbrow figure{margin:0}
+.kbrow img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.kbrow figcaption{font-size:12.5px;color:var(--sub);margin-top:5px;text-align:center}
+.uline{display:inline-block;min-width:230px;border-bottom:2px solid #E5A3B4;height:.9em;vertical-align:bottom}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand-pill">Netzwerk neu <span class="a1">A1</span></span>
+    <span class="tag">第 6 章 · Lesen &amp; Hören 精讲</span>
+    <span class="spacer"></span>
+    <span class="margitta"><img src="assets/margitta-avatar.jpg" alt="Margitta"><span class="pill">Margitta专研</span></span>
+  </div>
+</header>
+<main class="wrap">
+  <section class="unit-head">
+    <div class="unit-kicker">NETZWERK NEU A1 · KAPITEL 6</div>
+    <h1>Kapitel 6 „Zeit mit Freunden“<span class="h1sub">和朋友们在一起的时间 · Lesen &amp; Hören 精讲</span></h1>
+    <p class="unit-sub">课本第 100–109 页：给 Sofia 策划惊喜生日、写邀请邮件、在饭店点餐付账、德语区的酒馆文化、广播里的活动广告——阅读逐句精讲 + 原版听力，每道题都有原文依据。</p>
+    <div class="unit-stats"><span>📖 4 篇阅读</span><span>🎧 8 组原版听力（13 轨）</span><span>✏️ 53 道互动小题</span><span>🔊 105 条逐句朗读</span></div>
+  </section>
+  <section class="five" aria-label="五维精讲">
+    <div class="fcard"><img src="assets/five-1.jpg" alt="朗读真人秀 Reading Show"><div class="fname"><strong>朗读真人秀</strong><span>Reading Show</span></div></div>
+    <div class="fcard"><img src="assets/five-2.jpg" alt="听力大侦探 Listening Detective"><div class="fname"><strong>听力大侦探</strong><span>Listening Detective</span></div></div>
+    <div class="fcard"><img src="assets/five-3.jpg" alt="语法小工坊 Grammar Workshop"><div class="fname"><strong>语法小工坊</strong><span>Grammar Workshop</span></div></div>
+    <div class="fcard"><img src="assets/five-4.jpg" alt="词汇探险家 Vocabulary Explorer"><div class="fname"><strong>词汇探险家</strong><span>Vocabulary Explorer</span></div></div>
+    <div class="fcard"><img src="assets/five-5.jpg" alt="句型游乐场 Sentence Playground"><div class="fname"><strong>句型游乐场</strong><span>Sentence Playground</span></div></div>
+  </section>
+  <nav class="modnav"><a href="#lesen">📖 阅读精讲</a><a href="#kuk">🧩 句式与语法</a><a href="#hoeren">🎧 听力精讲</a></nav>
+  <section id="lesen">
+    <h2 class="modtitle">📖 Lesen 阅读精讲<span class="modtitle-sub">逐句点读 · 逐句翻译 · 互动练习</span></h2>
+
+    <!-- 章首导入 · S. 100-101 -->
+    <article class="card" id="vokabeln">
+      <span class="badge">课本 S. 100–101 · 章首导入</span>
+      <h3 class="ctitle">Freizeitaktivitäten · 业余时间活动（12 张猜图）</h3>
+      <p class="csub">本章从 12 张圆形特写照片开始：每张照片只露出一小部分，要猜出是哪种业余活动。先自己猜一遍，再点开折叠看官方答案。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s100-ratebilder.jpg" alt="课本猜图 · 12 张圆形特写照片，编号 1-12"><figcaption>练习 1a 的 12 张特写照片 · 编号 1–12</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 100–101 的十二张猜图：1 足球、2 桌游骰子、3 攀岩的手、4 电视遥控器、5 派对墨镜、6 自行车轮、7 手里的咖啡杯、8 游戏耳机、9 徒步靴、10 跑步机上的鞋、11 烧烤架、12 雪地里的滑雪板。</p>
+      <div class="task"><b>课本任务 1a：</b>Sehen Sie die Fotos an. Welche Freizeitaktivität passt? Raten Sie.（请看照片。哪种业余活动与之匹配？请猜一猜。）课本给的活动词：ins Fitness-Studio gehen | Fußball spielen | grillen | Spiele spielen | Ski fahren | klettern | feiern | Fahrrad fahren | wandern | einen Film sehen | ins Café gehen | Computer spielen。课本句式例子：<i>Ich glaube, Bild 1 ist … / Vielleicht ist Bild 5 …</i></div>
+      <button class="detail-toggle">练习 1a 官方答案 · 哪张图是哪种活动（点击看）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>官方 Lösungen 1a：</b>1 Fußball spielen（足球）· 2 Spiele spielen（玩桌游）· 3 klettern（攀岩）· 4 einen Film sehen（看电影，电视遥控器）· 5 feiern（庆祝，派对墨镜）· 6 Fahrrad fahren（骑自行车）· 7 ins Café gehen（去咖啡馆，咖啡杯）· 8 Computer spielen（玩电脑游戏，游戏耳机）· 9 wandern（徒步，徒步靴）· 10 ins Fitness-Studio gehen（去健身房，跑步机）· 11 grillen（烧烤）· 12 Ski fahren（滑雪）。</p>
+      </div>
+    </article>
+
+    <!-- Lesen 01 -->
+    <article class="card" id="lesen01">
+      <span class="badge">课本 S. 102 · 练习 3a</span>
+      <h3 class="ctitle">Eine Überraschung für Sofia · 给 Sofia 的惊喜（Marc 和 Anne 的聊天）</h3>
+      <p class="csub">Sofias Geburtstag. Lesen Sie: Was planen Marc und Anne?（Sofia 的生日。请读：Marc 和 Anne 在计划什么？）——这是一段手机聊天记录：Anne（卷发、戴眼镜）和 Marc（格子衬衫）在商量给 Sofia 一个惊喜。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s102-chat.jpg" alt="课本照片 · Anne 和 Marc 在看手机聊天"><figcaption>Anne（左）和 Marc（右）在手机上商量</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 102 练习 3a 的两张人物照片。</p>
+      <p class="otext"><br><span class="who">Anne：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hi Marc! Alles klar?<span class="zh">嗨，Marc！一切都好吗？</span></span><br><span class="who">Marc：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja, Anne! Bei dir auch?<span class="zh">挺好的，Anne！你呢？</span></span><br><span class="who">Anne：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja. Sofia hat nächste Woche Geburtstag – sie wird 30!<span class="zh">挺好。Sofia 下周过生日——她要满 30 岁了！</span></span><br><span class="who">Marc：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Echt? Wann denn?<span class="zh">真的？哪天？</span></span><br><span class="who">Anne：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am 16.7. Das ist ein Donnerstag.<span class="zh">7 月 16 日。那天是星期四。</span></span><br><span class="who">Marc：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und was möchtest du ihr schenken?<span class="zh">你想送她什么？</span></span><br><span class="who">Anne：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Einen Tag mit ihren Freunden. Kannst du helfen?<span class="zh">送她和朋友们一起度过的一天。你能帮忙吗？</span></span><br><span class="who">Marc：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Klar. Super Idee. Wann wollen wir feiern? Am Sonntag?<span class="zh">当然。好主意。我们什么时候庆祝？周日吗？</span></span><br><span class="who">Anne：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am 19.7.? Nein, das geht nicht.<span class="zh">7 月 19 日？不行，那天不行。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sofia besucht ihre Eltern.<span class="zh">Sofia 要去看她父母。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und am Freitag arbeitet sie.<span class="zh">而且周五她要上班。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dann feiern wir am Samstag.<span class="zh">那我们周六庆祝。</span></span><br><span class="who">Marc：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Okay, am Samstag. Also am 18.7. Und was machen wir?<span class="zh">好，周六。也就是 7 月 18 日。我们做些什么呢？</span></span><br><span class="who">Anne：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Eine Fahrradtour und ein Picknick.<span class="zh">一次骑行加一次野餐。</span></span><br><span class="who">Marc：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Klingt gut. Wen wollen wir einladen?<span class="zh">听起来不错。我们想邀请谁？</span></span></p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap06_Lesen01_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap06_Lesen01_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p><div class="quiz">
+        <div class="qhead">✏️ 练习 3a 互动版 · Was planen Marc und Anne? 他们计划什么？</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Was möchten Marc und Anne Sofia schenken? 他们想送 Sofia 什么？</div>
+          <div class="opts"><button data-val="a">Einen Tag mit ihren Freunden</button><button data-val="b">Ein Fahrrad</button><button data-val="c">Ein Picknick allein</button><button data-val="d">Einen Kuchen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Einen Tag mit ihren Freunden。</b><span class="basis">原文依据：Anne 说 „Einen Tag mit ihren Freunden.“</span> 解析：官方 Lösungen 3a：ein Geschenk für Sofias Geburtstag: einen Tag mit Freunden。骑行和野餐是这一天里的活动，不是礼物本身。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Wann hat Sofia Geburtstag? Sofia 的生日是哪天？</div>
+          <div class="opts"><button data-val="a">Am 16.7.</button><button data-val="b">Am 17.7.</button><button data-val="c">Am 18.7.</button><button data-val="d">Am 19.7.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Am 16.7.。</b><span class="basis">原文依据：„Am 16.7. Das ist ein Donnerstag.“</span> 解析：18.7. 是庆祝的日子，19.7. 是周日，别混。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Warum feiern sie nicht am Sonntag, dem 19.7.? 为什么不在周日（19.7.）庆祝？</div>
+          <div class="opts"><button data-val="a">Sofia besucht ihre Eltern.</button><button data-val="b">Sofia arbeitet am Sonntag.</button><button data-val="c">Marc kann nicht.</button><button data-val="d">Das Wetter ist schlecht.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Sofia besucht ihre Eltern.。</b><span class="basis">原文依据：„Am 19.7.? Nein, das geht nicht. Sofia besucht ihre Eltern.“</span> 解析：上班的是周五：„Und am Freitag arbeitet sie.“</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Was machen die Freunde am Samstag, dem 18.7.? 周六（18.7.）朋友们做什么？</div>
+          <div class="opts"><button data-val="a">Eine Fahrradtour und ein Picknick</button><button data-val="b">Sie gehen ins Kino</button><button data-val="c">Sie machen eine Party im Café</button><button data-val="d">Sie fahren ans Meer</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Eine Fahrradtour und ein Picknick。</b><span class="basis">原文依据：Anne 说 „Eine Fahrradtour und ein Picknick.“</span> 解析：去电影院是下雨时的备选方案（见 Lesen 02 的邀请邮件）。</div>
+        </div>
+      </div><button class="detail-toggle">练习 3b 原题与官方答案 · Ergänzen Sie die Sätze.（补全句子）</button>
+      <div class="detail"><p style="line-height:1.95"><b>课本原题 3b：</b>Was ist an den Tagen? Lesen Sie noch einmal. Ergänzen Sie die Sätze.（这些日子有什么事？请再读一遍，补全句子。）<br>
+    1. Am 16.7. ___ Sofia Geburtstag.<br>2. Sofia ___ am 17.7.<br>3. Am 18.7. ___ die Freunde mit Sofia.<br>4. Am 19.7. ___ Sofia ihre Eltern.<br>
+    <b>官方 Lösungen 3b：</b>1. hat（课本例子）2. arbeitet 3. feiern 4. besucht。解析：四个空分别来自原文 „sie wird 30 / Am 16.7.“（生日 → hat Geburtstag）、„am Freitag arbeitet sie“（17.7. 是周五）、„Dann feiern wir am Samstag“（18.7. 是周六）、„Sofia besucht ihre Eltern“（19.7.）。</p></div><button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail"><table class="vocab">
+          <tr><th>德语</th><th>词性</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">die Überraschung, -en</td><td>名词（阴性）</td><td>惊喜</td><td>eine Überraschung für Sofia</td></tr>
+          <tr><td class="de">der Geburtstag, -e</td><td>名词（阳性）</td><td>生日</td><td>Sofia hat nächste Woche Geburtstag</td></tr>
+          <tr><td class="de">schenken</td><td>动词</td><td>赠送</td><td>Was möchtest du ihr schenken?</td></tr>
+          <tr><td class="de">einladen, lädt ein</td><td>动词（可分）</td><td>邀请</td><td>Wen wollen wir einladen?</td></tr>
+          <tr><td class="de">die Fahrradtour, -en</td><td>名词（阴性）</td><td>骑行（游）</td><td>Eine Fahrradtour und ein Picknick</td></tr>
+          <tr><td class="de">das Picknick, -s</td><td>名词（中性）</td><td>野餐</td><td>Eine Fahrradtour und ein Picknick</td></tr>
+          <tr><td class="de">besuchen</td><td>动词</td><td>拜访、看望</td><td>Sofia besucht ihre Eltern</td></tr>
+        </table>
+        <p style="line-height:1.95"><b>核心句式：</b>Sie wird 30.（她要满 30 岁了。werden + 年龄）/ Das geht nicht.（那不行。）/ Klingt gut.（听起来不错。）/ Kannst du helfen?（你能帮忙吗？）</p></div>
+    </article>
+
+    <!-- Lesen 02 -->
+    <article class="card" id="lesen02">
+      <span class="badge">课本 S. 103 · 练习 6a</span>
+      <h3 class="ctitle">Die Einladung · 邀请邮件（Psst – eine Überraschung für Sofia）</h3>
+      <p class="csub">Die Einladung. Lesen Sie und beschreiben Sie: Was wollen die Freunde machen?（这封邀请。请读并描述：朋友们想做什么？）——Marc 和 Anne 把计划写成邮件发给所有朋友。</p>
+      <p class="otext"><span class="who">Betreff（主题）：Psst – eine Überraschung für Sofia</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hallo liebe Freunde von Sofia,<span class="zh">亲爱的 Sofia 的朋友们，你们好：</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sofia hat Geburtstag!<span class="zh">Sofia 要过生日了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Unsere Idee für das Geschenk ist ein Tag mit Freunden.<span class="zh">我们想送的礼物是：和朋友们一起度过一天。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Macht ihr mit?<span class="zh">你们参加吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir laden Sofia ein.<span class="zh">我们邀请 Sofia。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Unser Überraschungstag fängt am 18.7. um 10 Uhr an, Treffpunkt am Bahnhof.<span class="zh">惊喜日 7 月 18 日上午 10 点开始，集合地点在火车站。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir holen dann zusammen Sofia ab.<span class="zh">然后我们一起去接 Sofia。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir machen einen Ausflug mit dem Fahrrad und ein Picknick.<span class="zh">我们骑车出游，再野餐。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Getränke und Essen bringen wir mit.<span class="zh">饮料和食物我们来带。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Tag ist das Geschenk für Sofia – wir sammeln 10 € pro Person ein.<span class="zh">这一天就是送给 Sofia 的礼物——我们每人收 10 欧元。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bei Regen essen wir zusammen und gehen ins Kino.<span class="zh">如果下雨，我们就一起吃饭、去看电影。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir rufen morgens an oder schicken eine Nachricht.<span class="zh">我们早上会打电话或发消息。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hoffentlich könnt ihr alle mitkommen!<span class="zh">希望你们都能来！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Achtung: Sofia weiß nichts!<span class="zh">注意：Sofia 还什么都不知道！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Viele Grüße, Marc und Anne.<span class="zh">祝好，Marc 和 Anne。</span></span></p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap06_Lesen02_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap06_Lesen02_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p><div class="quiz">
+        <div class="qhead">✏️ 练习 6a 互动版 · Was wollen die Freunde machen? 朋友们想做什么？</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Was ist das Geschenk für Sofia? 送给 Sofia 的礼物是什么？</div>
+          <div class="opts"><button data-val="a">Ein Tag mit Freunden</button><button data-val="b">10 Euro</button><button data-val="c">Ein neues Fahrrad</button><button data-val="d">Ein Picknickkorb</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Ein Tag mit Freunden。</b><span class="basis">原文依据：„Unsere Idee für das Geschenk ist ein Tag mit Freunden.“ / „Der Tag ist das Geschenk für Sofia“</span> 解析：10 Euro 是每人凑的份子钱，不是礼物。官方 Lösungen 6a。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Wann fängt der Überraschungstag an? 惊喜日什么时候开始？</div>
+          <div class="opts"><button data-val="a">Am 18.7. um 10 Uhr</button><button data-val="b">Am 19.7. um 10 Uhr</button><button data-val="c">Am 18.7. um 9 Uhr</button><button data-val="d">Am 16.7. um 10 Uhr</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Am 18.7. um 10 Uhr。</b><span class="basis">原文依据：„Unser Überraschungstag fängt am 18.7. um 10 Uhr an, Treffpunkt am Bahnhof.“</span> 解析：fangen … an 是可分动词 anfangen，见 kurz und klar 板块。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Wo ist der Treffpunkt? 在哪里集合？</div>
+          <div class="opts"><button data-val="a">Am Bahnhof</button><button data-val="b">Bei Sofia zu Hause</button><button data-val="c">Im Café Anna</button><button data-val="d">Im Park</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Am Bahnhof。</b><span class="basis">原文依据：„Treffpunkt am Bahnhof“</span> 解析：集合之后大家一起去接 Sofia：„Wir holen dann zusammen Sofia ab.“</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Wie viel Geld sammeln sie pro Person ein? 每人收多少钱？</div>
+          <div class="opts"><button data-val="a">10 Euro</button><button data-val="b">5 Euro</button><button data-val="c">15 Euro</button><button data-val="d">20 Euro</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：10 Euro。</b><span class="basis">原文依据：„wir sammeln 10 € pro Person ein“</span> 解析：einsammeln 也是可分动词：sammeln … ein。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. Was machen sie bei Regen? 如果下雨，他们做什么？</div>
+          <div class="opts"><button data-val="a">Sie essen zusammen und gehen ins Kino</button><button data-val="b">Sie machen die Fahrradtour trotzdem</button><button data-val="c">Sie feiern bei Sofia zu Hause</button><button data-val="d">Sie sagen den Tag ab</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Sie essen zusammen und gehen ins Kino。</b><span class="basis">原文依据：„Bei Regen essen wir zusammen und gehen ins Kino.“</span> 解析：官方 Lösungen 6a：bei Regen: zusammen essen und ins Kino gehen。</div>
+        </div>
+      </div><button class="detail-toggle">练习 6b/6c · 可分动词（原题呈现 + 官方造句答案）</button>
+      <div class="detail"><p style="line-height:1.95"><b>课本 6b：</b>Markieren Sie die Verben mitmachen, einladen, anfangen, abholen, mitbringen, einsammeln, anrufen und mitkommen. Was ist besonders?（请标出这些动词。有什么特别之处？）——它们都是<b>可分动词</b>：前缀在句子里要拆到句末，如 <i>Wir laden Sofia <b>ein</b>. / Der Tag fängt um 10 Uhr <b>an</b>.</i><br>
+    <b>课本 6c：</b>Bilden Sie Sätze. Beginnen Sie mit den markierten Wörtern.（请造句。用标出的词开头。）官方 Lösungen 6c：<br>
+    1. Marc und Anne laden alle Freunde ein.<br>2. Der Tag fängt um 10 Uhr an.<br>3. Sie holen Sofia zusammen ab.<br>4. Das Essen bringen Marc und Anne mit.<br>5. Bei Regen rufen sie alle an.<br>6. Marc und Anne sammeln Geld ein.<br>7. Am Samstag können viele Freunde mitkommen.</p></div><button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail"><table class="vocab">
+          <tr><th>德语</th><th>词性</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">der Ausflug, -e</td><td>名词（阳性）</td><td>郊游、短途旅行</td><td>einen Ausflug mit dem Fahrrad</td></tr>
+          <tr><td class="de">abholen</td><td>动词（可分）</td><td>接（人）</td><td>Wir holen dann zusammen Sofia ab</td></tr>
+          <tr><td class="de">mitbringen</td><td>动词（可分）</td><td>带来、携带</td><td>Getränke und Essen bringen wir mit</td></tr>
+          <tr><td class="de">einsammeln</td><td>动词（可分）</td><td>收（钱）</td><td>wir sammeln 10 € pro Person ein</td></tr>
+          <tr><td class="de">anrufen</td><td>动词（可分）</td><td>打电话</td><td>Wir rufen morgens an</td></tr>
+          <tr><td class="de">die Nachricht, -en</td><td>名词（阴性）</td><td>消息</td><td>oder schicken eine Nachricht</td></tr>
+          <tr><td class="de">hoffentlich</td><td>副词</td><td>但愿、希望</td><td>Hoffentlich könnt ihr alle mitkommen!</td></tr>
+          <tr><td class="de">der Bahnhof, -e</td><td>名词（阳性）</td><td>火车站</td><td>Treffpunkt am Bahnhof</td></tr>
+        </table>
+        <p style="line-height:1.95"><b>核心句式：</b>Macht ihr mit?（你们参加吗？）/ Achtung: Sofia weiß nichts!（注意：Sofia 还什么都不知道！）/ Bei Regen …（如果下雨……）</p></div>
+    </article>
+
+    <!-- Lesen 03 -->
+    <article class="card" id="lesen03">
+      <span class="badge">课本 S. 106 · 练习 14a</span>
+      <h3 class="ctitle">Kneipen &amp; Co in D-A-CH · 德语区国家的酒馆</h3>
+      <p class="csub">Verschiedene Lokale. Lesen Sie die Texte und ergänzen Sie die Tabelle.（不同的餐饮场所。请读短文并补全表格。）——四种典型场所：Kaffeehaus（咖啡馆）、Biergarten（啤酒花园）、Strandbar（沙滩酒吧）、Kneipe（小酒馆）。读的时候只需找三个信息：Wo?（在哪里）Wann geöffnet?（何时营业）Essen und Trinken?（吃喝如何）</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s106-kaffeehaus.jpg" alt="课本照片 · 维也纳咖啡馆内部"><figcaption>Kaffeehaus · 维也纳咖啡馆</figcaption></figure>
+        <figure><img src="assets/kb-s106-biergarten.jpg" alt="课本照片 · 巴伐利亚啤酒花园"><figcaption>Biergarten · 啤酒花园</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 106 的咖啡馆与啤酒花园照片。</p>
+      <p class="otext"><span class="who">Kaffeehaus：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>In Wien gibt es viele Kaffeehäuser, sie sind typisch für Wien.<span class="zh">在维也纳有很多咖啡馆，它们是维也纳的典型代表。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dort trinkt man Kaffee, aber natürlich auch andere Getränke.<span class="zh">人们在那里喝咖啡，当然也喝其他饮料。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man kann auch richtig essen oder nur einen Kuchen bestellen.<span class="zh">可以正经吃一顿饭，也可以只点一块蛋糕。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Viele Menschen lesen im Kaffeehaus Zeitung oder treffen Freunde.<span class="zh">许多人在咖啡馆里看报纸或和朋友见面。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Kaffeehäuser haben meistens bis 23 Uhr geöffnet.<span class="zh">咖啡馆大多营业到晚上 11 点。</span></span>
+        <br><span class="who">Biergarten：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Biergärten sind typisch für Bayern.<span class="zh">啤酒花园是巴伐利亚的典型代表。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie haben nur im Sommer geöffnet.<span class="zh">它们只在夏天开放。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man sitzt draußen an langen Tischen und Bänken.<span class="zh">人们坐在户外的长桌和长凳旁。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Oft gibt es einen Spielplatz für Kinder.<span class="zh">那里常有儿童游乐场。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Getränke muss man dort kaufen, aber das Essen kann man auch selbst mitbringen.<span class="zh">饮料必须在那里买，但食物也可以自己带。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Im Biergarten ist Selbstbedienung, es gibt keine Kellner.<span class="zh">啤酒花园是自助式的，没有服务员。</span></span>
+      </p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s106-strandbar.jpg" alt="课本照片 · 河边的沙滩酒吧"><figcaption>Strandbar · 河边沙滩酒吧</figcaption></figure>
+        <figure><img src="assets/kb-s106-kneipe.jpg" alt="课本照片 · 小酒馆里的一桌朋友"><figcaption>Kneipe · 小酒馆</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 106 的沙滩酒吧与小酒馆照片。</p>
+      <p class="otext"><span class="who">Strandbar：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>In vielen Städten in D-A-CH gibt es im Sommer Strandbars.<span class="zh">在德语区许多城市，夏天都有沙滩酒吧。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie sind meistens an einem Fluss oder an einem See.<span class="zh">它们大多在河边或湖边。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man kann dort etwas trinken und auch essen.<span class="zh">人们可以在那里喝点东西，也可以吃点东西。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Strandbars haben nur bei Sonne und gutem Wetter geöffnet.<span class="zh">沙滩酒吧只在阳光明媚、天气好的时候开放。</span></span>
+        <br><span class="who">Kneipe：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kneipen gibt es überall.<span class="zh">小酒馆到处都有。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie haben meistens ab Nachmittag bis spät nachts geöffnet.<span class="zh">它们大多从下午营业到深夜。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am Abend ist es oft sehr voll und viele Leute stehen.<span class="zh">晚上那里常常很挤，许多人站着。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Es gibt kleine Gerichte, zum Beispiel Sandwiches, manchmal auch eine große Speisekarte.<span class="zh">那里有小吃，比如三明治，有时也有一份大菜单。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>In Wien heißen die Kneipen „Beisl“, in der Schweiz „Beiz“.<span class="zh">在维也纳，小酒馆叫 „Beisl“，在瑞士叫 „Beiz“。</span></span></p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap06_Lesen03_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap06_Lesen03_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p><div class="quiz">
+        <div class="qhead">✏️ 练习 14a 互动版 · Ergänzen Sie die Tabelle. 补全表格信息。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Wo gibt es viele Kaffeehäuser? 哪里有很多咖啡馆？</div>
+          <div class="opts"><button data-val="a">In Wien</button><button data-val="b">In München</button><button data-val="c">In Berlin</button><button data-val="d">In Zürich</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：In Wien。</b><span class="basis">原文依据：„In Wien gibt es viele Kaffeehäuser, sie sind typisch für Wien.“</span> 解析：官方 Lösungen 14a：Kaffeehaus: in Wien。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Wie lange haben die Kaffeehäuser meistens geöffnet? 咖啡馆大多营业到几点？</div>
+          <div class="opts"><button data-val="a">Bis 23 Uhr</button><button data-val="b">Bis 20 Uhr</button><button data-val="c">Bis Mitternacht</button><button data-val="d">Bis 18 Uhr</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bis 23 Uhr。</b><span class="basis">原文依据：„Die Kaffeehäuser haben meistens bis 23 Uhr geöffnet.“</span> 解析：官方 Lösungen 14a。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Was ist typisch für Bayern? 什么是巴伐利亚的典型代表？</div>
+          <div class="opts"><button data-val="a">Biergärten</button><button data-val="b">Strandbars</button><button data-val="c">Kaffeehäuser</button><button data-val="d">Museen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Biergärten。</b><span class="basis">原文依据：„Biergärten sind typisch für Bayern.“</span> 解析：咖啡馆是维也纳的典型，沙滩酒吧各地都有。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Was kann man im Biergarten selbst mitbringen? 在啤酒花园可以自己带什么？</div>
+          <div class="opts"><button data-val="a">Das Essen</button><button data-val="b">Die Getränke</button><button data-val="c">Die Kellner</button><button data-val="d">Die Tische</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Das Essen。</b><span class="basis">原文依据：„Getränke muss man dort kaufen, aber das Essen kann man auch selbst mitbringen.“</span> 解析：饮料必须买，食物可自带；而且那里没有服务员（Selbstbedienung）。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. Wann haben Strandbars geöffnet? 沙滩酒吧什么时候开放？</div>
+          <div class="opts"><button data-val="a">Nur bei Sonne und gutem Wetter</button><button data-val="b">Immer</button><button data-val="c">Nur im Winter</button><button data-val="d">Nur am Wochenende</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Nur bei Sonne und gutem Wetter。</b><span class="basis">原文依据：„Strandbars haben nur bei Sonne und gutem Wetter geöffnet.“</span> 解析：它们大多在河边或湖边：„an einem Fluss oder an einem See“。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">6. Wie heißen die Kneipen in Wien? 小酒馆在维也纳叫什么？</div>
+          <div class="opts"><button data-val="a">Beisl</button><button data-val="b">Beiz</button><button data-val="c">Biergarten</button><button data-val="d">Kaffeehaus</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Beisl。</b><span class="basis">原文依据：„In Wien heißen die Kneipen „Beisl“, in der Schweiz „Beiz“.“</span> 解析：Beiz 是瑞士的叫法。</div>
+        </div>
+      </div><button class="detail-toggle">练习 14a 官方表格答案 · die Tabelle (Wo? / Wann geöffnet? / Essen und Trinken?)</button>
+      <div class="detail"><p style="line-height:1.95"><b>官方 Lösungen 14a：</b><br>
+    <b>Kaffeehaus：</b>in Wien; meistens bis 23 Uhr geöffnet; Kaffee und andere Getränke, richtig essen oder Kuchen<br>
+    <b>Biergarten：</b>typisch für Bayern; nur im Sommer; Trinken ja, das Essen kann man selbst mitbringen oder dort kaufen<br>
+    <b>Strandbar：</b>in vielen Städten in Deutschland, meistens an einem Fluss oder an einem See; nur im Sommer, bei Sonne und gutem Wetter; etwas trinken und auch essen<br>
+    <b>Kneipe：</b>überall; ab Nachmittag bis spät in die Nacht geöffnet; kleine Gerichte, z. B. Sandwiches, manchmal auch eine große Speisekarte</p></div><button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail"><table class="vocab">
+          <tr><th>德语</th><th>词性</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">typisch (für)</td><td>形容词</td><td>典型的（代表）</td><td>sie sind typisch für Wien</td></tr>
+          <tr><td class="de">der Biergarten, -</td><td>名词（阳性）</td><td>啤酒花园</td><td>Biergärten sind typisch für Bayern</td></tr>
+          <tr><td class="de">die Bank, -e</td><td>名词（阴性）</td><td>长凳</td><td>an langen Tischen und Bänken</td></tr>
+          <tr><td class="de">der Spielplatz, -e</td><td>名词（阳性）</td><td>儿童游乐场</td><td>einen Spielplatz für Kinder</td></tr>
+          <tr><td class="de">die Selbstbedienung</td><td>名词（阴性）</td><td>自助服务</td><td>Im Biergarten ist Selbstbedienung</td></tr>
+          <tr><td class="de">die Strandbar, -s</td><td>名词（阴性）</td><td>沙滩酒吧</td><td>gibt es im Sommer Strandbars</td></tr>
+          <tr><td class="de">die Kneipe, -n</td><td>名词（阴性）</td><td>小酒馆</td><td>Kneipen gibt es überall</td></tr>
+          <tr><td class="de">das Gericht, -e</td><td>名词（中性）</td><td>菜肴</td><td>Es gibt kleine Gerichte</td></tr>
+        </table>
+        <p style="line-height:1.95"><b>核心句式：</b>Es gibt …（有……）/ Man kann dort …（人们可以在那里……）/ … haben bis … Uhr geöffnet.（……营业到……点。）</p></div>
+    </article>
+
+    <!-- Lesen 04 -->
+    <article class="card" id="lesen04">
+      <span class="badge">课本 S. 107 · 练习 15a</span>
+      <h3 class="ctitle">Was ist los in …? · 五则活动广告（信息不全！）</h3>
+      <p class="csub">Lesen Sie die Anzeigen. Wo fehlen diese Informationen?（请读这些广告。哪里缺了这些信息？）——五则广告 A–E 里，Preis（价格）、Ort（地点）、Uhrzeit（时间）、Datum（日期）有些没印全，空着的地方用 ___ 标出。听力 15b 的广播会把缺的信息补上（在 Hören 板块）。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s107-konzert.jpg" alt="课本照片 · 演唱会上的歌手"><figcaption>广告 A · Extra-Konzert 的歌手照片</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 107 广告 A 的演唱会照片。</p>
+      <p class="otext"><span class="who">A · EXTRA-KONZERT：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>EXTRA-KONZERT<span class="zh">特别演唱会</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mark Forster<span class="zh">Mark Forster（歌手名）</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>am ___ in der Stadthalle Wien<span class="zh">___ 在维也纳市政厅</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Tickets ab ___<span class="zh">门票 ___ 起</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Konzertbeginn 20 Uhr<span class="zh">演唱会 20 点开始</span></span>
+        <br><span class="who">B · Lange Museumsnacht：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Lange Museumsnacht am 28.8. in ___<span class="zh">8 月 28 日博物馆长夜，在 ___</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die lange Kultur-Nacht beginnt um ___ und endet um ___ früh.<span class="zh">文化长夜 ___ 点开始，___ 点结束（清晨）。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Alle Museen in der Stadt sind geöffnet und haben ein Extra-Programm.<span class="zh">城里所有博物馆都开放，还有特别节目。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Ticket kostet ___.<span class="zh">门票价格 ___。</span></span>
+        <br><span class="who">C · Open-Air-Kino am Zürichsee：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Open-Air-Kino am Zürichsee<span class="zh">苏黎世湖露天电影</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>bei gutem Wetter an jedem Abend im August um ___ Uhr<span class="zh">天气好时，八月每天晚上 ___ 点</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>am ___ und 22.8. Double Feature mit zwei Filmen<span class="zh">___ 和 8 月 22 日双片连映（两部电影）</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Eintritt ab 20 Uhr<span class="zh">20 点起入场</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Tickets für ___ Franken, Double Feature für 15,– Franken<span class="zh">门票 ___ 法郎，双片连映 15 法郎</span></span>
+        <br><span class="who">D · Marathon Erfurt：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Marathon Erfurt<span class="zh">埃尔福特马拉松</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>am ___<span class="zh">在 ___</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Laufen Sie durch Stadt und Natur und genießen Sie die besondere Atmosphäre!<span class="zh">穿越城市与自然奔跑，享受特别的氛围吧！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Anmeldung jetzt!<span class="zh">现在就报名！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Halbmarathon 33,– Euro, Marathon ___<span class="zh">半程马拉松 33 欧元，全程马拉松 ___</span></span>
+        <br><span class="who">E · Fußball Champions League：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Fußball Champions League am ___<span class="zh">足球欧冠联赛，在 ___</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>FC Bayern München : FC Basel<span class="zh">拜仁慕尼黑 对 巴塞尔</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Allianz Arena München. Beginn 20:45 Uhr.<span class="zh">慕尼黑安联球场。20:45 开始。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Karten für ___ bei uns! Ticketbox München<span class="zh">门票 ___，就在我们这里！慕尼黑 Ticketbox 售票处</span></span></p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap06_Lesen04_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap06_Lesen04_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p><div class="quiz">
+        <div class="qhead">✏️ 练习 15a 互动版 · 先读广告，找出印着的信息。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Wann beginnt das Konzert von Mark Forster? Mark Forster 的演唱会几点开始？</div>
+          <div class="opts"><button data-val="a">Um 20 Uhr</button><button data-val="b">Um 19 Uhr</button><button data-val="c">Um 21 Uhr</button><button data-val="d">Um 20:45 Uhr</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Um 20 Uhr。</b><span class="basis">原文依据：广告 A 印着 „Konzertbeginn 20 Uhr“</span> 解析：20:45 是足球比赛的开始时间（广告 E）。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Wo ist das Open-Air-Kino? 露天电影院在哪里？</div>
+          <div class="opts"><button data-val="a">Am Zürichsee</button><button data-val="b">In Wien</button><button data-val="c">In Erfurt</button><button data-val="d">In München</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Am Zürichsee。</b><span class="basis">原文依据：广告 C 标题 „Open-Air-Kino am Zürichsee“</span> 解析：门票用法郎（Franken），也对得上瑞士的苏黎世。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Was kostet der Halbmarathon in Erfurt? 埃尔福特半程马拉松多少钱？</div>
+          <div class="opts"><button data-val="a">33,– Euro</button><button data-val="b">39,– Euro</button><button data-val="c">15,– Franken</button><button data-val="d">80,– Euro</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：33,– Euro。</b><span class="basis">原文依据：广告 D 印着 „Halbmarathon 33,– Euro“</span> 解析：全程马拉松的价格广告里没印，要听广播 1.98 才知道（39 Euro）。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Welche Teams spielen in der Champions League? 欧冠里哪两支球队比赛？</div>
+          <div class="opts"><button data-val="a">FC Bayern München und FC Basel</button><button data-val="b">FC Bayern München und FC Wien</button><button data-val="c">FC Basel und FC Zürich</button><button data-val="d">FC Erfurt und FC Bayern München</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：FC Bayern München und FC Basel。</b><span class="basis">原文依据：广告 E „FC Bayern München : FC Basel“</span> 解析：比赛在慕尼黑的 Allianz Arena。</div>
+        </div>
+      </div><button class="detail-toggle">练习 15a 官方答案 · 哪则广告缺哪种信息？</button>
+      <div class="detail"><p style="line-height:1.95"><b>课本原题 15a：</b>Lesen Sie die Anzeigen. Wo fehlen diese Informationen?（价格 Preis、地点 Ort、时间 Uhrzeit、日期 Datum 分别在哪几则广告里缺失？）<br>
+    <b>官方 Lösungen 15a：</b>Preis（价格）: A, B, C, D, E（五则都缺）· Ort（地点）: B · Datum（日期）: A, C, D, E · Uhrzeit（时间）: B, C。<br>
+    解析：比如广告 A 印了地点（Stadthalle Wien）和时间（20 Uhr），但没印日期和票价；广告 B 印了日期（28.8.），但地点、时间、价格全缺——这些都要靠听力 15b 的广播补齐。</p></div><button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail"><table class="vocab">
+          <tr><th>德语</th><th>词性</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">die Anzeige, -n</td><td>名词（阴性）</td><td>广告、启事</td><td>Lesen Sie die Anzeigen</td></tr>
+          <tr><td class="de">der Eintritt</td><td>名词（阳性）</td><td>入场</td><td>Eintritt ab 20 Uhr</td></tr>
+          <tr><td class="de">die Anmeldung, -en</td><td>名词（阴性）</td><td>报名、登记</td><td>Anmeldung jetzt!</td></tr>
+          <tr><td class="de">die Atmosphäre</td><td>名词（阴性）</td><td>氛围</td><td>die besondere Atmosphäre</td></tr>
+          <tr><td class="de">der Franken, -</td><td>名词（阳性）</td><td>法郎（瑞士货币）</td><td>Tickets für … Franken</td></tr>
+          <tr><td class="de">die Karte, -n</td><td>名词（阴性）</td><td>票、卡片</td><td>Karten für … bei uns!</td></tr>
+        </table>
+        <p style="line-height:1.95"><b>核心句式：</b>… findet statt / beginnt um … Uhr.（……在……点开始。）/ Karten gibt es für … Euro.（门票……欧元。）/ Genießen Sie die besondere Atmosphäre!（享受这特别的氛围吧！命令式）</p></div>
+    </article>
+  </section>
+
+  <section id="kuk-wrap">
+    <!-- kurz und klar -->
+    <article class="card" id="kuk">
+      <span class="badge">课本 S. 109 · kurz und klar</span>
+      <h3 class="ctitle">本章重点句式与语法总结</h3>
+      <p class="csub">课本第 109 页 kurz und klar 的内容：Redemittel（交际句式）+ Grammatik（语法）。带 🔊 的句子都可以点读；带 „/“ 的句式录音读第一个版本，纯框架碎片（如 „Die Party ist am … in …“）照原样呈现、不配音。</p>
+      <p class="otext">
+        <br><span class="who">Redemittel · eine Einladung schreiben（写邀请）</span><br>
+        <span class="sent">Hallo …, / Liebe …, / Lieber …,<span class="zh">称呼：你好，……，/ 亲爱的……（阴性/阳性）</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir machen ein Fest.<span class="zh">我们办一个聚会。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir laden dich herzlich ein.<span class="zh">我们诚挚地邀请你。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hoffentlich hast du Zeit!<span class="zh">希望你有时间！</span></span>
+        <br><span class="sent">Die Party ist am … in … Wir fangen um … an.<span class="zh">框架句：聚会在……（日期）……（地点）。我们……点开始。</span></span>
+        <br><span class="sent">Kannst du / Könnt ihr … mitbringen?<span class="zh">框架句：你 / 你们能带……来吗？</span></span>
+        <br><span class="sent">Liebe Grüße / Viele Grüße / Herzliche Grüße<span class="zh">落款：亲切的问候 / 致以问候 / 衷心的问候</span></span>
+        <br><span class="who">Redemittel · Essen und Getränke bestellen und bezahlen（点餐与付账）</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Was möchten Sie trinken?<span class="zh">您想喝什么？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und für Sie?<span class="zh">您呢？（您点什么？）</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Möchten Sie auch etwas essen?<span class="zh">您还想吃点什么吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Für mich bitte ein Wasser.<span class="zh">请给我一杯水。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich hätte gern einen Apfelsaft.<span class="zh">我想要一杯苹果汁。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja. Ich möchte einen Salat, bitte.<span class="zh">好的。请给我一份沙拉。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Für mich bitte eine Suppe.<span class="zh">请给我一份汤。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Entschuldigung, kann ich bitte zahlen?<span class="zh">打扰一下，我可以付账吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zusammen, bitte!<span class="zh">一起付！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Stimmt so.<span class="zh">不用找了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Einen Moment, bitte.<span class="zh">请稍等。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja, gern.<span class="zh">好的，没问题。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zusammen oder getrennt?<span class="zh">一起付还是分开付？</span></span>
+        <br><span class="sent">Machen Sie … bitte. / … bitte.<span class="zh">框架句：请按……（金额）算。/ 给您……（金额）。（付小费时用）</span></span>
+        <br><span class="sent">Das macht (zusammen) … Euro.<span class="zh">框架句：一共……欧元。</span></span>
+        <br><span class="who">Redemittel · über ein Ereignis sprechen（谈论一件事）</span><br>
+        <span class="sent">fragen: Wie war …?<span class="zh">提问：……怎么样？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ist das Restaurant teuer?<span class="zh">这家餐厅贵吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hattet ihr Spaß?<span class="zh">你们玩得开心吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Es war super.<span class="zh">那太棒了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Es war nicht so gut.<span class="zh">不太好。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Essen war okay.<span class="zh">饭菜还行。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Kellner war nett.<span class="zh">服务员很友善。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir hatten viel Spaß.<span class="zh">我们玩得很开心。</span></span>
+        <br><span class="who">Grammatik · trennbare Verben 可分动词 例句</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie laden die Freunde ein.<span class="zh">他们邀请朋友们。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S25.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie holen Sofia ab.<span class="zh">他们去接 Sofia。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S26.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie wollen Sofia abholen.<span class="zh">他们想去接 Sofia。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S27.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Macht ihr mit?<span class="zh">你们参加吗？</span></span>
+        <br><span class="who">Grammatik · Personalpronomen im Akkusativ 人称代词宾格 例句</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S28.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich lade dich ein.<span class="zh">我邀请你。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S29.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Holst du mich ab?<span class="zh">你来接我吗？</span></span>
+        <br><span class="who">Grammatik · Präposition für + Akkusativ 例句</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S30.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Für wen ist das Wasser?<span class="zh">这水是给谁的？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S31.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Wasser ist für den Hund.<span class="zh">这水是给狗的。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S32.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Wasser ist für ihn.<span class="zh">这水是给他的。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读（合成音频，AI 配音，非原版录音）；点句子本身，展开 / 收起中文。</p>
+      <button class="detail-toggle">语法表（课本原样）· Ordinalzahlen: Datum 序数词与日期</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>Wann? Am …</b>（什么时候？在……日。）日期用序数词的 -en 形式：<br>
+        1. erst<b>en</b> · 2. zweit<b>en</b> · 3. dritt<b>en</b> · 4. viert<b>en</b> · 5. fünft<b>en</b> · 6. sechst<b>en</b> · 7. siebt<b>en</b> · 8. acht<b>en</b> · 9. neunt<b>en</b> · 10. zehnt<b>en</b> · 11. elft<b>en</b> · 12. zwölft<b>en</b> · 13. dreizehnt<b>en</b> · 14. vierzehnt<b>en</b> · 15. fünfzehnt<b>en</b> · 20. zwanzigst<b>en</b> · 21. einundzwanzigst<b>en</b> · 22. zweiundzwanzigst<b>en</b> · 30. dreißigst<b>en</b> · 31. einunddreißigst<b>en</b><br>
+        例（课本 S. 102 的框）：Ich habe am 15.11. Geburtstag. = Ich habe am fünfzehnten November / am fünfzehnten Elften Geburtstag.（我的生日是 11 月 15 日。）</p>
+      </div>
+      <button class="detail-toggle">语法表（课本原样）· trennbare Verben / Präteritum / Personalpronomen</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>trennbare Verben（可分动词）：</b>前缀在陈述句里拆到句末：Sie <b>laden</b> die Freunde <b>ein</b>. / Sie <b>holen</b> Sofia <b>ab</b>. 情态动词后保持完整：Sie <b>wollen</b> Sofia <b>abholen</b>. / Macht ihr <b>mit</b>? 本章的可分动词：ab|holen, an|fangen, an|rufen, ein|laden, ein|sammeln, mit|bringen, mit|kommen, mit|machen …<br>
+        <b>Präteritum: haben und sein（过去时）：</b>ich hatte / war · du hattest / warst · er/es/sie hatte / war · wir hatten / waren · ihr hattet / wart · sie/Sie hatten / waren<br>
+        <b>Personalpronomen im Akkusativ（人称代词第四格）：</b>ich → mich · du → dich · er → ihn · es → es · sie → sie · wir → uns · ihr → euch · sie/Sie → sie/Sie<br>
+        <b>Präposition für + Akkusativ：</b>Für wen ist das Wasser? – Das Wasser ist für <b>den</b> Hund / für <b>ihn</b>.</p>
+      </div>
+      <button class="detail-toggle">语法要点速记（中文）</button>
+      <div class="detail">
+        <p style="line-height:1.95">
+        <b>1. 日期</b>：问 Wann? 用 Am + 序数词 -en：Am dritten März.（3 月 3 日）；数字写法 16.7. 读作 am sechzehnten Siebten。<br>
+        <b>2. 可分动词</b>：动词变位在第二位，前缀去句末：Ich lade dich <b>ein</b>. 有情态动词时可分动词以原形站在句末、不拆开：Sie wollen Sofia <b>abholen</b>。<br>
+        <b>3. haben / sein 的过去时</b>：讲过去的事（晚餐怎么样）高频用 war / hatte：Das Essen <b>war</b> okay. Wir <b>hatten</b> viel Spaß.<br>
+        <b>4. 人称代词宾格 + für</b>：für 后面接 Akkusativ：für mich / dich / ihn / uns / euch。点餐句 „Für mich bitte …“ 就是这个结构。</p>
+      </div>
+    </article>
+  </section>
+  <section id="hoeren">
+    <h2 class="modtitle">🎧 Hören 听力精讲<span class="modtitle-sub">原版录音 · 原文与答案都藏在折叠里，先听再看</span></h2>
+
+    <!-- Hören 01 -->
+    <article class="card" id="hoeren01">
+      <span class="badge">课本 S. 101 · 练习 2a · 录音 1.86–1.89</span>
+      <h3 class="ctitle">Freizeitaktivitäten im Radio · 广播里说的业余活动（原版录音）</h3>
+      <p class="csub">Hören Sie. Um welche Freizeitaktivitäten geht es? Notieren Sie.（请听。这是指的哪些业余活动？请记录。）——四小段录音：两则活动广告、一段桌游、一段打电话约看电影。每段说的是哪种活动？</p>
+      <div class="task"><b>课本任务 2a：</b>Hören Sie. Um welche Freizeitaktivitäten geht es? Notieren Sie.（请听录音。这是指的哪些业余时间活动？请记录。）1. ______ 2. ______ 3. ______ 4. ______</div>
+<p class="otext"><span class="who">Übung 2a · Nummer 1（原版录音 1.86）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_6-1_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文 1.86（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><br><span class="who">1.86（活动广告 · 滑雪）：</span>
+        <span class="sent">Der Winter ist da, der Spaß im Schnee geht los.<span class="zh">冬天到了，雪地里的乐趣开始了。</span></span>
+        <span class="sent">Die Skiwelt Hochberg startet am 25. November.<span class="zh">Hochberg 滑雪世界 11 月 25 日开业。</span></span>
+        <span class="sent">Es gibt gratis Ski und Snowboards zum Testen.<span class="zh">有免费的滑雪板和单板滑雪板可以试用。</span></span>
+        <span class="sent">DJ Mudase ist auch dabei.<span class="zh">DJ Mudase 也会到场。</span></span></p></div><p class="otext"><span class="who">Übung 2a · Nummer 2（原版录音 1.87）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_6-2_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文 1.87（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><br><span class="who">1.87（桌游）：</span>
+        <span class="sent">Wer ist dran?<span class="zh">轮到谁了？</span></span>
+        <span class="sent">Du!<span class="zh">你！</span></span>
+        <span class="sent">Ich brauche eine Vier. Eins. Nur eine Eins. Keine Vier. Ich habe nie Glück!<span class="zh">我需要一个 4。掷出了 1。只有 1。不是 4。我从来没运气！</span></span>
+        <span class="sent">Fünf! Eins, zwei, drei, vier, fünf! Und tschühüss.<span class="zh">5！一、二、三、四、五！拜拜啦。</span></span>
+        <span class="sent">Immer ich. Das ist so gemein! Kurz vor dem Ziel muss ich raus.<span class="zh">总是我。太不公平了！眼看就要到终点了，我却得出局。</span></span></p></div><p class="otext"><span class="who">Übung 2a · Nummer 3（原版录音 1.88）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_6-3_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文 1.88（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><br><span class="who">1.88（活动广告 · 咖啡馆）：</span>
+        <span class="sent">Pause machen, Freunde treffen, einen Kaffee trinken?<span class="zh">想休息一下、和朋友见面、喝杯咖啡吗？</span></span>
+        <span class="sent">Das Café Anna in der Keplerstraße ist der richtige Ort für Sie.<span class="zh">开普勒大街的 Café Anna 正是适合您的地方。</span></span>
+        <span class="sent">Wir backen unsere Kuchen selbst.<span class="zh">我们的蛋糕都是自己烤的。</span></span>
+        <span class="sent">Im Café „Anna“ bekommen Sie feine Sachen in bester Qualität.<span class="zh">在 Café Anna，您能得到品质最好的精致食品。</span></span></p></div><p class="otext"><span class="who">Übung 2a · Nummer 4（原版录音 1.89）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_6-4_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文 1.89（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><br><span class="who">1.89（约看电影）：</span>
+        <span class="sent">Was machst du heute Abend? Hast du schon was vor?<span class="zh">你今晚做什么？已经有安排了吗？</span></span>
+        <span class="sent">Nein, nichts Besonderes.<span class="zh">没有，没什么特别的。</span></span>
+        <span class="sent">Ich möchte heute einen Film sehen. Hast du auch Lust? Kommst du zu mir?<span class="zh">我今天想看部电影。你也有兴趣吗？来我家吗？</span></span>
+        <span class="sent">Oh ja, das ist eine gute Idee. Wann?<span class="zh">哦，好啊，好主意。几点？</span></span>
+        <span class="sent">In zwei Stunden, um sieben?<span class="zh">两小时后，七点？</span></span>
+        <span class="sent">Ja, gut. Was möchtest du denn sehen? Und kann ich etwas mitbringen?<span class="zh">好。你想看什么？我能带点什么吗？</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 2a 互动版 · Um welche Freizeitaktivitäten geht es? 说的是哪些活动？</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Nummer 1 (1.86): Um welche Freizeitaktivität geht es? 第 1 段说的是哪种活动？</div>
+          <div class="opts"><button data-val="a">Ski fahren</button><button data-val="b">Spiele spielen</button><button data-val="c">ins Café gehen</button><button data-val="d">einen Film sehen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Ski fahren。</b><span class="basis">原文依据：„Die Skiwelt Hochberg startet am 25. November. Es gibt gratis Ski und Snowboards zum Testen.“</span> 解析：官方 Lösungen 2a：1. Ski fahren。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Nummer 2 (1.87): Um welche Freizeitaktivität geht es? 第 2 段说的是哪种活动？</div>
+          <div class="opts"><button data-val="a">Spiele spielen</button><button data-val="b">Ski fahren</button><button data-val="c">ins Café gehen</button><button data-val="d">einen Film sehen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Spiele spielen。</b><span class="basis">原文依据：„Ich brauche eine Vier. … Kurz vor dem Ziel muss ich raus.“</span> 解析：掷骰子、走棋、快到终点出局——是桌游。官方 Lösungen 2a：2. Spiele spielen。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Nummer 3 (1.88): Um welche Freizeitaktivität geht es? 第 3 段说的是哪种活动？</div>
+          <div class="opts"><button data-val="a">ins Café gehen</button><button data-val="b">Spiele spielen</button><button data-val="c">Ski fahren</button><button data-val="d">einen Film sehen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：ins Café gehen。</b><span class="basis">原文依据：„Pause machen, Freunde treffen, einen Kaffee trinken? Das Café Anna … ist der richtige Ort für Sie.“</span> 解析：官方 Lösungen 2a：3. ins Café gehen。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Nummer 4 (1.89): Um welche Freizeitaktivität geht es? 第 4 段说的是哪种活动？</div>
+          <div class="opts"><button data-val="a">einen Film sehen</button><button data-val="b">ins Café gehen</button><button data-val="c">Spiele spielen</button><button data-val="d">Ski fahren</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：einen Film sehen。</b><span class="basis">原文依据：„Ich möchte heute einen Film sehen. Hast du auch Lust?“</span> 解析：官方 Lösungen 2a：4. einen Film sehen。</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Hören 02 -->
+    <article class="card" id="hoeren02">
+      <span class="badge">课本 S. 102 · 练习 4a · 录音 1.90</span>
+      <h3 class="ctitle">Wann haben die Personen Geburtstag? · 谁的生日是哪天？（原版录音）</h3>
+      <p class="csub">Wann haben die Personen Geburtstag? Hören Sie und notieren Sie das Datum. Was ist besonders an den Geburtstagen?（这些人什么时候过生日？请听并记下日期。这些生日有什么特别之处？）——Marc、Susanne 和 Laura、Sven、Lena 依次说自己的生日。</p>
+      <div class="task"><b>课本任务 4a：</b>Marc ______ · Susanne und Laura ______ · Sven ______ · Lena ______（请听录音记下日期。）</div>
+<p class="otext"><span class="who">Übung 4a · Geburtstage（原版录音 1.90）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_6-5_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译；空格处就是要听出的日期）</button>
+        <div class="detail"><p class="otext"><br><span class="who">1.90（原文，日期已挖空——先听再看）：</span>
+        <span class="sent">Marc, wann hast du denn Geburtstag?<span class="zh">Marc，你生日是哪天？</span></span>
+        <span class="sent">Im Herbst – am ___. Und meine Freundin Susanne hat nur zwei Tage nach mir Geburtstag!<span class="zh">秋天，___。我女朋友 Susanne 的生日只比我晚两天！</span></span>
+        <span class="sent">Genau, ich habe am ___ – und meine Schwester Laura hat da auch Geburtstag!<span class="zh">没错，我是 ___——我姐姐 Laura 也是那天生日！</span></span>
+        <span class="sent">Echt? So ein Zufall!<span class="zh">真的？太巧了！</span></span>
+        <span class="sent">Nein, wir sind Zwillinge. Und du, Sven?<span class="zh">不，我们是双胞胎。你呢，Sven？</span></span>
+        <span class="sent">Ich habe am ___ Geburtstag.<span class="zh">我生日是 ___。</span></span>
+        <span class="sent">Oh! Da machst du bestimmt eine große Party!<span class="zh">哦！那你肯定会办个大派对！</span></span>
+        <span class="sent">Nein, eigentlich nicht. Aber meine Frau Lena feiert sehr gern, sie hat nämlich am ___ Geburtstag.<span class="zh">不，其实不会。不过我妻子 Lena 很喜欢庆祝，她生日是 ___。</span></span>
+        <span class="sent">So ein Pech für Lena! Da hat sie nur alle vier Jahre Geburtstag.<span class="zh">Lena 太不走运了！她每四年才过一次生日。</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 4a 互动版 · Notieren Sie das Datum. 记下日期。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Wann hat Marc Geburtstag? Marc 的生日是哪天？</div>
+          <div class="opts"><button data-val="a">Am 22.9.</button><button data-val="b">Am 24.9.</button><button data-val="c">Am 31.12.</button><button data-val="d">Am 29.2.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Am 22.9.。</b><span class="basis">原文依据：„Im Herbst – am 22.9. Und meine Freundin Susanne hat nur zwei Tage nach mir Geburtstag!“</span> 解析：官方 Lösungen 4a：Marc: 22.09.。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Was ist besonders an Susanne und Laura? Susanne 和 Laura 有什么特别之处？</div>
+          <div class="opts"><button data-val="a">Sie sind Zwillinge und haben am gleichen Tag Geburtstag.</button><button data-val="b">Sie haben am 29.2. Geburtstag.</button><button data-val="c">Sie feiern nie Geburtstag.</button><button data-val="d">Sie haben an Silvester Geburtstag.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Sie sind Zwillinge und haben am gleichen Tag Geburtstag.。</b><span class="basis">原文依据：„Nein, wir sind Zwillinge.“</span> 解析：两人都是 24.09.。官方 Lösungen 4a。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Wann hat Sven Geburtstag? Sven 的生日是哪天？</div>
+          <div class="opts"><button data-val="a">Am 31.12.</button><button data-val="b">Am 22.9.</button><button data-val="c">Am 24.9.</button><button data-val="d">Am 29.2.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Am 31.12.。</b><span class="basis">原文依据：„Ich habe am 31.12. Geburtstag.“</span> 解析：31.12. 是 Silvester（除夕）。官方 Lösungen 4a：Sven: 31.12.。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Warum hat Lena nur alle vier Jahre Geburtstag? 为什么 Lena 每四年才过一次生日？</div>
+          <div class="opts"><button data-val="a">Sie hat am 29.2. Geburtstag.</button><button data-val="b">Sie feiert nicht gern.</button><button data-val="c">Sie hat an Silvester Geburtstag.</button><button data-val="d">Sie ist ein Zwilling.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Sie hat am 29.2. Geburtstag.。</b><span class="basis">原文依据：„sie hat nämlich am 29.2. Geburtstag. … Da hat sie nur alle vier Jahre Geburtstag.“</span> 解析：2 月 29 日只在闰年（Schaltjahr）出现。官方 Lösungen 4a：Lena: 29.2.。</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Hören 03 -->
+    <article class="card" id="hoeren03">
+      <span class="badge">课本 S. 102 · 练习 5a/5b · 录音 1.91–1.92</span>
+      <h3 class="ctitle">ei, eu, au · 听音辨名（原版录音）</h3>
+      <p class="csub">ei, eu, au. Wann haben die Personen Geburtstag? Hören Sie und verbinden Sie.（ei、eu、au。这些人什么时候过生日？请听并连线。）——六个人的姓只差一个元音组合：Rauter / Reuter / Reiter，Beimer / Beumer / Baumer。听清元音，才能对上号。</p>
+      <div class="task"><b>课本任务 5a：</b>Herr Rauter ___ · Herr Reuter ___ · Herr Reiter ___ · Frau Beimer ___ · Frau Beumer ___ · Frau Baumer ___（月份：März / April / Mai / Juni / Juli / August）</div>
+<p class="otext"><span class="who">Übung 5a · ei, eu, au（原版录音 1.91）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_6-6_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文 1.91（点开核对 · 句子可点出翻译；空格处就是要听出的月份）</button>
+        <div class="detail"><p class="otext"><br><span class="who">1.91（原文，月份已挖空——先听再看）：</span>
+        <span class="sent">Herr Rauter hat im ___ Geburtstag.<span class="zh">Rauter 先生 ___ 月过生日。</span></span>
+        <span class="sent">Herr Reuter feiert im ___ seinen Geburtstag.<span class="zh">Reuter 先生 ___ 月过生日。</span></span>
+        <span class="sent">Herr Reiter hat im ___ Geburtstag.<span class="zh">Reiter 先生 ___ 月过生日。</span></span>
+        <span class="sent">Frau Beimer feiert ihren Geburtstag im ___.<span class="zh">Beimer 女士 ___ 月过生日。</span></span>
+        <span class="sent">Frau Beumer hat im ___ Geburtstag.<span class="zh">Beumer 女士 ___ 月过生日。</span></span>
+        <span class="sent">Frau Baumer feiert ihren Geburtstag auch im ___.<span class="zh">Baumer 女士也是 ___ 月过生日。</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 5a 互动版 · Hören Sie und verbinden Sie. 请听并连线。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Herr Rauter hat Geburtstag im ___. Rauter 先生几月过生日？</div>
+          <div class="opts"><button data-val="a">April</button><button data-val="b">März</button><button data-val="c">Mai</button><button data-val="d">Juni</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：April。</b><span class="basis">原文依据：录音 1.91 „Herr Rauter hat im April Geburtstag.“</span> 解析：官方 Lösungen 5a：Herr Rauter im April。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Herr Reuter hat Geburtstag im ___. Reuter 先生几月过生日？</div>
+          <div class="opts"><button data-val="a">Juni</button><button data-val="b">April</button><button data-val="c">August</button><button data-val="d">März</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Juni。</b><span class="basis">原文依据：录音 1.91 „Herr Reuter feiert im Juni seinen Geburtstag.“</span> 解析：官方 Lösungen 5a：Herr Reuter im Juni。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Herr Reiter hat Geburtstag im ___. Reiter 先生几月过生日？</div>
+          <div class="opts"><button data-val="a">März</button><button data-val="b">Mai</button><button data-val="c">Juni</button><button data-val="d">April</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：März。</b><span class="basis">原文依据：录音 1.91 „Herr Reiter hat im März Geburtstag.“</span> 解析：官方 Lösungen 5a：Herr Reiter im März。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Frau Beimer hat Geburtstag im ___. Beimer 女士几月过生日？</div>
+          <div class="opts"><button data-val="a">Mai</button><button data-val="b">Juli</button><button data-val="c">März</button><button data-val="d">August</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Mai。</b><span class="basis">原文依据：录音 1.91 „Frau Beimer feiert ihren Geburtstag im Mai.“</span> 解析：官方 Lösungen 5a：Frau Beimer im Mai。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. Frau Beumer und Frau Baumer haben Geburtstag im ___. Beumer 和 Baumer 女士几月过生日？</div>
+          <div class="opts"><button data-val="a">August</button><button data-val="b">Juli</button><button data-val="c">Juni</button><button data-val="d">Mai</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：August。</b><span class="basis">原文依据：录音 1.91 „Frau Beumer hat im August Geburtstag. Frau Baumer feiert ihren Geburtstag auch im August.“</span> 解析：官方 Lösungen 5a：Frau Beumer und Frau Baumer im August。</div>
+        </div>
+      </div><button class="detail-toggle">⚠️ 教材出入说明 · 课本上的手写答案与录音不一致</button>
+      <div class="detail"><p style="line-height:1.95">课本 S. 102 的 5a 旁边印着手写连线（Rauter–März、Reuter–April、Reiter–Mai、Beimer–Juni、Beumer–Juli、Baumer–August），那是<b>学生写错的答案</b>：与原版录音 1.91 和官方 Lösungen 5a 都对不上。本页一律以录音和官方 Lösungen 为准：Rauter–April、Reuter–Juni、Reiter–März、Beimer–Mai、Beumer–August、Baumer–August。</p></div><p class="otext"><span class="who">Übung 5b · Hören Sie und sprechen Sie nach（原版录音 1.92）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_6-7_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文 1.92（点开核对 · 句子可点出翻译；请跟读，注意 ei/eu/au 的发音）</button>
+        <div class="detail"><p class="otext"><br><span class="who">1.92（跟读原文）：</span>
+        <span class="sent">Meine Freundin Leela hat im Mai Geburtstag.<span class="zh">我的朋友 Leela 五月过生日。</span></span>
+        <span class="sent">Mein Freund Klaus hat auch im Mai Geburtstag.<span class="zh">我的朋友 Klaus 也是五月生日。</span></span>
+        <span class="sent">Klaus und Leela feiern zusammen am 9. Mai.<span class="zh">Klaus 和 Leela 一起在 5 月 9 日庆祝。</span></span>
+        <span class="sent">Heute feiert mein Freund Paul Geburtstag.<span class="zh">今天我的朋友 Paul 过生日。</span></span>
+        <span class="sent">Wann hat deine Freundin Laura Geburtstag?<span class="zh">你的朋友 Laura 生日是哪天？</span></span></p></div>
+    </article>
+
+    <!-- Hören 04 -->
+    <article class="card" id="hoeren04">
+      <span class="badge">课本 S. 104 · 练习 10a · 录音 1.93</span>
+      <h3 class="ctitle">Die Bestellung · 点餐（原版录音）</h3>
+      <p class="csub">Die Bestellung. Hören Sie das Gespräch. Was bestellen Jan und Leela? Kreuzen Sie an.（点餐。请听对话。Jan 和 Leela 点了什么？请打叉。）——Jan 请 Leela 吃饭，还有一位特殊客人：小狗 Tobi 也渴了。先看上方 Lesen 板块前的漫画（练习 9）：他们为什么没去成 „Figaro“ 餐厅？</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s104-restaurant.jpg" alt="课本漫画 · Jan 和 Leela 在餐厅门口与咖啡馆里"><figcaption>练习 9 · Jan、Leela 和小狗 Tobi（A–C）</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 104 练习 9 的三格漫画：A 在餐厅门口（门上有 „HUNDE VERBOTEN“ 禁止带狗的牌子）；B 两人看着牌子发愁；C 换到咖啡馆里吃饭，Tobi 在桌子下面喝水。</p>
+      <div class="task"><b>课本任务 10a：</b>Was bestellen Jan und Leela?（Jan 和 Leela 点什么？）1. Apfelsaftschorle 2. Cola 3. Wasser 4. Salat mit Käse 5. Pizza mit Gemüse —— 每样是谁点的？</div>
+<p class="otext"><span class="who">Übung 10a · Die Bestellung（原版录音 1.93）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_6-8_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><br><span class="who">1.93（原文）：</span>
+        <span class="sent">Kellner: Guten Abend.<span class="zh">服务员：晚上好。</span></span>
+        <span class="sent">Jan: Hallo. Wir möchten bestellen.<span class="zh">Jan：你好。我们想点餐。</span></span>
+        <span class="sent">Kellner: Ja, gern. Was möchten Sie trinken?<span class="zh">服务员：好的。你们想喝什么？</span></span>
+        <span class="sent">Jan: Für mich bitte eine Apfelsaftschorle. Und für dich, Leela? Ich lade dich ein.<span class="zh">Jan：请给我一杯苹果汁汽水。你呢，Leela？我请你。</span></span>
+        <span class="sent">Leela: Oh, danke! Bitte eine Cola.<span class="zh">Leela：哦，谢谢！请给我一杯可乐。</span></span>
+        <span class="sent">Kellner: Und was möchten Sie essen?<span class="zh">服务员：你们想吃什么？</span></span>
+        <span class="sent">Leela: Für mich bitte einen Salat mit Käse.<span class="zh">Leela：请给我一份奶酪沙拉。</span></span>
+        <span class="sent">Kellner: Gern. Und für Sie?<span class="zh">服务员：好的。您呢？</span></span>
+        <span class="sent">Jan: Für mich bitte eine Pizza mit Gemüse.<span class="zh">Jan：请给我一份蔬菜比萨。</span></span>
+        <span class="sent">Kellner: Also: ein Salat mit Käse und einmal Pizza mit Gemüse.<span class="zh">服务员：好的：一份奶酪沙拉和一份蔬菜比萨。</span></span>
+        <span class="sent">Jan: Können Sie auch Wasser für den Hund bringen?<span class="zh">Jan：您能给狗也带点水吗？</span></span>
+        <span class="sent">Kellner: Für wen?<span class="zh">服务员：给谁？</span></span>
+        <span class="sent">Jan: Für den Hund, er hat auch Durst.<span class="zh">Jan：给狗，它也渴了。</span></span>
+        <span class="sent">Kellner: Ja, natürlich, ich bringe gleich Wasser für ihn.<span class="zh">服务员：当然，我马上给它拿水。</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 10a 互动版 · Was bestellen Jan und Leela? 他们点什么？</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Wer bestellt eine Apfelsaftschorle? 谁点苹果汁汽水？</div>
+          <div class="opts"><button data-val="a">Jan</button><button data-val="b">Leela</button><button data-val="c">der Hund Tobi</button><button data-val="d">der Kellner</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Jan。</b><span class="basis">原文依据：„Für mich bitte eine Apfelsaftschorle.“（Jan 说的）</span> 解析：官方 Lösungen 10a：Jan: eine Apfelsaftschorle, Pizza mit Gemüse。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Wer bestellt eine Cola? 谁点可乐？</div>
+          <div class="opts"><button data-val="a">Leela</button><button data-val="b">Jan</button><button data-val="c">der Hund Tobi</button><button data-val="d">der Kellner</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Leela。</b><span class="basis">原文依据：„Oh, danke! Bitte eine Cola.“（Leela 说的）</span> 解析：Jan 说 „Ich lade dich ein.“（我请你），所以 Leela 点单。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Wer bestellt einen Salat mit Käse? 谁点奶酪沙拉？</div>
+          <div class="opts"><button data-val="a">Leela</button><button data-val="b">Jan</button><button data-val="c">der Hund Tobi</button><button data-val="d">der Kellner</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Leela。</b><span class="basis">原文依据：„Für mich bitte einen Salat mit Käse.“（Leela 说的）</span> 解析：官方 Lösungen 10a：Leela: Cola, Salat mit Käse。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Wer bestellt eine Pizza mit Gemüse? 谁点蔬菜比萨？</div>
+          <div class="opts"><button data-val="a">Jan</button><button data-val="b">Leela</button><button data-val="c">der Hund Tobi</button><button data-val="d">der Kellner</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Jan。</b><span class="basis">原文依据：„Für mich bitte eine Pizza mit Gemüse.“（Jan 说的）</span> 解析：服务员复述时也确认了：„ein Salat mit Käse und einmal Pizza mit Gemüse“。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. Für wen ist das Wasser? 水是给谁的？</div>
+          <div class="opts"><button data-val="a">Für den Hund Tobi</button><button data-val="b">Für Jan</button><button data-val="c">Für Leela</button><button data-val="d">Für den Kellner</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Für den Hund Tobi。</b><span class="basis">原文依据：„Für den Hund, er hat auch Durst.“</span> 解析：官方 Lösungen 10a：（Hund: Wasser）。这也是本章语法 für + Akkusativ 的例子。</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Hören 05 -->
+    <article class="card" id="hoeren05">
+      <span class="badge">课本 S. 104 · 练习 10b · 录音 1.94</span>
+      <h3 class="ctitle">Personalpronomen im Akkusativ · 人称代词宾格（原版录音）</h3>
+      <p class="csub">Personalpronomen im Akkusativ. Hören Sie noch einmal einen Teil des Gesprächs aus 10a. Ergänzen Sie.（人称代词的第四格。请再听一遍 10a 对话中的一段并填空。）——同一段点餐对话，这次注意 mich / dich / ihn 这些小词。</p>
+<p class="otext"><span class="who">Übung 10b · Personalpronomen im Akkusativ（原版录音 1.94）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_6-9_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><div class="quiz">
+        <div class="qhead">✏️ 练习 10b 互动版 · Ergänzen Sie die Personalpronomen. 填入人称代词宾格。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Jan sagt zu Leela: „Ich lade ___ ein.“ Jan 对 Leela 说：「我请 ___。」</div>
+          <div class="opts"><button data-val="a">dich</button><button data-val="b">mich</button><button data-val="c">ihn</button><button data-val="d">uns</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：dich。</b><span class="basis">原文依据：录音 1.94 „Und für dich, Leela? Ich lade dich ein.“</span> 解析：对 Leela 说话，用 du 的宾格 dich。官方 Lösungen 10b 第 3 个空。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Der Kellner sagt: „ich bringe gleich Wasser für ___.“ 服务员说：「我马上给 ___ 拿水。」</div>
+          <div class="opts"><button data-val="a">ihn</button><button data-val="b">dich</button><button data-val="c">mich</button><button data-val="d">sie</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：ihn。</b><span class="basis">原文依据：录音 1.94 „Ja, natürlich, ich bringe gleich Wasser für ihn.“</span> 解析：ihn 指小狗 Tobi（der Hund，阳性）。官方 Lösungen 10b 最后一个空。</div>
+        </div>
+      </div><button class="detail-toggle">练习 10b 课本原题（填空式 · 原样呈现）与官方答案</button>
+      <div class="detail"><p style="line-height:1.95"><b>课本原题 10b</b>（对话原文，空出人称代词）：<br>
+    ○ Was möchten Sie trinken?<br>● Für ___ bitte eine Apfelsaftschorle. Und für ___, Leela? Ich lade ___ ein.<br>△ Oh, danke! Bitte eine Cola.<br>○ Und was möchten Sie essen?<br>△ Für ___ bitte einen Salat mit Käse.<br>○ Gern. Und für ___?<br>● Für ___ bitte eine Pizza mit Gemüse. Können Sie auch Wasser für den Hund bringen?<br>○ Ja, natürlich, ich bringe gleich Wasser für ___.<br>
+    <b>官方 Lösungen 10b（按顺序）：</b>mich, dich, dich, mich, dich, mich, ihn。<br>
+    解析：第 1 空是 Jan 说 „Für <b>mich</b>“（给自己点）；对 Leela 一律 dich；Leela 说 „Für <b>mich</b>“；服务员问 Jan „Und für <b>dich</b>?“；Jan 答 „Für <b>mich</b>“；最后 für <b>ihn</b> 指小狗。</p></div>
+    </article>
+
+    <!-- Hören 06 -->
+    <article class="card" id="hoeren06">
+      <span class="badge">课本 S. 105 · 练习 12a · 录音 1.95–1.96</span>
+      <h3 class="ctitle">Bezahlen im Restaurant · 在饭店结账（原版录音）</h3>
+      <p class="csub">Bezahlen im Restaurant. Hören Sie und ordnen Sie den Dialog. Wer sagt was?（在饭店结账。请听并给对话排序。谁说什么？）——先看练习 11 的菜单卡（口语练习用），结账时会用到里面的价格句式。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s105-speisekarte.jpg" alt="课本菜单 · Getränke 与 Speisekarte 及价格"><figcaption>练习 11 · 菜单卡（Getränke / Speisekarte）</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 105 练习 11 的两张菜单卡：Getränke — Wasser 0,2 l 1,80 · Cola, Limonade 0,3 l 2,80 · Apfelschorle 0,5 l 3,80；Speisekarte — Tomatensuppe 3,90 · Salat mit Käse 10,90 · Schnitzel mit Pommes 14,80 · Pizza mit Salami 8,50 · Eis mit Sahne 3,50。</p>
+<p class="otext"><span class="who">Übung 12a · Bezahlen im Restaurant（原版录音 1.95）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_6-10_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><br><span class="who">1.95（原文 · 正确顺序）：</span>
+        <span class="sent">Gast: Entschuldigung, können wir bitte zahlen?<span class="zh">客人：打扰一下，我们可以付账吗？</span></span>
+        <span class="sent">Kellner: Einen Moment, bitte.<span class="zh">服务员：请稍等。</span></span>
+        <span class="sent">Kellner: So, zusammen oder getrennt?<span class="zh">服务员：好了，一起付还是分开付？</span></span>
+        <span class="sent">Gast: Zusammen!<span class="zh">客人：一起付！</span></span>
+        <span class="sent">Kellner: Das macht dann 25,30 €.<span class="zh">服务员：一共 25.30 欧元。</span></span>
+        <span class="sent">Gast: Stimmt so.<span class="zh">客人：不用找了。</span></span>
+        <span class="sent">Kellner: Danke!<span class="zh">服务员：谢谢！</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 12a 互动版 · Ordnen Sie den Dialog. 给对话排序后回答。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Wie viel macht das Essen zusammen? 这顿饭一共多少钱？</div>
+          <div class="opts"><button data-val="a">25,30 Euro</button><button data-val="b">18,90 Euro</button><button data-val="c">16,60 Euro</button><button data-val="d">19 Euro</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：25,30 Euro。</b><span class="basis">原文依据：„Das macht dann 25,30 €.“</span> 解析：官方 Lösungen 12a。18,90 / 17,90 是 Gut gesagt 小费框（1.96）里的数字。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Der Gast sagt: „Stimmt so.“ Was bedeutet das? 客人说 „Stimmt so.“ 是什么意思？</div>
+          <div class="opts"><button data-val="a">Er gibt Trinkgeld – der Kellner kann das Wechselgeld behalten.</button><button data-val="b">Er möchte getrennt zahlen.</button><button data-val="c">Er möchte noch eine Cola.</button><button data-val="d">Er findet das Essen nicht gut.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Er gibt Trinkgeld – der Kellner kann das Wechselgeld behalten.。</b><span class="basis">原文依据：课本 S. 105 „Gut gesagt: Trinkgeld geben“ 框：服务员说 „Das macht 18,90 Euro.“，客人答 „Stimmt so.“</span> 解析：„Stimmt so.“ 是给小费时的固定说法，意思是「不用找零了」。</div>
+        </div>
+      </div><button class="detail-toggle">练习 12a 课本原题（排序式 · 原样呈现）与官方答案</button>
+      <div class="detail"><p style="line-height:1.95"><b>课本原题 12a</b>（印在书上的碎片，顺序是乱的）：Einen Moment bitte. | Zusammen! | Stimmt so. | Zusammen oder getrennt? | Entschuldigung, können wir bitte zahlen? | Das macht dann 25,30 €. | Danke.<br>
+    <b>官方 Lösungen 12a：</b>Gast（答案册写作 Sven）: Können wir bitte zahlen?; Zusammen!; Stimmt so. — Kellner: Einen Moment bitte.; Zusammen oder getrennt?; Das macht dann 25,30 €.（最后 Kellner 说 Danke.）<br>
+    完整顺序就是上方原文折叠里的顺序。</p></div><p class="otext"><span class="who">Gut gesagt · Trinkgeld geben（原版录音 1.96）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_6-11_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><br><span class="who">1.96（原文）：</span>
+        <span class="sent">Kellner: Das macht 18 Euro 90.<span class="zh">服务员：一共 18 欧元 90。</span></span>
+        <span class="sent">Gast: Stimmt so.<span class="zh">客人：不用找了。</span></span>
+        <span class="sent">Kellner: Das macht 17 Euro 90.<span class="zh">服务员：一共 17 欧元 90。</span></span>
+        <span class="sent">Gast: 19, bitte. / Machen Sie 19 Euro, bitte.<span class="zh">客人：给您 19（欧元）。/ 请按 19 欧元算。</span></span>
+        <span class="sent">Kellner: Danke.<span class="zh">服务员：谢谢。</span></span></p></div>
+    </article>
+
+    <!-- Hören 07 -->
+    <article class="card" id="hoeren07">
+      <span class="badge">课本 S. 105 · 练习 13a · 录音 1.97</span>
+      <h3 class="ctitle">Wie war das Abendessen? · 晚餐怎么样？（原版录音）</h3>
+      <p class="csub">Wie war das Abendessen? Hören Sie das Gespräch von Leela und Caro. Welche Aussagen sind richtig? Kreuzen Sie an.（晚餐怎么样？请听 Leela 和 Caro 的对话。哪些陈述是正确的？请打叉。）——Leela 在电话里给 Caro 讲昨晚和 Jan 吃饭的事，正好复习本章的 Präteritum（war / hatte）。</p>
+<p class="otext"><span class="who">Übung 13a · Wie war das Abendessen?（原版录音 1.97）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_6-12_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><br><span class="who">1.97（原文）：</span>
+        <span class="sent">Caro: Hallo Leela, hier ist Caro!<span class="zh">Caro：你好 Leela，我是 Caro！</span></span>
+        <span class="sent">Leela: Hi Caro! Wie geht’s?<span class="zh">Leela：嗨 Caro！你好吗？</span></span>
+        <span class="sent">Caro: Super, und dir? Wie war das Essen mit Jan? Ist das Restaurant toll?<span class="zh">Caro：很好，你呢？你和 Jan 的晚餐怎么样？那家餐厅棒吗？</span></span>
+        <span class="sent">Leela: Also, der Abend war super. Das Essen war nicht so gut, aber es war billig!<span class="zh">Leela：嗯，晚上过得很棒。饭菜不太好，但很便宜！</span></span>
+        <span class="sent">Caro: Was? Ist das „Figaro“ nicht teuer?<span class="zh">Caro：什么？„Figaro“ 不是很贵吗？</span></span>
+        <span class="sent">Leela: Das „Figaro“ schon, aber wir waren nicht dort. Wir waren im Café „Europa“.<span class="zh">Leela：„Figaro“ 是贵，但我们没去那儿。我们去的是 Café „Europa“。</span></span>
+        <span class="sent">Caro: Warum das denn?<span class="zh">Caro：为什么呢？</span></span>
+        <span class="sent">Leela: Jan hatte Tobi, seinen Hund, dabei und im „Figaro“ sind Hunde verboten!<span class="zh">Leela：Jan 带着他的狗 Tobi，而 „Figaro“ 不让狗进！</span></span>
+        <span class="sent">Caro: Das ist ja schade! Und wie war es im Café?<span class="zh">Caro：太可惜了！那咖啡馆怎么样？</span></span>
+        <span class="sent">Leela: Na ja, das Essen war okay, aber die Pizza war kalt. Und die Getränke waren warm. Aber der Kellner war nett.<span class="zh">Leela：嗯，饭菜还行，但比萨是凉的，饮料是温的。不过服务员很好。</span></span>
+        <span class="sent">Caro: Oh je. Hattet ihr denn Spaß?<span class="zh">Caro：哎呀。那你们玩得开心吗？</span></span>
+        <span class="sent">Leela: Ja, zuerst hatten wir so Hunger. Und der Hund hatte Durst und war nervös. Aber dann war es schön. Jan ist sehr lustig und wir hatten viel Spaß.<span class="zh">Leela：开心。一开始我们特别饿，狗也渴了、很紧张。但后来就很愉快了。Jan 很有趣，我们玩得很开心。</span></span>
+        <span class="sent">Caro: Das klingt gut! Wann trefft ihr euch wieder?<span class="zh">Caro：听起来不错！你们什么时候再见面？</span></span>
+        <span class="sent">Leela: Heute leider nicht. … Aber am Wochenende. Da gehen wir spazieren – mit Tobi in den Park. Da sind Hunde nicht verboten!<span class="zh">Leela：今天不行。……但周末可以。我们去散步——带 Tobi 去公园。那里不禁止带狗！</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 13a 互动版 · Welche Aussagen sind richtig? 哪些陈述正确？</div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">1. Jan und Leela waren im Restaurant. Jan 和 Leela 去了餐厅。</div>
+          <div class="opts"><button data-val="a">richtig</button><button data-val="b">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据：„wir waren nicht dort. Wir waren im Café „Europa“.“</span> 解析：„Figaro“ 不让带狗，他们改去了 Café „Europa“。官方 Lösungen 13a：richtig sind 4, 5, 7。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">2. Das Abendessen war sehr lecker. 晚餐非常好吃。</div>
+          <div class="opts"><button data-val="a">richtig</button><button data-val="b">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据：„Das Essen war nicht so gut“ / „die Pizza war kalt“</span> 解析：饭菜只是 okay，还凉了。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">3. Leela hatte keinen Hunger. Leela 不饿。</div>
+          <div class="opts"><button data-val="a">richtig</button><button data-val="b">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据：„zuerst hatten wir so Hunger“</span> 解析：她说的是「我们特别饿」。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Der Hund hatte Durst. 小狗渴了。</div>
+          <div class="opts"><button data-val="a">richtig</button><button data-val="b">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据：„Und der Hund hatte Durst und war nervös.“</span> 解析：官方 Lösungen 13a：4 ist richtig。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. Jan und Leela hatten viel Spaß. Jan 和 Leela 玩得很开心。</div>
+          <div class="opts"><button data-val="a">richtig</button><button data-val="b">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据：„Jan ist sehr lustig und wir hatten viel Spaß.“</span> 解析：官方 Lösungen 13a：5 ist richtig。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">6. Leela trifft Jan heute wieder. Leela 今天还会和 Jan 见面。</div>
+          <div class="opts"><button data-val="a">richtig</button><button data-val="b">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据：„Heute leider nicht. … Aber am Wochenende.“</span> 解析：是周末再见，不是今天。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">7. Sie gehen zusammen in den Park. 他们会一起去公园。</div>
+          <div class="opts"><button data-val="a">richtig</button><button data-val="b">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据：„Da gehen wir spazieren – mit Tobi in den Park.“</span> 解析：官方 Lösungen 13a：7 ist richtig。</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Hören 08 -->
+    <article class="card" id="hoeren08">
+      <span class="badge">课本 S. 107 · 练习 15b · 录音 1.98</span>
+      <h3 class="ctitle">Veranstaltungstipps im Radio · 广播里的活动小贴士（原版录音）</h3>
+      <p class="csub">Hören Sie und ergänzen Sie die Informationen.（请听并补上信息。）——广播介绍八月和九月在德、奥、瑞三国的活动，正好补齐 Lesen 04 五则广告里缺的价格、日期和时间。听的时候盯住关键词：Preis, Ticket, Karte, kosten, Euro, Franken 和数字。</p>
+<p class="otext"><span class="who">Übung 15b · Veranstaltungstipps（原版录音 1.98）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_6-13_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><br><span class="who">1.98（原文）：</span>
+        <span class="sent">Und jetzt noch unsere Tipps für August und September in Deutschland, Österreich und der Schweiz.<span class="zh">接下来是我们为德国、奥地利和瑞士准备的八月和九月活动小贴士。</span></span>
+        <span class="sent">Zuerst etwas für alle Sportfans: Erfurt bietet wieder einen Marathon, in der Stadt und auch viel in der Natur.<span class="zh">首先是给所有体育迷的：埃尔福特再次举办马拉松，在城市里，也有很多自然路段。</span></span>
+        <span class="sent">Termin ist der 18.8. Sie können sich jetzt anmelden.<span class="zh">日期是 8 月 18 日。您可以现在报名。</span></span>
+        <span class="sent">Das Startgeld für den Halbmarathon ist 33 Euro und für den Marathon 39 Euro.<span class="zh">半程马拉松报名费 33 欧元，全程马拉松 39 欧元。</span></span>
+        <span class="sent">Sie möchten nicht Sport machen, aber sehen? Dann gehen Sie doch zum Champions-League-Spiel Bayern München gegen den FC Basel.<span class="zh">您不想自己运动，但想看比赛？那就去看拜仁慕尼黑对巴塞尔的欧冠比赛吧。</span></span>
+        <span class="sent">Sie spielen am 19. September in der Allianz Arena in München. Das Spiel beginnt um 20 Uhr 45.<span class="zh">他们 9 月 19 日在慕尼黑安联球场比赛。比赛 20 点 45 分开始。</span></span>
+        <span class="sent">Karten gibt es noch für 80 Euro.<span class="zh">门票还有，80 欧元。</span></span>
+        <span class="sent">Wenn Sie im August in Zürich sind, dann können Sie jeden Abend um 21 Uhr einen Film im Open-Air-Kino am Zürichsee sehen.<span class="zh">如果您八月在苏黎世，每天晚上 21 点都可以在苏黎世湖露天电影院看电影。</span></span>
+        <span class="sent">Es gibt dieses Jahr auch zwei Termine für ein Double Feature, und zwar am 15.8. und am 22.8.<span class="zh">今年还有两个双片连映的场次，分别是 8 月 15 日和 8 月 22 日。</span></span>
+        <span class="sent">Die Tickets kosten 12 Franken, die Double Features 15 Franken.<span class="zh">门票 12 法郎，双片连映 15 法郎。</span></span>
+        <span class="sent">Und hier noch ein Kulturtipp für Sie: Sie möchten nachts ins Museum? Dann gehen Sie am 28.8. zur langen Museumsnacht in Berlin.<span class="zh">再给您一个文化小贴士：想在夜里逛博物馆？那就 8 月 28 日去柏林参加博物馆长夜吧。</span></span>
+        <span class="sent">Alle Museen sind von 19 Uhr bis 3 Uhr in der Früh geöffnet. Ein Ticket kostet 13 Euro.<span class="zh">所有博物馆从 19 点开放到凌晨 3 点。门票 13 欧元。</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 15b 互动版 · Ergänzen Sie die Informationen. 补上缺的信息。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Was kostet ein Ticket für die lange Museumsnacht? 博物馆长夜的门票多少钱？</div>
+          <div class="opts"><button data-val="a">13 Euro</button><button data-val="b">33 Euro</button><button data-val="c">12 Franken</button><button data-val="d">80 Euro</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：13 Euro。</b><span class="basis">原文依据：„Ein Ticket kostet 13 Euro.“</span> 解析：官方 Lösungen 15b B：13 €。注意广告 B 里连城市都没印，广播说的是 Berlin。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Wann ist der Marathon in Erfurt? 埃尔福特马拉松是哪天？</div>
+          <div class="opts"><button data-val="a">Am 18.8.</button><button data-val="b">Am 19.9.</button><button data-val="c">Am 28.8.</button><button data-val="d">Am 15.8.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Am 18.8.。</b><span class="basis">原文依据：„Termin ist der 18.8.“</span> 解析：官方 Lösungen 15b D：18.8., 39 €。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Was kosten die Tickets für das Open-Air-Kino? 露天电影的门票多少钱？</div>
+          <div class="opts"><button data-val="a">12 Franken</button><button data-val="b">15 Franken</button><button data-val="c">13 Euro</button><button data-val="d">49 Euro</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：12 Franken。</b><span class="basis">原文依据：„Die Tickets kosten 12 Franken, die Double Features 15 Franken.“</span> 解析：15 Franken 是双片连映的价格。官方 Lösungen 15b C。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Was kostet eine Karte für das Champions-League-Spiel? 欧冠比赛的门票多少钱？</div>
+          <div class="opts"><button data-val="a">80 Euro</button><button data-val="b">39 Euro</button><button data-val="c">49 Euro</button><button data-val="d">13 Euro</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：80 Euro。</b><span class="basis">原文依据：„Karten gibt es noch für 80 Euro.“</span> 解析：官方 Lösungen 15b E：19.9., 80 €。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. Wann beginnt das Fußballspiel? 足球比赛几点开始？</div>
+          <div class="opts"><button data-val="a">Um 20:45 Uhr</button><button data-val="b">Um 21 Uhr</button><button data-val="c">Um 19 Uhr</button><button data-val="d">Um 20 Uhr</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Um 20:45 Uhr。</b><span class="basis">原文依据：„Das Spiel beginnt um 20 Uhr 45.“</span> 解析：广告 E 里印的也是 „Beginn 20:45 Uhr“。</div>
+        </div>
+      </div><button class="detail-toggle">练习 15b 官方答案 · 五则广告补齐后的信息</button>
+      <div class="detail"><p style="line-height:1.95"><b>官方 Lösungen 15b：</b><br>
+    A Extra-Konzert（Mark Forster）：16.9., 49 €<br>
+    B Lange Museumsnacht：Berlin, 19–3 Uhr, 13 €<br>
+    C Open-Air-Kino：21 Uhr, 15.8.（Double Feature）, 12 Franken<br>
+    D Marathon Erfurt：18.8., 39 €（全程；半程 33 € 广告里已印）<br>
+    E Fußball：19.9., 80 €</p></div>
+    <p style="text-align:center;color:var(--sub);font-size:13.5px;margin:6px 0 0">📌 课本 S. 108 的 „Die Netzwerk-WG“（练习 16–18，hören und sehen 视频部分）按本系列惯例不收录；S. 110–113 是 Kapitelwortschatz（章节词汇表），不在本页范围。</p>
+  </section>
+  <section class="end-card">
+    <div class="end-emoji">🎉</div>
+    <p>Kapitel 6 完成！本章的休闲话题（策划生日惊喜、写邀请、点餐结账、酒馆文化、活动广告）都过了一遍。</p>
+    <p class="end-next">下一章（Kapitel 7 „Arbeitsalltag“）</p>
+  </section>
+  <footer>Netzwerk neu A1 · 第 6 章 Lesen &amp; Hören 精讲 · Margitta专研</footer>
+</main>
+<script>
+// 逐句点译
+document.querySelectorAll('.sent').forEach(function(s){
+  s.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('.sentplay')) return;
+    s.classList.toggle('open');
+  });
+});
+// 阅读朗读按钮（单音频管理）
+var curAudio = null, curBtn = null;
+function resetPlayBtn(btn){
+  btn.classList.remove('playing');
+  btn.querySelector('.tri').textContent = '▶';
+}
+document.querySelectorAll('.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var src = btn.getAttribute('data-src');
+    if (curBtn === btn && curAudio){
+      if (curAudio.paused){ curAudio.play(); btn.classList.add('playing'); btn.querySelector('.tri').textContent = '❚❚'; }
+      else { curAudio.pause(); resetPlayBtn(btn); }
+      return;
+    }
+    if (curAudio){ curAudio.pause(); }
+    if (curBtn){ resetPlayBtn(curBtn); }
+    curAudio = new Audio(src);
+    curBtn = btn;
+    btn.classList.add('playing');
+    btn.querySelector('.tri').textContent = '❚❚';
+    curAudio.addEventListener('ended', function(){ resetPlayBtn(btn); curAudio = null; curBtn = null; });
+    curAudio.play();
+  });
+});
+// 原版音频变速（仍为原版录音）
+document.querySelectorAll('.rate-row').forEach(function(row){
+  var card = row.closest('.card');
+  var audio = card ? card.querySelector('audio.orig') : null;
+  if (!audio) return;
+  // 同一卡有两条音频时（1.3/1.4），rate-row 紧跟其前一条音频
+  var prev = row.previousElementSibling;
+  if (prev && prev.tagName === 'AUDIO') audio = prev;
+  row.querySelectorAll('.rate-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      audio.playbackRate = parseFloat(b.getAttribute('data-rate'));
+      row.querySelectorAll('.rate-btn').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+    });
+  });
+});
+// 单选互动题：即时判对错
+document.querySelectorAll('.qitem').forEach(function(item){
+  var answer = item.getAttribute('data-answer');
+  var opts = item.querySelectorAll('.opts button');
+  var fb = item.querySelector('.feedback');
+  var an = item.querySelector('.analysis');
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (item.classList.contains('done')) return;
+      item.classList.add('done');
+      var val = btn.getAttribute('data-val');
+      opts.forEach(function(b){
+        b.disabled = true;
+        if (b.getAttribute('data-val') === answer) b.classList.add('right');
+      });
+      if (val === answer){
+        fb.textContent = '✓ 回答正确！';
+        fb.className = 'feedback ok';
+      } else {
+        btn.classList.add('wrong');
+        fb.textContent = '✗ 不对，看看下面的解析。';
+        fb.className = 'feedback no';
+      }
+      if (an) an.classList.add('open');
+    });
+  });
+});
+// 多选题检查（练习 8b）
+document.querySelectorAll('.qmulti').forEach(function(q){
+  var correct = q.getAttribute('data-correct').split(',');
+  var btn = q.querySelector('.check-btn');
+  var score = q.querySelector('.score');
+  var an = q.querySelector('.analysis');
+  btn.addEventListener('click', function(){
+    var got = 0, total = correct.length;
+    q.querySelectorAll('.mlist li').forEach(function(li){
+      var cb = li.querySelector('input[type=checkbox]');
+      var should = correct.indexOf(cb.value) >= 0;
+      li.classList.remove('right','wrong','missed');
+      if (cb.checked && should){ li.classList.add('right'); got++; }
+      else if (cb.checked && !should){ li.classList.add('wrong'); }
+      else if (!cb.checked && should){ li.classList.add('missed'); }
+    });
+    score.textContent = '答对 ' + got + ' / ' + total + ' 句（绿色 = 选对，黄色 = 漏选，红色 = 多选）';
+    score.classList.add('show');
+    if (an) an.classList.add('open');
+  });
+});
+
+// 逐句点读（句首 🔊 小喇叭；与整篇播放器互斥，点按钮不触发翻译展开）
+var sentAudio = null, sentBtn = null;
+function resetSentBtn(){ if (sentBtn){ sentBtn.classList.remove('playing'); sentBtn = null; } }
+document.querySelectorAll('.sentplay').forEach(function(b){
+  b.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (typeof curAudio !== 'undefined' && curAudio){ curAudio.pause(); if (curBtn) resetPlayBtn(curBtn); curAudio = null; curBtn = null; }
+    if (sentBtn === b && sentAudio){
+      if (sentAudio.paused){ sentAudio.play(); b.classList.add('playing'); }
+      else { sentAudio.pause(); b.classList.remove('playing'); }
+      return;
+    }
+    if (sentAudio){ sentAudio.pause(); }
+    resetSentBtn();
+    sentAudio = new Audio(b.getAttribute('data-src'));
+    sentBtn = b;
+    b.classList.add('playing');
+    sentAudio.addEventListener('ended', function(){ b.classList.remove('playing'); if (sentBtn === b){ sentAudio = null; sentBtn = null; } });
+    sentAudio.play();
+  });
+});
+// 「看答案与解析」入口：未作答也可点开（默认全部隐藏）
+document.querySelectorAll('.qitem, .qmulti').forEach(function(item){
+  var an = item.querySelector('.analysis');
+  if (!an) return;
+  var rb = document.createElement('button');
+  rb.className = 'reveal-btn';
+  rb.type = 'button';
+  rb.textContent = '👀 看答案与解析';
+  rb.addEventListener('click', function(){
+    an.classList.toggle('open');
+    if (item.classList.contains('qitem') && an.classList.contains('open')){
+      var ans = item.getAttribute('data-answer');
+      item.querySelectorAll('.opts button').forEach(function(b){
+        if (b.getAttribute('data-val') === ans) b.classList.add('right');
+      });
+    }
+  });
+  an.parentNode.insertBefore(rb, an);
+});
+// 展开 / 收起
+document.querySelectorAll('.detail-toggle').forEach(function(t){
+  t.addEventListener('click', function(){
+    var d = t.nextElementSibling;
+    if (d && d.classList.contains('detail')) d.classList.toggle('open');
+  });
+});
+// 模块导航
+var navBtns = document.querySelectorAll('#modnav button');
+navBtns.forEach(function(b){
+  b.addEventListener('click', function(){
+    navBtns.forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on');
+    var el = document.getElementById(b.getAttribute('data-go'));
+    if (el) el.scrollIntoView({behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
