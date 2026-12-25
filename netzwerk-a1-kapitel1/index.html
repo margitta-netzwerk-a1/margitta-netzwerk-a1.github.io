@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netzwerk neu A1 · Kapitel 1 „Guten Tag!“ · Lesen &amp; Hören 精讲</title>
+<style>
+:root{
+  --red:#DB2753; --red-d:#B81B41; --red-dd:#96122F; --red-deep:#74091F;
+  --teal:#1FA8A0; --orange:#F7941E; --orange-d:#E07B00; --yellow:#FFD98A;
+  --bg:#FDEEEC; --card:#FFFDF6; --ink:#2B2416; --sub:#6E6250; --line:#EFC9C2;
+  --cream:#FFF2EF; --mint:#FBE9E7; --shadow:0 6px 20px rgba(130,25,45,.14);
+  --top-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:env(safe-area-inset-bottom,0px)}
+button{font-family:inherit;cursor:pointer;border:none;background:none;min-height:2rem}
+a{color:inherit;text-decoration:none}
+img{display:block}
+/* ===== 顶栏（同 A2 单词带读站） ===== */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;color:#fff;background:linear-gradient(90deg,var(--red-deep) 0%,var(--red-dd) 22%,#CE1F47 55%,var(--red-dd) 85%,var(--red-deep) 100%);box-shadow:0 2px 10px rgba(116,9,31,.35)}
+.topbar-in{max-width:1160px;margin:0 auto;height:var(--top-h);display:flex;align-items:center;gap:12px;padding:0 18px}
+.brand-pill{background:#fff;color:var(--red-dd);font-weight:900;font-size:15px;border-radius:999px;padding:5px 14px;white-space:nowrap}
+.brand-pill .a1{color:var(--orange-d)}
+.topbar .tag{font-size:14.5px;font-weight:700;white-space:nowrap}
+.topbar .spacer{flex:1}
+.margitta{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.margitta img{width:34px;height:34px;flex:0 0 auto;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.margitta .pill{background:linear-gradient(180deg,#FFB02E,#F7941E);color:#fff;font-weight:900;font-size:14px;border-radius:999px;padding:6px 15px;box-shadow:0 3px 8px rgba(0,0,0,.22)}
+main{max-width:1160px;margin:0 auto;padding:calc(var(--top-h) + 26px) 20px 0}
+/* ===== 章首（同 A2 单元页头） ===== */
+.unit-head{text-align:center;padding:8px 6px 0}
+.unit-head .no{font-size:12.5px;font-weight:900;letter-spacing:2.5px;color:var(--red-dd)}
+.unit-head h1{font-size:clamp(28px,4.6vw,40px);font-weight:900;color:var(--red-deep);margin-top:10px;line-height:1.25}
+.unit-head .zh{font-size:17px;font-weight:700;color:var(--orange-d);margin-top:6px}
+.unit-head p{margin:14px auto 0;font-size:15px;color:#55403C;max-width:860px;line-height:1.85}
+.stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:20px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font-size:23px;color:var(--red-dd);font-weight:900}
+.stat span{font-size:13.5px;color:var(--sub)}
+.sec-title{font-size:clamp(23px,3.4vw,30px);font-weight:900;color:var(--red-deep);text-align:center;margin:44px 0 6px}
+.sec-sub{text-align:center;color:var(--sub);font-size:14px;margin-bottom:22px}
+/* ===== 五维横条（同 A2 站） ===== */
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;width:100%;max-width:1120px;margin:28px auto 0}
+.fcard{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%);border:3px solid var(--red);border-radius:16px;box-shadow:var(--shadow);padding:10px 10px 14px;text-align:center;overflow:hidden;transition:transform .22s ease,box-shadow .22s ease}
+.fcard:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 10px 26px rgba(130,25,45,.2)}
+.fcard img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:10px;background:var(--mint)}
+.fname{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 4px 0;line-height:1.35}
+.fname strong{font-size:17px;font-weight:900;color:var(--red-deep);letter-spacing:.02em}
+.fname span{font-size:13px;font-weight:400;color:var(--sub);line-height:1.35}
+@media(max-width:820px){
+  .five{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+  .fcard:last-child{grid-column:1/-1;width:calc((100% - 14px)/2);justify-self:center}
+  .fname strong{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.fcard{transition:none}.fcard:hover{transform:none}}
+.five .f{display:flex;align-items:stretch}
+.five .thumb{flex:0 0 138px;background:#fff;border-radius:16px 0 0 16px;padding:8px;display:flex}
+.five .thumb img{width:100%;height:100%;min-height:96px;object-fit:cover;border-radius:11px}
+.five .fbody{flex:1;background:linear-gradient(90deg,#CE1F47 0%,var(--red-dd) 55%,var(--red-deep) 100%);color:#fff;border-radius:0 16px 16px 0;padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
+.five .fbody h3{font-size:19px;font-weight:900;display:flex;align-items:baseline;gap:12px}
+.five .num{font-size:15px;font-weight:900;color:var(--yellow)}
+.five .fbody p{font-size:14.5px;margin-top:7px;opacity:.96;line-height:1.7}
+/* ===== 模块导航（同 A2 站） ===== */
+.modnav{position:sticky;top:var(--top-h);z-index:50;background:rgba(253,238,236,.96);backdrop-filter:blur(8px);margin:26px -20px 0;padding:12px 20px;display:flex;gap:9px;overflow-x:auto;scrollbar-width:none}
+.modnav::-webkit-scrollbar{display:none}
+.modnav button{flex:0 0 auto;padding:10px 18px;border-radius:999px;background:#fff;border:1.5px solid var(--red-d);font-size:15px;font-weight:700;color:var(--red-deep);min-height:44px;white-space:nowrap}
+.modnav button.on{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+.module{scroll-margin-top:calc(var(--top-h) + 72px)}
+.mod-head{margin:34px 2px 16px;text-align:center}
+.mod-head h2{font-size:25px;font-weight:900;color:var(--red-deep)}
+.mod-head .meta{color:var(--sub);font-size:14px;margin-top:6px;line-height:1.7;max-width:860px;margin-left:auto;margin-right:auto}
+.mod-head .meta b{color:var(--red-dd)}
+/* ===== 内容大卡（同 A2 站） ===== */
+.cards{display:flex;flex-direction:column;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);padding:22px 24px 24px;position:relative}
+.badge{display:inline-block;background:var(--red-dd);color:#fff;font-size:13px;font-weight:900;padding:6px 13px;border-radius:999px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.badge.orig{background:linear-gradient(180deg,#FFB02E,#F7941E)}
+.badge .star{color:#FFD23F}
+.card h3.ctitle{font-size:clamp(21px,3.6vw,26px);font-weight:900;line-height:1.35;color:var(--red-deep);margin-top:13px}
+.card .csub{font-size:14.5px;color:var(--sub);margin-top:5px;line-height:1.7}
+.task{margin-top:14px;background:var(--mint);border-radius:13px;padding:12px 15px;font-size:14.5px;line-height:1.75;color:#4A2126}
+.task b{color:var(--red-dd)}
+/* 原文与逐句对照 */
+.otext{margin-top:15px;font-size:16.5px;line-height:1.95}
+.otext .who{font-weight:900;color:var(--red-dd)}
+.sent{cursor:pointer;border-bottom:1.5px dotted #DCA9A2;border-radius:4px;padding:1px 1px}
+.sent:active{background:#FFE9E4}
+.sent .zh{display:none;font-size:14.5px;color:#8A5A00;background:#FFF2EF;border:1px solid #F3D2C8;border-radius:9px;padding:3px 10px;margin:3px 0 7px;line-height:1.6}
+.sent.open{background:#FFE9E4}
+.sent.open .zh{display:block}
+.hintline{font-size:12.5px;color:#B08A84;font-weight:700;margin-top:8px}
+/* 播放按钮（同 A2 站） */
+.btns{display:flex;gap:11px;margin-top:16px;flex-wrap:wrap}
+.play{background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:15.5px;font-weight:900;padding:12px 20px;border-radius:999px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 12px rgba(150,18,47,.3)}
+.play:active{filter:brightness(1.1)}
+.play.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.play .tri{font-size:12px}
+.passage{margin-top:16px;background:#FDF0F1;border:1.5px dashed #F2B8C4;border-radius:14px;padding:12px 14px}
+.passage-label{font-size:14px;font-weight:900;color:var(--red-dd);margin-bottom:9px}
+.passage .btns{margin-top:0}
+.sentplay{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:13px;border:none;cursor:pointer;vertical-align:middle;margin-right:5px;padding:0;box-shadow:0 2px 5px rgba(150,18,47,.3);flex:none}
+.sentplay:active{filter:brightness(1.15)}
+.sentplay.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.reveal-btn{margin-top:10px;background:#fff;border:1.5px solid var(--orange);color:var(--orange-d,#D97A06);font-weight:900;font-size:13.5px;border-radius:999px;padding:7px 16px;cursor:pointer}
+
+.audio-note{font-size:12.5px;color:#B08A84;font-weight:700;margin-top:9px}
+audio.orig{width:100%;margin-top:14px;height:44px}
+.rate-row{display:flex;gap:9px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.rate-row .rlab{font-size:13px;color:var(--sub);font-weight:700}
+.rate-btn{padding:7px 15px;border-radius:999px;background:#fff;border:1.5px solid var(--red-d);font-size:13.5px;font-weight:700;color:var(--red-deep);min-height:36px}
+.rate-btn.on{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+/* 互动题 */
+.quiz{margin-top:18px;border-top:1.5px dashed var(--line);padding-top:16px}
+.quiz .qhead{font-size:15.5px;font-weight:900;color:var(--red-dd);margin-bottom:6px}
+.qitem{padding:11px 0 4px}
+.qitem + .qitem{border-top:1px dashed #F6E0DA}
+.qstem{font-size:15.5px;font-weight:700;line-height:1.65}
+.qstem .de{font-weight:700}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.opts button{padding:9px 15px;border-radius:999px;background:#fff;border:1.5px solid #DCA9A2;border:1.5px solid #DCA9A2;font-size:14.5px;font-weight:700;color:var(--ink);min-height:42px}
+.opts button.right{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+.opts button.wrong{background:#C0392B;border-color:#C0392B;color:#fff}
+.opts button:disabled{opacity:.55;cursor:default}
+.opts button.right:disabled,.opts button.wrong:disabled{opacity:1}
+.feedback{font-size:14px;font-weight:900;margin-top:8px;display:none}
+.feedback.ok{display:block;color:var(--red-dd)}
+.feedback.no{display:block;color:#C0392B}
+.analysis{display:none;margin-top:9px;background:var(--cream);border:1px solid #F3D2C8;border-radius:13px;padding:12px 15px;font-size:14px;line-height:1.8;color:#55403C}
+.analysis.open{display:block}
+.analysis b{color:var(--red-deep)}
+.analysis .basis{color:#7A4d00}
+/* 多选题 */
+.qmulti .mlist{list-style:none;margin-top:8px}
+.qmulti .mlist li{padding:7px 10px;border-radius:10px;font-size:15px}
+.qmulti .mlist label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55}
+.qmulti input[type=checkbox]{width:19px;height:19px;margin-top:2px;accent-color:var(--red-dd);flex:0 0 auto}
+.qmulti li.right{background:var(--mint)}
+.qmulti li.wrong{background:#FDECEA}
+.qmulti li.missed{background:#FFE9E4}
+.check-btn{margin-top:12px;background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:15px;font-weight:900;padding:11px 26px;border-radius:999px;min-height:46px;box-shadow:0 4px 12px rgba(150,18,47,.3)}
+.score{font-size:14.5px;font-weight:900;color:var(--red-dd);margin-top:10px;display:none}
+.score.show{display:block}
+/* 展开区（同 A2 站） */
+.detail-toggle{margin-top:16px;width:100%;padding:13px;border-radius:999px;border:2px solid var(--red-d);color:var(--red-dd);font-size:15.5px;font-weight:900;background:#fff;min-height:50px}
+.detail-toggle:active{background:var(--mint)}
+.detail{display:none;margin-top:15px;border-top:1.5px dashed var(--line);padding-top:15px}
+.detail.open{display:block}
+.detail h4{font-size:15px;font-weight:900;color:var(--red-dd);margin:16px 0 6px;display:flex;align-items:center;gap:7px}
+.detail h4:first-child{margin-top:0}
+.detail h4 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:0 0 auto}
+.detail p{font-size:14.5px;line-height:1.8;color:#45322E}
+table.vocab{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+table.vocab th{background:var(--mint);color:var(--red-deep);text-align:left;padding:8px 10px;font-weight:900;border:1px solid #F3D3D9}
+table.vocab td{padding:8px 10px;border:1px solid #F6E0DA;vertical-align:top;line-height:1.6}
+table.vocab td.de{font-weight:700;color:var(--red-deep);white-space:nowrap}
+.pat{margin-top:9px;background:#FFE9E4;border:1px solid #F2C4B8;border-radius:13px;padding:11px 14px}
+.pat .pde{font-size:15px;font-weight:900;color:#7A2436}
+.pat .pzh{font-size:13.5px;color:#6E4A44;margin-top:2px;line-height:1.65}
+.wordnet{font-size:14px;line-height:1.9;color:#45322E}
+.wordnet b{color:var(--red-dd)}
+.end-card{margin-top:40px;text-align:center;background:var(--card);border:1.5px solid var(--red-d);border-radius:20px;padding:32px 22px}
+.end-card h3{font-size:21px;font-weight:900;color:var(--red-deep)}
+.end-card p{color:var(--sub);font-size:14.5px;margin:9px 0 4px;line-height:1.75}
+/* ===== 页脚（同 A2 站） ===== */
+.foot{margin-top:56px;background:#3A3A3A;color:#EDEDED;text-align:center;padding:26px 18px}
+.foot .l1{font-size:14px;font-weight:700}
+.foot .l2{font-size:12.5px;color:#BDBDBD;margin-top:6px;line-height:1.7}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+@media(max-width:600px){
+  main{padding-left:14px;padding-right:14px}
+  .modnav{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
+  .topbar .tag{display:none}
+  .topbar-in{padding:0 12px;gap:8px}
+  .brand-pill{font-size:14px;padding:5px 11px}
+  .margitta .pill{font-size:13px;padding:6px 12px}
+  .margitta img{width:34px;height:34px}
+  .five .thumb{flex-basis:104px}
+  .five .fbody{padding:16px 18px}
+  .five .fbody h3{font-size:17px}
+  .five .fbody p{font-size:13.5px}
+  .stats{gap:18px}
+  .card{padding:18px 16px 20px}
+  table.vocab td.de{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.kbfig{margin:14px 0 8px}
+.kbfig img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.kbfig figcaption,.kbcaption{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.6}
+.kbrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px;margin:14px 0 4px}
+.kbrow figure{margin:0}
+.kbrow img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.kbrow figcaption{font-size:12.5px;color:var(--sub);margin-top:5px;text-align:center}
+.uline{display:inline-block;min-width:230px;border-bottom:2px solid #E5A3B4;height:.9em;vertical-align:bottom}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand-pill">Netzwerk neu <span class="a1">A1</span></span>
+    <span class="tag">第 1 章 · Lesen &amp; Hören 精讲</span>
+    <span class="spacer"></span>
+    <span class="margitta"><img src="assets/margitta-avatar.jpg" alt="Margitta"><span class="pill">Margitta专研</span></span>
+  </div>
+</header>
+<main class="wrap">
+  <section class="unit-head">
+    <div class="unit-kicker">NETZWERK NEU A1 · KAPITEL 1</div>
+    <h1>Kapitel 1 „Guten Tag!“<span class="h1sub">你好！· Lesen &amp; Hören 精讲</span></h1>
+    <p class="unit-sub">课本第 12–21 页：打招呼和告别、介绍自己和他人、问候身体状况、数字与字母、国家和语言——阅读逐句精讲 + 原版听力，每道题都有原文依据。</p>
+    <div class="unit-stats"><span>📖 3 篇阅读</span><span>🎧 5 组原版听力（13 轨）</span><span>✏️ 38 道互动小题</span><span>🔊 87 条逐句朗读</span></div>
+  </section>
+  <section class="five" aria-label="五维精讲">
+    <div class="fcard"><img src="assets/five-1.jpg" alt="朗读真人秀 Reading Show"><div class="fname"><strong>朗读真人秀</strong><span>Reading Show</span></div></div>
+    <div class="fcard"><img src="assets/five-2.jpg" alt="听力大侦探 Listening Detective"><div class="fname"><strong>听力大侦探</strong><span>Listening Detective</span></div></div>
+    <div class="fcard"><img src="assets/five-3.jpg" alt="语法小工坊 Grammar Workshop"><div class="fname"><strong>语法小工坊</strong><span>Grammar Workshop</span></div></div>
+    <div class="fcard"><img src="assets/five-4.jpg" alt="词汇探险家 Vocabulary Explorer"><div class="fname"><strong>词汇探险家</strong><span>Vocabulary Explorer</span></div></div>
+    <div class="fcard"><img src="assets/five-5.jpg" alt="句型游乐场 Sentence Playground"><div class="fname"><strong>句型游乐场</strong><span>Sentence Playground</span></div></div>
+  </section>
+  <nav class="modnav"><a href="#lesen">📖 阅读精讲</a><a href="#kuk">🧩 句式与语法</a><a href="#hoeren">🎧 听力精讲</a></nav>
+  <section id="lesen">
+    <h2 class="modtitle">📖 Lesen 阅读精讲<span class="modtitle-sub">逐句点读 · 逐句翻译 · 互动练习</span></h2>
+
+    <!-- 章首导入 · S. 12-13 -->
+    <article class="card" id="einstieg">
+      <span class="badge">课本 S. 12–13 · 练习 1</span>
+      <h3 class="ctitle">Deutsch international · 国际化的德语词</h3>
+      <p class="csub">本章从九个「国际词」开始：很多语言里都有和德语很像的词。S. 12 的九张照片（编号 1–9）配的是九个外语词，S. 13 的九张照片（字母 A–I）配的是对应的德语词。先看图，再做下面的配对题。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s12-international.jpg" alt="课本 S.12 九张照片 · 编号 1-9"><figcaption>S. 12 · 照片 1–9（外语词）</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 12 的九张照片，编号与原图一致。照片下的外语词（课本原样）：1 бутерброд（~ buterbrod，Russisch）· 2 クランケ（~ kuranke，Japanisch）· 3 otoban（Türkisch）· 4 handuk（Indonesisch）· 5 wurstel（Italienisch）· 6 nudli（Ungarisch）· 7 kindergarten（Englisch）· 8 куфар（~ kufar，Bulgarisch）· 9 flaša（Serbisch）。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s13-begriffe.jpg" alt="课本 S.13 九张照片 · 字母 A-I"><figcaption>S. 13 · 照片 A–I（德语词）</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 13 的九个德语词（课本原样）：A das Handtuch · B die Flasche · C der Koffer · D das Würstchen / das Würstel · E der Kindergarten · F das Butterbrot · G der Kranke · H die Autobahn · I die Nudeln。</p>
+      <div class="task"><b>课本任务 1a：</b>Deutsch international. Was gehört zusammen? Ordnen Sie zu.（国际化的德语词。哪些是属于一起的？请归类。）课本已给出例子：1 – F。把 S. 12 的编号 1–9 与 S. 13 的字母 A–I 一一配对。</div>
+<div class="quiz">
+        <div class="qhead">✏️ 练习 1a 互动版 · Was gehört zusammen? Ordnen Sie zu. 哪些是属于一起的？请归类。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Foto 1（S. 12）· 面包片上的黄油和奶酪 — Welches deutsche Wort passt? 哪个德语词对得上？</div>
+          <div class="opts"><button data-val="a">das Butterbrot</button><button data-val="b">die Flasche</button><button data-val="c">der Koffer</button><button data-val="d">die Nudeln</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：das Butterbrot。</b><span class="basis">原文依据：S. 13 词 F „das Butterbrot“ 的图正是黄油面包；S. 12 的外语词是俄语 бутерброд。</span> 解析：官方 Lösungen 1a：1 – F（课本已给的例子）。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Foto 2（S. 12）· 医生在给一位老人听诊 — Welches deutsche Wort passt? 哪个德语词对得上？</div>
+          <div class="opts"><button data-val="a">der Kranke</button><button data-val="b">das Handtuch</button><button data-val="c">der Kindergarten</button><button data-val="d">das Butterbrot</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：der Kranke。</b><span class="basis">原文依据：S. 13 词 G „der Kranke“ 的图是躺在床上的病人；S. 12 的外语词是日语 クランケ（kuranke）。</span> 解析：官方 Lösungen 1a：2 – G。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Foto 3（S. 12）· 一条高速公路 — Welches deutsche Wort passt? 哪个德语词对得上？</div>
+          <div class="opts"><button data-val="a">die Autobahn</button><button data-val="b">der Koffer</button><button data-val="c">die Flasche</button><button data-val="d">das Würstchen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：die Autobahn。</b><span class="basis">原文依据：S. 13 词 H „die Autobahn“；S. 12 的外语词是土耳其语 otoban。</span> 解析：官方 Lösungen 1a：3 – H。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Foto 4（S. 12）· 卷好的毛巾 — Welches deutsche Wort passt? 哪个德语词对得上？</div>
+          <div class="opts"><button data-val="a">das Handtuch</button><button data-val="b">die Nudeln</button><button data-val="c">der Kranke</button><button data-val="d">die Autobahn</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：das Handtuch。</b><span class="basis">原文依据：S. 13 词 A „das Handtuch“ 的图是挂着的毛巾；S. 12 的外语词是印尼语 handuk。</span> 解析：官方 Lösungen 1a：4 – A。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. Foto 5（S. 12）· 酸菜配小香肠 — Welches deutsche Wort passt? 哪个德语词对得上？</div>
+          <div class="opts"><button data-val="a">das Würstchen</button><button data-val="b">das Butterbrot</button><button data-val="c">die Flasche</button><button data-val="d">der Kindergarten</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：das Würstchen。</b><span class="basis">原文依据：S. 13 词 D „das Würstchen / das Würstel“；S. 12 的外语词是意大利语 wurstel。</span> 解析：官方 Lösungen 1a：5 – D。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">6. Foto 6（S. 12）· 平底锅里的土豆角 — Welches deutsche Wort passt? 哪个德语词对得上？</div>
+          <div class="opts"><button data-val="a">die Nudeln</button><button data-val="b">das Würstchen</button><button data-val="c">das Handtuch</button><button data-val="d">die Autobahn</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：die Nudeln。</b><span class="basis">原文依据：S. 13 词 I „die Nudeln“ 的图是锅里的螺旋面；S. 12 的外语词是匈牙利语 nudli。</span> 解析：官方 Lösungen 1a：6 – I。注意：图 6 是土豆角，但对应的国际词 nudli 指的是面条——配对靠的是词，不是图里食物的种类。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">7. Foto 7（S. 12）· 小朋友们在教室里玩 — Welches deutsche Wort passt? 哪个德语词对得上？</div>
+          <div class="opts"><button data-val="a">der Kindergarten</button><button data-val="b">der Kranke</button><button data-val="c">das Butterbrot</button><button data-val="d">der Koffer</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：der Kindergarten。</b><span class="basis">原文依据：S. 13 词 E „der Kindergarten“；S. 12 的外语词是英语 kindergarten。</span> 解析：官方 Lösungen 1a：7 – E。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">8. Foto 8（S. 12）· 一个拉杆行李箱 — Welches deutsche Wort passt? 哪个德语词对得上？</div>
+          <div class="opts"><button data-val="a">der Koffer</button><button data-val="b">die Autobahn</button><button data-val="c">die Nudeln</button><button data-val="d">die Flasche</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：der Koffer。</b><span class="basis">原文依据：S. 13 词 C „der Koffer“ 的图是手提皮箱；S. 12 的外语词是保加利亚语 куфар（kufar）。</span> 解析：官方 Lösungen 1a：8 – C。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">9. Foto 9（S. 12）· 一只玻璃水壶 — Welches deutsche Wort passt? 哪个德语词对得上？</div>
+          <div class="opts"><button data-val="a">die Flasche</button><button data-val="b">das Handtuch</button><button data-val="c">das Würstchen</button><button data-val="d">der Kindergarten</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：die Flasche。</b><span class="basis">原文依据：S. 13 词 B „die Flasche“ 的图是塑料水瓶；S. 12 的外语词是塞尔维亚语 flaša。</span> 解析：官方 Lösungen 1a：9 – B。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">课本任务 1b / 1c（口头与收集任务 · 课本原样）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>1b</b> Wie heißen die Wörter in Ihrer Sprache?（这些词用您的母语怎么说？）课本例子：„Flasche“ heißt auf Spanisch …<br>
+        <b>1c</b> Kennen Sie andere deutsche Wörter? Sammeln Sie und machen Sie ein Kursplakat.（您还知道其他德语词吗？请收集并制作一张课程海报。）</p>
+      </div>
+    </article>
+
+    <!-- Lesen 01 -->
+    <article class="card" id="lesen01">
+      <span class="badge">课本 S. 14 · 练习 2a</span>
+      <h3 class="ctitle">Hallo! Tschüs! · 你好！再见！（三段小对话）</h3>
+      <p class="csub">Hallo! Wer bist du?（哈喽！你是谁？）——Nina、Niklas 和 Julia 三个年轻人在自行车棚边见面、打招呼、告别。对话同时也是听力 1.1–1.3，先读一遍，再去听力区听原版。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s14-foto-a.jpg" alt="Foto A · Nina 和 Niklas 打招呼"><figcaption>A</figcaption></figure>
+        <figure><img src="assets/kb-s14-foto-b.jpg" alt="Foto B · Julia 加入"><figcaption>B</figcaption></figure>
+        <figure><img src="assets/kb-s14-foto-c.jpg" alt="Foto C · 三人告别"><figcaption>C</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 14 练习 2a 的三张照片 A、B、C，人物与场景与原图一致。</p>
+      <p class="otext"><span class="who">Dialog A</span><br><br><span class="who">Niklas</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen01_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hallo Nina!<span class="zh">你好，尼娜！</span></span><br><span class="who">Nina</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen01_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hallo Niklas! Wie geht's?<span class="zh">你好，尼克拉斯！你好吗？</span></span><br><span class="who">Niklas</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen01_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Danke, sehr gut! Und dir?<span class="zh">谢谢，很好！你呢？</span></span><br><span class="who">Nina</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen01_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ganz gut, danke.<span class="zh">挺好的，谢谢。</span></span></p>
+      <p class="otext"><span class="who">Dialog B</span><br><br><span class="who">Julia</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen01_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hallo Nina!<span class="zh">你好，尼娜！</span></span><br><span class="who">Nina</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen01_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hallo Julia! Wie geht's dir?<span class="zh">你好，尤利娅！你好吗？</span></span><br><span class="who">Julia</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen01_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Danke, gut. Und dir?<span class="zh">谢谢，挺好。你呢？</span></span><br><span class="who">Nina</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen01_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Auch gut, danke.<span class="zh">也挺好，谢谢。</span></span><br><span class="who">Julia</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen01_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hallo, ich bin Julia. Und du? Wer bist du?<span class="zh">你好，我是尤利娅。你呢？你是谁？</span></span><br><span class="who">Niklas</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen01_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich heiße Niklas.<span class="zh">我叫尼克拉斯。</span></span><br><span class="who">Julia</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen01_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Entschuldigung, wie heißt du?<span class="zh">对不起，你叫什么名字？</span></span><br><span class="who">Niklas</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen01_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Niklas.<span class="zh">尼克拉斯。</span></span></p>
+      <p class="otext"><span class="who">Dialog C</span><br><br><span class="who">Julia</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen01_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Tschüs!<span class="zh">再见！</span></span><br><span class="who">Nina</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen01_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Tschüs Julia! Bis bald!<span class="zh">再见，尤利娅！回头见！</span></span><br><span class="who">Niklas</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen01_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ciao!<span class="zh">再见！</span></span></p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap01_Lesen01_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap01_Lesen01_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p><div class="quiz">
+        <div class="qhead">✏️ 练习 2a 理解小题 · Lesen Sie die Dialoge. 读对话，选一选。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Dialog A：„Wie geht's?“ — Was antwortet Niklas? Niklas 怎么回答？</div>
+          <div class="opts"><button data-val="a">Danke, sehr gut!</button><button data-val="b">Ciao!</button><button data-val="c">Ich heiße Niklas.</button><button data-val="d">Auf Wiedersehen!</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Danke, sehr gut!</b><span class="basis">原文依据（Dialog A）：„Hallo Niklas! Wie geht's?“ – „Danke, sehr gut! Und dir?“</span> 解析：问身体状况（Wie geht's?）的标准回答。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Dialog B：„Hallo, ich bin Julia.“ — Wer sagt das? 谁说的？</div>
+          <div class="opts"><button data-val="a">Julia</button><button data-val="b">Nina</button><button data-val="c">Niklas</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Julia。</b><span class="basis">原文依据（Dialog B）：„Hallo, ich bin Julia. Und du? Wer bist du?“</span> 解析：Julia 是走过来加入对话的人。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Dialog B：„Entschuldigung, wie heißt du?“ — Was antwortet Niklas? Niklas 怎么回答？</div>
+          <div class="opts"><button data-val="a">Niklas.</button><button data-val="b">Danke, gut.</button><button data-val="c">Ganz gut.</button><button data-val="d">Tschüs!</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Niklas.</b><span class="basis">原文依据（Dialog B）：„Entschuldigung, wie heißt du?“ – „Niklas.“</span> 解析：问名字就答名字，一个词就够了。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Dialog C：Was sagt Nina zum Abschied? Nina 告别时说什么？</div>
+          <div class="opts"><button data-val="a">Tschüs Julia! Bis bald!</button><button data-val="b">Hallo Nina!</button><button data-val="c">Wie geht's dir?</button><button data-val="d">Auch gut, danke.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Tschüs Julia! Bis bald!</b><span class="basis">原文依据（Dialog C）：„Tschüs!“ – „Tschüs Julia! Bis bald!“ – „Ciao!“</span> 解析：bis bald = 回头见。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">课本句式框（原样）· S. 14 练习 2b 的 Redemittel</button>
+      <div class="detail">
+        <p style="line-height:1.95">Hallo!<br>Wer bist du? / Wie heißt du?<br>Wie geht's? / Wie geht's dir?<br>Und dir?<br><br>Ich heiße … / Ich bin …<br>Danke, sehr gut! ☺☺<br>Danke, gut! / Auch gut, danke. ☺<br>Ganz gut. ☺<br><br>Tschüs! / Ciao!<br><span style="color:var(--sub)">（课本 S. 14 练习 2b „Spielen Sie die Situationen“ 的句式框，原样呈现。）</span></p>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th>德语</th><th>词性</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">heißen, er heißt</td><td>动词</td><td>叫作，名叫</td><td>Ich heiße Niklas.</td></tr>
+          <tr><td class="de">wer</td><td>疑问词</td><td>谁</td><td>Wer bist du?</td></tr>
+          <tr><td class="de">die Entschuldigung</td><td>名词（阴性）</td><td>原谅；打扰一下</td><td>Entschuldigung, wie heißt du?</td></tr>
+          <tr><td class="de">bis bald</td><td>短语</td><td>回头见</td><td>Tschüs Julia! Bis bald!</td></tr>
+          <tr><td class="de">auch</td><td>副词</td><td>也</td><td>Auch gut, danke.</td></tr>
+        </table>
+        <p style="line-height:1.95"><b>核心句式：</b>Wie heißt du? – Ich heiße …（你叫什么名字？——我叫……）/ Wer bist du? – Ich bin …（你是谁？——我是……）/ Wie geht's? – Danke, sehr gut! Und dir?（你好吗？——很好，谢谢！你呢？）</p>
+      </div>
+    </article>
+
+    <!-- Lesen 02 -->
+    <article class="card" id="lesen02">
+      <span class="badge">课本 S. 15 · 练习 3a</span>
+      <h3 class="ctitle">Guten Tag! Auf Wiedersehen! · 您好！再见！（正式场合的三段对话）</h3>
+      <p class="csub">Guten Tag. Wie heißen Sie?（您好。您叫什么名字？）——这回是办公室里的正式场合：Nina Weber、Oliver Hansen 和 Frau Kowalski 互相问候、介绍、告别，注意全程用 Sie。对话同时也是听力 1.4–1.6。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s15-foto-a.jpg" alt="Foto A · Nina Weber 与 Oliver Hansen 握手"><figcaption>A</figcaption></figure>
+        <figure><img src="assets/kb-s15-foto-b.jpg" alt="Foto B · Frau Kowalski 与两人握手"><figcaption>B</figcaption></figure>
+        <figure><img src="assets/kb-s15-foto-c.jpg" alt="Foto C · 三人告别"><figcaption>C</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 15 练习 3a 的三张照片 A、B、C，人物与场景与原图一致。</p>
+      <p class="otext"><span class="who">Dialog A</span><br><br><span class="who">Nina Weber</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen02_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Guten Morgen. Mein Name ist Nina Weber.<span class="zh">早上好。我的名字是尼娜·韦伯。</span></span><br><span class="who">Oliver Hansen</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen02_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Guten Morgen, Frau Weber! Ich heiße Oliver Hansen.<span class="zh">早上好，韦伯女士！我叫奥利弗·汉森。</span></span></p>
+      <p class="otext"><span class="who">Dialog B</span><br><br><span class="who">Frau Weber</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen02_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Guten Tag, Frau Kowalski.<span class="zh">您好，科瓦尔斯基女士。</span></span><br><span class="who">Frau Kowalski</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen02_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Guten Tag, Frau Weber. Wie geht es Ihnen?<span class="zh">您好，韦伯女士。您好吗？</span></span><br><span class="who">Frau Weber</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen02_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Danke, gut. Und Ihnen?<span class="zh">谢谢，挺好。您呢？</span></span><br><span class="who">Frau Kowalski</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen02_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Auch gut, danke.<span class="zh">也挺好，谢谢。</span></span><br><span class="who">Herr Hansen</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen02_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hallo, Frau Weber.<span class="zh">您好，韦伯女士。</span></span><br><span class="who">Frau Weber</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen02_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hallo, Herr Hansen. Das ist Frau Kowalski.<span class="zh">您好，汉森先生。这位是科瓦尔斯基女士。</span></span><br><span class="who">Herr Hansen</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen02_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Guten Tag, Frau Kowalski. Mein Name ist Oliver Hansen.<span class="zh">您好，科瓦尔斯基女士。我的名字是奥利弗·汉森。</span></span><br><span class="who">Frau Kowalski</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen02_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Guten Tag! Entschuldigung, wie heißen Sie?<span class="zh">您好！对不起，您叫什么名字？</span></span><br><span class="who">Herr Hansen</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen02_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Oliver Hansen.<span class="zh">奥利弗·汉森。</span></span></p>
+      <p class="otext"><span class="who">Dialog C</span><br><br><span class="who">Frau Kowalski</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen02_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Auf Wiedersehen, Herr Hansen. Tschüs, Frau Weber.<span class="zh">再见，汉森先生。再见，韦伯女士。</span></span><br><span class="who">Herr Hansen</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen02_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Auf Wiedersehen, Frau Kowalski.<span class="zh">再见，科瓦尔斯基女士。</span></span><br><span class="who">Frau Weber</span> <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen02_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Auf Wiedersehen!<span class="zh">再见！</span></span></p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap01_Lesen02_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap01_Lesen02_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p><div class="quiz">
+        <div class="qhead">✏️ 练习 3a 理解小题 · Lesen Sie die Dialoge. 读对话，选一选。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Dialog A：„Mein Name ist …“ — Wer sagt das? 谁说的？</div>
+          <div class="opts"><button data-val="a">Nina Weber</button><button data-val="b">Oliver Hansen</button><button data-val="c">Frau Kowalski</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Nina Weber。</b><span class="basis">原文依据（Dialog A）：„Guten Morgen. Mein Name ist Nina Weber.“</span> 解析：正式自我介绍用 Mein Name ist … + 全名。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Wie heißt der Mann in den Dialogen? 对话里的男士叫什么？</div>
+          <div class="opts"><button data-val="a">Oliver Hansen</button><button data-val="b">Niklas</button><button data-val="c">Philip Klein</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Oliver Hansen。</b><span class="basis">原文依据（Dialog A）：„Ich heiße Oliver Hansen.“</span> 解析：Philip Klein 是听力 1.9 电话里的人，不在这组对话里。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Dialog B：„Wie geht es Ihnen?“ — Was antwortet Frau Weber? 韦伯女士怎么回答？</div>
+          <div class="opts"><button data-val="a">Danke, gut. Und Ihnen?</button><button data-val="b">Auf Wiedersehen!</button><button data-val="c">Ich heiße Oliver Hansen.</button><button data-val="d">Mein Name ist Nina Weber.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Danke, gut. Und Ihnen?</b><span class="basis">原文依据（Dialog B）：„Wie geht es Ihnen?“ – „Danke, gut. Und Ihnen?“ – „Auch gut, danke.“</span> 解析：正式版的反问是 Und Ihnen?（口语版是 Und dir?）。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Welche Frage ist formell? 哪个问法是正式的？</div>
+          <div class="opts"><button data-val="a">Wie heißen Sie?</button><button data-val="b">Wie heißt du?</button><button data-val="c">Wer bist du?</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Wie heißen Sie?</b><span class="basis">原文依据：课本 S. 15 提示框 „du und Sie“：formell 用 Sie + Vorname + Nachname。</span> 解析：du 用于朋友和熟人，Sie 用于正式场合。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">课本原页框（原样）· 问候语 + du und Sie + 动词表</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>问候语（S. 15 边栏）：</b>Guten Morgen!（配日出图）· Guten Tag!（配太阳图）· Guten Abend!（配晚霞图）· Gute Nacht!（配月亮图）<br>
+        <b>du und Sie：</b>informell: du + Vorname — Wie heißt du? / Ich heiße Nina. / Wer bist du? / Ich bin Nina.；formell: Sie + Vorname + Nachname — Wie heißen Sie? / Mein Name ist Nina Weber. / Wie ist Ihr Name? / Ich heiße Nina Weber.<br>
+        <b>Verben und Personalpronomen：</b>heißen — ich heiße, du heißt, Sie heißen；sein — ich bin, du bist, Sie sind。</p>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th>德语</th><th>词性</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">der Name, -n</td><td>名词（阳性）</td><td>名字</td><td>Mein Name ist Nina Weber.</td></tr>
+          <tr><td class="de">der Vorname, -n</td><td>名词（阳性）</td><td>名</td><td>du + Vorname（课本提示框）</td></tr>
+          <tr><td class="de">der Nachname, -n</td><td>名词（阳性）</td><td>姓</td><td>Sie + Vorname + Nachname（课本提示框）</td></tr>
+          <tr><td class="de">formell</td><td>形容词</td><td>正式的</td><td>formell: Sie + Vorname + Nachname</td></tr>
+          <tr><td class="de">auf Wiedersehen</td><td>短语</td><td>再见（正式）</td><td>Auf Wiedersehen, Frau Kowalski.</td></tr>
+        </table>
+        <p style="line-height:1.95"><b>核心句式：</b>Wie heißen Sie? – Mein Name ist … / Ich heiße …（您叫什么名字？）/ Wie geht es Ihnen? – Danke, gut. Und Ihnen?（您好吗？）/ Das ist Frau … / Herr …（这位是……女士／先生。）</p>
+      </div>
+    </article>
+
+    <!-- Lesen 03 -->
+    <article class="card" id="lesen03">
+      <span class="badge">课本 S. 18–19 · 练习 8a</span>
+      <h3 class="ctitle">Länder und Sprachen · 国家和语言（六个人，六个国家）</h3>
+      <p class="csub">Lesen Sie. Woher kommen die Personen? Wo wohnen sie? Welche Sprachen sprechen und lernen sie?（请读。这些人来自哪里？住在哪里？说哪些语言、学哪些语言？）六段自我介绍，读完填表（练习 8a），再做小题。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s18-olivia.jpg" alt="Olivia Miller"><figcaption>Olivia Miller</figcaption></figure>
+        <figure><img src="assets/kb-s18-gabriel.jpg" alt="Gabriel Santos"><figcaption>Gabriel Santos</figcaption></figure>
+        <figure><img src="assets/kb-s18-alessia.jpg" alt="Alessia Conti"><figcaption>Alessia Conti</figcaption></figure>
+      </div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s19-boris.jpg" alt="Boris Walder"><figcaption>Boris Walder</figcaption></figure>
+        <figure><img src="assets/kb-s19-saki.jpg" alt="Saki Tanaka"><figcaption>Saki Tanaka</figcaption></figure>
+        <figure><img src="assets/kb-s19-kateb.jpg" alt="Kateb Brahim"><figcaption>Kateb Brahim</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 18–19 六位人物的头像，人物特征与原图一致。</p>
+      <p class="otext"><span class="who">Olivia Miller</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Olivia Miller kommt aus den USA.<span class="zh">奥利维娅·米勒来自美国。</span></span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie wohnt in San Francisco.<span class="zh">她住在旧金山。</span></span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie spricht Englisch und Deutsch.<span class="zh">她说英语和德语。</span></span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie lernt Spanisch.<span class="zh">她在学西班牙语。</span></span></p>
+      <p class="otext"><span class="who">Gabriel Santos</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Gabriel Santos kommt aus Brasilien.<span class="zh">加布里埃尔·桑托斯来自巴西。</span></span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er wohnt in Deutschland, in Köln.<span class="zh">他住在德国，住在科隆。</span></span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er spricht Portugiesisch, Deutsch und Englisch.<span class="zh">他说葡萄牙语、德语和英语。</span></span></p>
+      <p class="otext"><span class="who">Alessia Conti</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Alessia Conti spricht Italienisch, Französisch und Deutsch.<span class="zh">阿莱西亚·孔蒂说意大利语、法语和德语。</span></span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie kommt aus der Schweiz und wohnt in Lugano.<span class="zh">她来自瑞士，住在卢加诺。</span></span></p>
+      <p class="otext"><span class="who">Boris Walder</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Boris Walder kommt aus Österreich.<span class="zh">鲍里斯·瓦尔德来自奥地利。</span></span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er wohnt in Salzburg.<span class="zh">他住在萨尔茨堡。</span></span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er spricht Deutsch und Englisch.<span class="zh">他说德语和英语。</span></span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er lernt Arabisch.<span class="zh">他在学阿拉伯语。</span></span></p>
+      <p class="otext"><span class="who">Saki Tanaka</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Saki Tanaka wohnt in Berlin.<span class="zh">田中咲住在柏林。</span></span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie kommt aus Japan, aus Tokio.<span class="zh">她来自日本，来自东京。</span></span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie spricht Japanisch und Deutsch.<span class="zh">她说日语和德语。</span></span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie lernt Englisch.<span class="zh">她在学英语。</span></span></p>
+      <p class="otext"><span class="who">Kateb Brahim</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kateb Brahim kommt aus Algerien.<span class="zh">卡特布·卜拉欣来自阿尔及利亚。</span></span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er spricht Arabisch, Französisch und lernt Deutsch.<span class="zh">他说阿拉伯语、法语，还在学德语。</span></span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_Lesen03_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er wohnt in Paris.<span class="zh">他住在巴黎。</span></span></p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap01_Lesen03_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap01_Lesen03_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p><div class="quiz">
+        <div class="qhead">✏️ 练习 8a 互动版 · Woher kommen die Personen? Wo wohnen sie? 他们来自哪里？住在哪里？</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Woher kommt Olivia Miller? 奥利维娅来自哪里？</div>
+          <div class="opts"><button data-val="a">aus den USA</button><button data-val="b">aus Brasilien</button><button data-val="c">aus Österreich</button><button data-val="d">aus Japan</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：aus den USA。</b><span class="basis">原文依据：„Olivia Miller kommt aus den USA. Sie wohnt in San Francisco.“</span> 解析：注意 aus den USA 用 den（复数国家名）。官方 Lösungen 8a 一致。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Wo wohnt Gabriel Santos? 加布里埃尔住在哪里？</div>
+          <div class="opts"><button data-val="a">in Köln</button><button data-val="b">in Salzburg</button><button data-val="c">in Paris</button><button data-val="d">in Berlin</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：in Köln。</b><span class="basis">原文依据：„Er wohnt in Deutschland, in Köln.“</span> 解析：他来自 Brasilien，但住在 Köln。官方 Lösungen 8a 一致。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Welche Sprachen spricht Alessia Conti? 阿莱西亚说哪些语言？</div>
+          <div class="opts"><button data-val="a">Italienisch, Französisch und Deutsch</button><button data-val="b">Englisch und Deutsch</button><button data-val="c">Japanisch und Deutsch</button><button data-val="d">Arabisch und Französisch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Italienisch, Französisch und Deutsch。</b><span class="basis">原文依据：„Alessia Conti spricht Italienisch, Französisch und Deutsch.“</span> 解析：她来自 der Schweiz，住在 Lugano。官方 Lösungen 8a 一致。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Was lernt Boris Walder? 鲍里斯在学什么语言？</div>
+          <div class="opts"><button data-val="a">Arabisch</button><button data-val="b">Spanisch</button><button data-val="c">Englisch</button><button data-val="d">Deutsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Arabisch。</b><span class="basis">原文依据：„Er spricht Deutsch und Englisch. Er lernt Arabisch.“</span> 解析：sprechen（已经会说）和 lernen（正在学）要分清。官方 Lösungen 8a 一致。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. Woher kommt Saki Tanaka? 咲来自哪里？</div>
+          <div class="opts"><button data-val="a">aus Japan</button><button data-val="b">aus Algerien</button><button data-val="c">aus der Schweiz</button><button data-val="d">aus den USA</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：aus Japan。</b><span class="basis">原文依据：„Sie kommt aus Japan, aus Tokio. Sie wohnt in Berlin.“</span> 解析：来自 Tokio，住在 Berlin。官方 Lösungen 8a 一致。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">6. Wo wohnt Kateb Brahim? 卡特布住在哪里？</div>
+          <div class="opts"><button data-val="a">in Paris</button><button data-val="b">in Lugano</button><button data-val="c">in San Francisco</button><button data-val="d">in Tokio</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：in Paris。</b><span class="basis">原文依据：„Kateb Brahim kommt aus Algerien. … Er wohnt in Paris.“</span> 解析：官方 Lösungen 8a 一致。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 8a 官方表格（Lösungen · kommt aus / wohnt in / spricht / lernt）</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th>Person</th><th>kommt aus …</th><th>wohnt in …</th><th>spricht …</th><th>lernt …</th></tr>
+          <tr><td class="de">Olivia Miller</td><td>den USA</td><td>San Francisco</td><td>Englisch, Deutsch</td><td>Spanisch</td></tr>
+          <tr><td class="de">Gabriel Santos</td><td>Brasilien</td><td>Köln</td><td>Portugiesisch, Deutsch, Englisch</td><td>–</td></tr>
+          <tr><td class="de">Alessia Conti</td><td>der Schweiz</td><td>Lugano</td><td>Italienisch, Französisch, Deutsch</td><td>–</td></tr>
+          <tr><td class="de">Boris Walder</td><td>Österreich</td><td>Salzburg</td><td>Deutsch, Englisch</td><td>Arabisch</td></tr>
+          <tr><td class="de">Saki Tanaka</td><td>Japan</td><td>Berlin</td><td>Japanisch, Deutsch</td><td>Englisch</td></tr>
+          <tr><td class="de">Kateb Brahim</td><td>Algerien</td><td>Paris</td><td>Arabisch, Französisch</td><td>Deutsch</td></tr>
+        </table>
+      </div>
+      <button class="detail-toggle">练习 8b 官方表（Lösungen · Land und Sprache）+ 课本提示框</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>8b Ergänzen Sie Land oder Sprache.（补全国家或语言。）官方答案：</b><br>
+        Deutschland – Deutsch · Österreich – Deutsch · die Schweiz – Französisch, Italienisch, Rätoromanisch, Deutsch · Frankreich – Französisch · Brasilien – Portugiesisch · Italien – Italienisch · Spanien – Spanisch · Polen – Polnisch · die Türkei – Türkisch · Russland – Russisch · Algerien – Arabisch · Japan – Japanisch · die USA – Englisch<br>
+        <b>课本提示框（S. 19）：</b>Woher kommst du? – Aus … / aus Spanien – aus Mexiko – … / aber: aus der Schweiz – aus der Türkei – aus der Ukraine – aus den USA – …（阴性国家和复数国家前要用 aus der / aus den。）</p>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th>德语</th><th>词性</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">kommen aus …, er kommt</td><td>动词</td><td>来自……</td><td>Olivia Miller kommt aus den USA.</td></tr>
+          <tr><td class="de">wohnen, er wohnt</td><td>动词</td><td>居住</td><td>Sie wohnt in San Francisco.</td></tr>
+          <tr><td class="de">sprechen, er spricht</td><td>动词</td><td>说（语言）</td><td>Er spricht Portugiesisch, Deutsch und Englisch.</td></tr>
+          <tr><td class="de">lernen, er lernt</td><td>动词</td><td>学习</td><td>Sie lernt Spanisch.</td></tr>
+          <tr><td class="de">die Sprache, -n</td><td>名词（阴性）</td><td>语言</td><td>Welche Sprachen sprechen Sie?</td></tr>
+        </table>
+        <p style="line-height:1.95"><b>核心句式：</b>… kommt aus …（来自……）/ … wohnt in …（住在……）/ … spricht …（说……语）/ … lernt …（在学……语）。</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="kuk-sec">
+    <article class="card" id="kuk">
+      <span class="badge">课本 S. 21 · kurz und klar</span>
+      <h3 class="ctitle">本章重点句式与语法总结</h3>
+      <p class="csub">课本第 21 页 kurz und klar 的内容：Redemittel（交际句式）+ Grammatik（语法）。带 🔊 的句子都可以点读；带 „/“ 的句式录音读第一个版本，纯框架碎片（如 „Das ist Herr/Frau …“）不配音。</p>
+      <p class="otext">
+        <br><span class="who">Redemittel · grüßen（问候）</span>
+<span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hallo Nina!<span class="zh">你好，尼娜！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Guten Tag!<span class="zh">您好！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Guten Tag, Herr Hansen!<span class="zh">您好，汉森先生！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Guten Morgen!<span class="zh">早上好！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Guten Abend!<span class="zh">晚上好！</span></span>
+        <br><span class="who">Redemittel · verabschieden（告别）</span>
+<span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Tschüs!<span class="zh">再见！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ciao!<span class="zh">再见！（口语）</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Auf Wiedersehen!<span class="zh">再见！（正式）</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Gute Nacht!<span class="zh">晚安！</span></span>
+        <br><span class="who">Redemittel · sich und andere vorstellen（介绍自己和他人）</span>
+<span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wer bist du?<span class="zh">你是谁？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie heißt du?<span class="zh">你叫什么名字？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin Julia.<span class="zh">我是尤利娅。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich heiße Niklas.<span class="zh">我叫尼克拉斯。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie ist Ihr Name?<span class="zh">您的名字是？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie heißen Sie?<span class="zh">您叫什么名字？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mein Name ist Nina Weber.<span class="zh">我的名字是尼娜·韦伯。</span></span><span class="sent">Das ist Herr/Frau …<span class="zh">这位是……先生／女士。（框架句，不配音）</span></span>
+        <br><span class="who">Redemittel · über sich und andere sprechen（谈论自己和他人）</span>
+<span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wo wohnen Sie?<span class="zh">您住在哪里？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wo wohnst du?<span class="zh">你住在哪里？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich wohne in Frankfurt.<span class="zh">我住在法兰克福。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Woher kommen Sie?<span class="zh">您来自哪里？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Woher kommst du?<span class="zh">你来自哪里？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich komme aus Spanien.<span class="zh">我来自西班牙。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Welche Sprachen sprechen Sie?<span class="zh">您说哪些语言？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Welche Sprachen sprichst du?<span class="zh">你说哪些语言？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S25.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich spreche Deutsch und Russisch.<span class="zh">我说德语和俄语。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S26.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie ist Ihre Telefonnummer?<span class="zh">您的电话号码是多少？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S27.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie ist deine Telefonnummer?<span class="zh">你的电话号码是多少？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S28.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie ist Ihre E-Mail-Adresse?<span class="zh">您的电子邮箱地址是多少？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S29.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wer ist das?<span class="zh">这是谁？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S30.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist Selina Lang.<span class="zh">这是塞利娜·朗。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S31.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie geht es Ihnen?<span class="zh">您好吗？</span></span><span class="sent">0650 – 32 …<span class="zh">（电话号码示例，课本原样，不配音）</span></span>
+        <span class="sent">alexis_barbos@quinnet.com<span class="zh">（邮箱示例，课本原样，不配音）</span></span>
+        <br><span class="who">Redemittel · nach dem Befinden fragen und darauf reagieren（询问身体状况并作出反应）</span>
+<span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S32.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie geht's dir?<span class="zh">你好吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S33.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie geht's?<span class="zh">你好吗？／怎么样？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S34.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Danke, sehr gut.<span class="zh">谢谢，非常好。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S35.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Danke, gut.<span class="zh">谢谢，挺好。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S36.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ganz gut.<span class="zh">挺好的。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S37.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und Ihnen?<span class="zh">您呢？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap01_KuK_S38.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und dir?<span class="zh">你呢？</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读（合成音频，AI 配音，非原版录音）；点句子本身，展开 / 收起中文。</p>
+      <button class="detail-toggle">语法表（课本原样）· W-Frage / Aussagesatz</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>W-Frage（特殊疑问句）：</b>W-Wort + Verb + …? — Wer bist du? / Wie heißt du? / Woher kommt Frau Tanaka? / Wo wohnen Sie? / Welche Sprachen sprechen Sie?（疑问词在第 1 位，动词在第 2 位。）<br>
+        <b>Aussagesatz（陈述句）：</b>Subjekt + Verb + … — Ich bin Julia. / Ich heiße Niklas. / Sie kommt aus Japan. / Ich wohne in Zürich. / Ich spreche Deutsch.（动词同样在第 2 位。）</p>
+      </div>
+      <button class="detail-toggle">语法表（课本原样）· Verben und Personalpronomen + 人称代词在文章中</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>sein:</b> ich bin, du bist, er/sie ist, Sie sind<br>
+        <b>heißen:</b> ich heiße, du heißt, er/sie heißt, Sie heißen<br>
+        <b>kommen:</b> ich komme, du kommst, er/sie kommt, Sie kommen<br>
+        <b>wohnen:</b> ich wohne, du wohnst, er/sie wohnt, Sie wohnen<br>
+        <b>Personalpronomen in Texten（课本例句）：</b>Das ist Frau Lang. <b>Sie</b> kommt aus Deutschland. <b>Sie</b> wohnt in Frankfurt. Das ist Jan. <b>Er</b> kommt aus Frankfurt. <b>Er</b> wohnt in Zürich.（第二次提到同一个人时，用 er/sie 代替名字。）</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="hoeren">
+    <h2 class="modtitle">🎧 Hören 听力精讲<span class="modtitle-sub">原版录音 · 变速播放 · 原文折叠</span></h2>
+
+    <!-- Hören 01 -->
+    <article class="card" id="hoeren01">
+      <span class="badge">课本 S. 14 · 练习 2a · 录音 1.1–1.3</span>
+      <h3 class="ctitle">Hallo! Wer bist du? · 你好！你是谁？（原版录音）</h3>
+      <p class="csub">三段小对话（= 阅读 Lesen 01 的原文）：A 尼娜和尼克拉斯打招呼，B 尤利娅加入，C 三人告别。先听录音、看照片，再回答：照片里左右两边分别是谁？</p>
+      <div class="task"><b>课本任务 2a：</b>Hallo! Wer bist du? Hören Sie und lesen Sie. Wie heißen die Personen?（哈喽！你是谁？请听并读。这些人叫什么名字？）</div>
+<p class="otext"><span class="who">Dialog A（原版录音 1.1）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap01_Audio_1-1_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><p class="otext"><span class="who">Dialog B（原版录音 1.2）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap01_Audio_1-2_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><p class="otext"><span class="who">Dialog C（原版录音 1.3）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap01_Audio_1-3_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 与 Lesen 01 相同）</button>
+        <div class="detail"><p class="otext"><span class="who">Dialog A</span>
+        <span class="sent">Hallo Nina!<span class="zh">你好，尼娜！</span></span>
+        <span class="sent">Hallo Niklas! Wie geht's?<span class="zh">你好，尼克拉斯！你好吗？</span></span>
+        <span class="sent">Danke, sehr gut! Und dir?<span class="zh">谢谢，很好！你呢？</span></span>
+        <span class="sent">Ganz gut, danke.<span class="zh">挺好的，谢谢。</span></span>
+        <span class="who">Dialog B</span>
+        <span class="sent">Hallo Nina!<span class="zh">你好，尼娜！</span></span>
+        <span class="sent">Hallo Julia! Wie geht's dir?<span class="zh">你好，尤利娅！你好吗？</span></span>
+        <span class="sent">Danke, gut. Und dir?<span class="zh">谢谢，挺好。你呢？</span></span>
+        <span class="sent">Auch gut, danke.<span class="zh">也挺好，谢谢。</span></span>
+        <span class="sent">Hallo, ich bin Julia. Und du? Wer bist du?<span class="zh">你好，我是尤利娅。你呢？你是谁？</span></span>
+        <span class="sent">Ich heiße Niklas.<span class="zh">我叫尼克拉斯。</span></span>
+        <span class="sent">Entschuldigung, wie heißt du?<span class="zh">对不起，你叫什么名字？</span></span>
+        <span class="sent">Niklas.<span class="zh">尼克拉斯。</span></span>
+        <span class="who">Dialog C</span>
+        <span class="sent">Tschüs!<span class="zh">再见！</span></span>
+        <span class="sent">Tschüs Julia! Bis bald!<span class="zh">再见，尤利娅！回头见！</span></span>
+        <span class="sent">Ciao!<span class="zh">再见！</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 2a 听力小题 · Hören Sie und antworten Sie. 听录音，选一选。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Situation A（Foto A）：Wer ist links? 照片 A 里左边是谁？</div>
+          <div class="opts"><button data-val="a">Niklas</button><button data-val="b">Nina</button><button data-val="c">Julia</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Niklas。</b><span class="basis">原文依据：官方 Lösungen 2a：Situation A: links Niklas, rechts Nina。</span> 解析：照片 A 里左边是背双肩包的男生。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Situation A（Foto A）：Wer ist rechts? 照片 A 里右边是谁？</div>
+          <div class="opts"><button data-val="a">Nina</button><button data-val="b">Julia</button><button data-val="c">Niklas</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Nina。</b><span class="basis">原文依据：官方 Lösungen 2a：Situation A: links Niklas, rechts Nina。</span> 解析：右边是穿条纹衫、红鞋子的女生。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Situation B（Foto B）：Wer ist rechts? 照片 B 里右边是谁？</div>
+          <div class="opts"><button data-val="a">Julia</button><button data-val="b">Nina</button><button data-val="c">Niklas</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Julia。</b><span class="basis">原文依据：官方 Lösungen 2a：Situation B: rechts Julia。</span> 解析：照片 B 里右边穿浅色上衣的正是走过来加入对话的 Julia。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Dialog B：Wer fragt „Entschuldigung, wie heißt du?“ 是谁问的？</div>
+          <div class="opts"><button data-val="a">Julia</button><button data-val="b">Nina</button><button data-val="c">Niklas</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Julia。</b><span class="basis">原文依据（Dialog B）：„Hallo, ich bin Julia. Und du? Wer bist du?“ – „Ich heiße Niklas.“ – „Entschuldigung, wie heißt du?“ – „Niklas.“</span> 解析：Julia 没听清名字，所以又问了一遍。</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Hören 02 -->
+    <article class="card" id="hoeren02">
+      <span class="badge">课本 S. 15 · 练习 3a · 录音 1.4–1.6</span>
+      <h3 class="ctitle">Guten Tag. Wie heißen Sie? · 您好。您叫什么名字？（原版录音）</h3>
+      <p class="csub">办公室里的三段正式对话（= 阅读 Lesen 02 的原文）：A 韦伯女士与汉森先生互相介绍，B 科瓦尔斯基女士加入，C 三人告别。听的时候注意 Sie 的用法。</p>
+      <div class="task"><b>课本任务 3a：</b>Guten Tag. Wie heißen Sie? Hören Sie und lesen Sie. Wie heißen die Personen?（您好。您叫什么名字？请听并读。这些人叫什么名字？）</div>
+<p class="otext"><span class="who">Dialog A（原版录音 1.4）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap01_Audio_1-4_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><p class="otext"><span class="who">Dialog B（原版录音 1.5）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap01_Audio_1-5_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><p class="otext"><span class="who">Dialog C（原版录音 1.6）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap01_Audio_1-6_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 与 Lesen 02 相同）</button>
+        <div class="detail"><p class="otext"><span class="who">Dialog A</span>
+        <span class="sent">Guten Morgen. Mein Name ist Nina Weber.<span class="zh">早上好。我的名字是尼娜·韦伯。</span></span>
+        <span class="sent">Guten Morgen, Frau Weber! Ich heiße Oliver Hansen.<span class="zh">早上好，韦伯女士！我叫奥利弗·汉森。</span></span>
+        <span class="who">Dialog B</span>
+        <span class="sent">Guten Tag, Frau Kowalski.<span class="zh">您好，科瓦尔斯基女士。</span></span>
+        <span class="sent">Guten Tag, Frau Weber. Wie geht es Ihnen?<span class="zh">您好，韦伯女士。您好吗？</span></span>
+        <span class="sent">Danke, gut. Und Ihnen?<span class="zh">谢谢，挺好。您呢？</span></span>
+        <span class="sent">Auch gut, danke.<span class="zh">也挺好，谢谢。</span></span>
+        <span class="sent">Hallo, Frau Weber.<span class="zh">您好，韦伯女士。</span></span>
+        <span class="sent">Hallo, Herr Hansen. Das ist Frau Kowalski.<span class="zh">您好，汉森先生。这位是科瓦尔斯基女士。</span></span>
+        <span class="sent">Guten Tag, Frau Kowalski. Mein Name ist Oliver Hansen.<span class="zh">您好，科瓦尔斯基女士。我的名字是奥利弗·汉森。</span></span>
+        <span class="sent">Guten Tag! Entschuldigung, wie heißen Sie?<span class="zh">您好！对不起，您叫什么名字？</span></span>
+        <span class="sent">Oliver Hansen.<span class="zh">奥利弗·汉森。</span></span>
+        <span class="who">Dialog C</span>
+        <span class="sent">Auf Wiedersehen, Herr Hansen. Tschüs, Frau Weber.<span class="zh">再见，汉森先生。再见，韦伯女士。</span></span>
+        <span class="sent">Auf Wiedersehen, Frau Kowalski.<span class="zh">再见，科瓦尔斯基女士。</span></span>
+        <span class="sent">Auf Wiedersehen!<span class="zh">再见！</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 3a 听力小题 · Hören Sie und antworten Sie. 听录音，选一选。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Situation A（Foto A）：Wer ist links? 照片 A 里左边是谁？</div>
+          <div class="opts"><button data-val="a">Nina Weber</button><button data-val="b">Oliver Hansen</button><button data-val="c">Frau Kowalski</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Nina Weber。</b><span class="basis">原文依据：官方 Lösungen 3a：Situation A: links Nina Weber, rechts Oliver Hansen。</span> 解析：照片 A 左边是穿西装外套的韦伯女士。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Situation B（Foto B）：Wer ist links? 照片 B 里左边是谁？</div>
+          <div class="opts"><button data-val="a">Frau Kowalski</button><button data-val="b">Frau Weber</button><button data-val="c">Herr Hansen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Frau Kowalski。</b><span class="basis">原文依据：官方 Lösungen 3a：Situation B: links Frau Kowalski。</span> 解析：照片 B 左边是戴眼镜的科瓦尔斯基女士。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Wer stellt Frau Kowalski vor? 是谁介绍科瓦尔斯基女士的？（„Das ist Frau Kowalski.“）</div>
+          <div class="opts"><button data-val="a">Frau Weber</button><button data-val="b">Herr Hansen</button><button data-val="c">Frau Kowalski</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Frau Weber。</b><span class="basis">原文依据（Dialog B）：„Hallo, Herr Hansen. Das ist Frau Kowalski.“</span> 解析：介绍第三人用 Das ist …。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Dialog C：Wer sagt „Auf Wiedersehen, Herr Hansen. Tschüs, Frau Weber.“? 谁说的？</div>
+          <div class="opts"><button data-val="a">Frau Kowalski</button><button data-val="b">Frau Weber</button><button data-val="c">Herr Hansen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Frau Kowalski。</b><span class="basis">原文依据（Dialog C）：„Auf Wiedersehen, Herr Hansen. Tschüs, Frau Weber.“ – „Auf Wiedersehen, Frau Kowalski.“ – „Auf Wiedersehen!“</span> 解析：她同时向两个人告别。</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Hören 03 -->
+    <article class="card" id="hoeren03">
+      <span class="badge">课本 S. 16 · 练习 4 · 录音 1.7</span>
+      <h3 class="ctitle">Woher kommen Sie? · 您来自哪里？（原版录音）</h3>
+      <p class="csub">Selina Lang 是法兰克福的一名导游，会说三种语言。先看她的名片，再听采访，把回答与问题连起来（练习 4a）。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s16-selina.jpg" alt="Selina Lang"><figcaption>Selina Lang</figcaption></figure>
+        <figure><img src="assets/kb-s16-jan.jpg" alt="Jan"><figcaption>Jan</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 16 的 Selina Lang（左）与练习 4b 对话里的 Jan（右）。名片（课本原样）：Reiseführer – guía de turismo – tourist guide / SELINA LANG / Deutsch Spanisch Englisch / Ludwigstraße 39 – 60327 Frankfurt / Telefon: +49 / (0)171 / 8264 731 / selina@langguide.de – www.langguide.de</p>
+      <div class="task"><b>课本任务 4a：</b>Lesen Sie und hören Sie. Ordnen Sie die Antworten zu.（请读并听。将回答与问题连线。）问题：1. Woher kommen Sie, Frau Lang? 2. Welche Sprachen sprechen Sie? 3. Wo wohnen Sie? 回答：A Ich spreche Spanisch, Englisch und Deutsch. B Ich komme aus Deutschland. C Ich wohne in Frankfurt.</div>
+<p class="otext"><span class="who">Übung 4a · Interview mit Frau Lang（原版录音 1.7）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap01_Audio_1-7_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对）</button>
+        <div class="detail"><p class="otext"><span class="sent">Woher kommen Sie, Frau Lang?<span class="zh">您来自哪里，朗女士？</span></span>
+        <span class="sent">Ich komme aus Deutschland.<span class="zh">我来自德国。</span></span>
+        <span class="sent">Welche Sprachen sprechen Sie?<span class="zh">您说哪些语言？</span></span>
+        <span class="sent">Ich spreche Spanisch, Englisch und Deutsch.<span class="zh">我说西班牙语、英语和德语。</span></span>
+        <span class="sent">Wo wohnen Sie?<span class="zh">您住在哪里？</span></span>
+        <span class="sent">Ich wohne in Frankfurt.<span class="zh">我住在法兰克福。</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 4a 互动版 · Ordnen Sie die Antworten zu. 将回答与问题连线。</div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">1. „Woher kommen Sie, Frau Lang?“ — Welche Antwort passt? 哪个回答对得上？</div>
+          <div class="opts"><button data-val="a">A · Ich spreche Spanisch, Englisch und Deutsch.</button><button data-val="b">B · Ich komme aus Deutschland.</button><button data-val="c">C · Ich wohne in Frankfurt.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B · Ich komme aus Deutschland.</b><span class="basis">原文依据（录音 1.7）：„Woher kommen Sie, Frau Lang?“ – „Ich komme aus Deutschland.“</span> 解析：官方 Lösungen 4a：1B。woher 问来源 → aus + 国家。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. „Welche Sprachen sprechen Sie?“ — Welche Antwort passt? 哪个回答对得上？</div>
+          <div class="opts"><button data-val="a">A · Ich spreche Spanisch, Englisch und Deutsch.</button><button data-val="b">B · Ich komme aus Deutschland.</button><button data-val="c">C · Ich wohne in Frankfurt.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A · Ich spreche Spanisch, Englisch und Deutsch.</b><span class="basis">原文依据（录音 1.7）：„Welche Sprachen sprechen Sie?“ – „Ich spreche Spanisch, Englisch und Deutsch.“</span> 解析：官方 Lösungen 4a：2A。与她名片上的三种语言一致。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">3. „Wo wohnen Sie?“ — Welche Antwort passt? 哪个回答对得上？</div>
+          <div class="opts"><button data-val="a">A · Ich spreche Spanisch, Englisch und Deutsch.</button><button data-val="b">B · Ich komme aus Deutschland.</button><button data-val="c">C · Ich wohne in Frankfurt.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C · Ich wohne in Frankfurt.</b><span class="basis">原文依据（录音 1.7）：„Wo wohnen Sie?“ – „Ich wohne in Frankfurt.“</span> 解析：官方 Lösungen 4a：3C。wo 问地点 → in + 城市。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 4b 对话（课本原样）+ 4c 填空与答案</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>4b Variieren Sie den Dialog.（请改编对话。）</b><br>
+        ○ Wie heißt du? ● Ich heiße Jan. ○ Woher kommst du? ● Aus Frankfurt. ○ Und wo wohnst du? ● In Zürich.<br>
+        <b>4c Lesen Sie und ergänzen Sie die Verben.（请阅读并补全动词。）课本原题：</b><br>
+        Das ist Frau Lang. Sie ______ aus Deutschland. Sie ______ in Frankfurt.<br>
+        Jan ______ aus Frankfurt. Er ______ in Zürich.<br>
+        <b>答案（官方 Lösungen 4c）：</b>Sie <b>kommt</b> aus Deutschland. Sie <b>wohnt</b> in Frankfurt. Jan <b>kommt</b> aus Frankfurt. Er <b>wohnt</b> in Zürich.<br>
+        <span style="color:var(--sub)">课本语法框（S. 16）：W-Frage — Wie heißt du? / Wo wohnst du? / Woher kommst du?；Aussagesatz — Ich heiße Jan. / Ich wohne in Zürich. / Ich komme aus Frankfurt.；动词表 wohnen / kommen / sein：ich wohne – komme – bin, du wohnst – kommst – bist, er/sie wohnt – kommt – ist, Sie wohnen – kommen – sind。</span></p>
+      </div>
+      <button class="detail-toggle">课本任务 5（口头练习 · 课本原样）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>5a</b> Und Sie? Machen Sie zwei Interviews wie in 4b: formell und informell. Notieren Sie.（您呢？请仿照 4b 做两个采访：一个正式的、一个非正式的。请做记录。）记录框架：Name? / Woher? / Wo?<br>
+        <b>5b</b> Wer ist das? Stellen Sie einen Partner / eine Partnerin vor. Die anderen raten den Namen.（这是谁？请介绍一位搭档，其他人猜名字。）课本例子：„Sie kommt aus Valencia. Sie wohnt …“ – „Das ist Ana Cristina.“</p>
+      </div>
+    </article>
+
+    <!-- Hören 04 -->
+    <article class="card" id="hoeren04">
+      <span class="badge">课本 S. 17 · 练习 6 · 录音 1.8–1.10</span>
+      <h3 class="ctitle">Zahlen und Telefonnummern · 数字和电话号码（原版录音）</h3>
+      <p class="csub">先听 0–20 的数字（练习 6a），再听两通电话，把手机号记下来（练习 6b）：打电话的人想找的人不在，对方问 „Kann sie zurückrufen?“ 并请他留下号码。</p>
+      <p class="otext" style="line-height:2"><span class="who">Die Zahlen 0–20（课本 S. 17 原样）</span><br>0 null · 1 eins · 2 zwei · 3 drei · 4 vier · 5 fünf · 6 sechs · 7 sieben · 8 acht · 9 neun · 10 zehn · 11 elf · 12 zwölf · 13 dreizehn · 14 vierzehn · 15 fünfzehn · 16 sechzehn · 17 siebzehn · 18 achtzehn · 19 neunzehn · 20 zwanzig<br><span style="color:var(--sub)">课本小提示：Zahlen lesen und sprechen — vierzehn 是 vier + zehn（14 的读法拆解图）。</span></p>
+      <div class="task"><b>课本任务 6a：</b>Die Zahlen. Hören Sie die Zahlen und sprechen Sie dann laut mit.（数字。请听数字，然后大声跟读。）<b>6b：</b>Hören Sie. Notieren Sie die Handynummern.（请听。记下手机号码。）Herr Klein: ______ / Frau Groß: ______</div>
+<p class="otext"><span class="who">Übung 6a · Die Zahlen 0–20（原版录音 1.8）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap01_Audio_1-8_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><p class="otext"><span class="who">Übung 6b · Telefongespräch 1 – Herr Klein（原版录音 1.9）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap01_Audio_1-9_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><p class="otext"><span class="who">Übung 6b · Telefongespräch 2 – Frau Groß（原版录音 1.10）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap01_Audio_1-10_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 两通电话）</button>
+        <div class="detail"><p class="otext"><span class="who">Gespräch 1</span>
+        <span class="sent">Guten Tag, Hotel Central.<span class="zh">您好，这里是中央酒店。</span></span>
+        <span class="sent">Guten Tag, Philip Klein. Ich möchte Frau Berg sprechen.<span class="zh">您好，我是菲利普·克莱因。我想找贝格女士通话。</span></span>
+        <span class="sent">Frau Berg ist nicht da. Kann sie zurückrufen?<span class="zh">贝格女士不在。她可以回电话吗？</span></span>
+        <span class="sent">Ja, bitte.<span class="zh">好的，麻烦了。</span></span>
+        <span class="sent">Wie ist Ihre Nummer, bitte?<span class="zh">请问您的号码是多少？</span></span>
+        <span class="sent">0159 – 8234607.<span class="zh">0159 – 8234607。</span></span>
+        <span class="who">Gespräch 2</span>
+        <span class="sent">Guten Tag, Hotel Central.<span class="zh">您好，这里是中央酒店。</span></span>
+        <span class="sent">Guten Tag, Petra Groß. Ich möchte Frau Müller sprechen.<span class="zh">您好，我是佩特拉·格罗斯。我想找米勒女士通话。</span></span>
+        <span class="sent">Frau Müller ist nicht da. Kann sie zurückrufen?<span class="zh">米勒女士不在。她可以回电话吗？</span></span>
+        <span class="sent">Ja, bitte.<span class="zh">好的，麻烦了。</span></span>
+        <span class="sent">Wie ist Ihre Telefonnummer, bitte?<span class="zh">请问您的电话号码是多少？</span></span>
+        <span class="sent">0157 – 8316924.<span class="zh">0157 – 8316924。</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 6b 互动版 · Notieren Sie die Handynummern. 记下手机号码。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Wie ist die Handynummer von Herrn Klein? 克莱因先生的手机号是多少？</div>
+          <div class="opts"><button data-val="a">0159 – 8234607</button><button data-val="b">0157 – 8316924</button><button data-val="c">0159 – 8316924</button><button data-val="d">0157 – 8234607</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：0159 – 8234607。</b><span class="basis">原文依据（录音 1.9）：„Wie ist Ihre Nummer, bitte?“ – „0159 – 8234607.“</span> 解析：官方 Lösungen 6b：Herr Klein: 0159 / 8234607。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Wie ist die Handynummer von Frau Groß? 格罗斯女士的手机号是多少？</div>
+          <div class="opts"><button data-val="a">0157 – 8316924</button><button data-val="b">0159 – 8234607</button><button data-val="c">0157 – 8234607</button><button data-val="d">0159 – 8316924</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：0157 – 8316924。</b><span class="basis">原文依据（录音 1.10）：„Wie ist Ihre Telefonnummer, bitte?“ – „0157 – 8316924.“</span> 解析：官方 Lösungen 6b：Frau Groß: 0157 / 8316924。两通电话的号码只差开头和尾段，听的时候要跟住。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">课本任务 6c（口头练习 · 课本原样）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>6c</b> Fragen Sie Ihren Partner / Ihre Partnerin nach der Telefonnummer. Notieren Sie.（请询问您的搭档的电话号码。请记录。）课本句式：Wie ist deine Telefonnummer? – Null acht … / Wie ist deine Handynummer?</p>
+      </div>
+    </article>
+
+    <!-- Hören 05 -->
+    <article class="card" id="hoeren05">
+      <span class="badge">课本 S. 17 · 练习 7 · 录音 1.11–1.13</span>
+      <h3 class="ctitle">Das Alphabet und E-Mail-Adressen · 字母表和电邮地址（原版录音）</h3>
+      <p class="csub">先听字母表跟读（练习 7a），再听 Ruben 和 Maria 互报电邮地址（练习 7b）——地址要一个字母一个字母拼出来，听不清时就用 „Gut gesagt“ 的三句话求助。</p>
+      <p class="otext" style="line-height:2"><span class="who">Das Alphabet（课本 S. 17 原样）</span><br>aA [a] · bB [be] · cC [tse] · dD [de] · eE [e] · fF [ef] · gG [ge] · hH [ha] · iI [i] · jJ [jot] · kK [ka] · lL [el] · mM [em] · nN [en] · oO [o] · pP [pe] · qQ [ku] · rR [er] · sS [es] · tT [te] · uU [u] · vV [fau] · wW [we] · xX [iks] · yY [üpsilon] · zZ [tset] · äÄ [ä] · öÖ [ö] · üÜ [ü] · ß [estset]</p>
+      <div class="task"><b>课本任务 7a：</b>Das Alphabet. Hören Sie zuerst und lesen Sie dann laut mit.（字母表。请先听，然后大声跟读。）<b>7b：</b>Hören Sie das Gespräch. Notieren Sie die E-Mail-Adressen.（请听对话。记下电子邮箱地址。）</div>
+<p class="otext"><span class="who">Übung 7a · Das Alphabet（原版录音 1.11）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap01_Audio_1-11_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><p class="otext"><span class="who">Übung 7b · E-Mail-Adressen（原版录音 1.12）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap01_Audio_1-12_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 练习 7b）</button>
+        <div class="detail"><p class="otext"><span class="sent">Wie ist deine E-Mail-Adresse?<span class="zh">你的电邮地址是多少？</span></span>
+        <span class="sent">ruben-gonzalez@esweb.net.<span class="zh">ruben-gonzalez@esweb.net。</span></span>
+        <span class="sent">Wie bitte? Noch mal … Ruben …<span class="zh">你说什么？再说一遍……Ruben……</span></span>
+        <span class="sent">Ruben minus Gonzalez: G O N Z A L E Z @ E S W E B Punkt net.<span class="zh">Ruben，减号，Gonzalez：G O N Z A L E Z @ E S W E B，点，net。</span></span>
+        <span class="sent">Ist das richtig so? Ruben minus Gonzalez mit Z @ esweb Punkt net?<span class="zh">是这样吗？Ruben 减号 Gonzalez（带 Z）@ esweb 点 net？</span></span>
+        <span class="sent">Ja, das stimmt. Und wie ist deine E-Mail-Adresse?<span class="zh">对，没错。你的电邮地址是多少？</span></span>
+        <span class="sent">Maria_1811@inet.com.<span class="zh">Maria_1811@inet.com。</span></span>
+        <span class="sent">Bitte noch mal! Kannst du sie buchstabieren?<span class="zh">请再说一遍！你能拼一下吗？</span></span>
+        <span class="sent">M A R I A Unterstrich achtzehn elf @ I N E T Punkt com.<span class="zh">M A R I A，下划线，一八一一 @ I N E T，点，com。</span></span>
+        <span class="sent">Danke.<span class="zh">谢谢。</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 7b 互动版 · Notieren Sie die E-Mail-Adressen. 记下电邮地址。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Wie ist die E-Mail-Adresse von Ruben? Ruben 的电邮地址是？</div>
+          <div class="opts"><button data-val="a">ruben-gonzalez@esweb.net</button><button data-val="b">ruben_gonzalez@esweb.net</button><button data-val="c">ruben-gonzalez@inet.com</button><button data-val="d">maria_1811@inet.com</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：ruben-gonzalez@esweb.net。</b><span class="basis">原文依据（录音 1.12）：„Ruben minus Gonzalez … @ E S W E B Punkt net.“</span> 解析：官方 Lösungen 7b：ruben-gonzalez@esweb.net。名字中间是 minus（减号 -），不是 Unterstrich（下划线 _）。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Wie ist die E-Mail-Adresse von Maria? Maria 的电邮地址是？</div>
+          <div class="opts"><button data-val="a">maria_1811@inet.com</button><button data-val="b">maria-1811@inet.com</button><button data-val="c">ruben-gonzalez@esweb.net</button><button data-val="d">maria_1811@esweb.net</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：maria_1811@inet.com。</b><span class="basis">原文依据（录音 1.12）：„M A R I A Unterstrich achtzehn elf @ I N E T Punkt com.“</span> 解析：官方 Lösungen 7b：maria_1811@inet.com。1811 读作 achtzehn elf（十八、十一，两段读）。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 7c 对话（课本原样）+ 课本提示框：E-Mail-Adresse sagen</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>7c Variieren Sie den Dialog.（请改编对话。）</b><br>
+        ○ Wie heißt du? ● Alexis Barbos. ○ Und wie ist deine E-Mail-Adresse? ● alexis_barbos@quinnet.com. ○ Wie bitte? Kannst du das buchstabieren? ● A L E …<br>
+        <b>E-Mail-Adresse sagen（课本提示框）：</b>Man schreibt: @ / . / - / _ — Man sagt: ät / Punkt / minus / Unterstrich。（写 @ 读 ät，写 . 读 Punkt，写 - 读 minus，写 _ 读 Unterstrich。）</p>
+      </div>
+<p class="otext"><span class="who">Gut gesagt: Wie bitte?（原版录音 1.13）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap01_Audio_1-13_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext" style="text-align:center;font-size:17px;line-height:2"><b>Entschuldigung, noch einmal bitte. · Das verstehe ich nicht. · Bitte ein bisschen langsamer.</b></p>
+      <p class="csub">听不清时的三句求助语（课本 S. 17 边栏 „Gut gesagt: Wie bitte?“）：没听清就请对方再说一遍、说慢一点。听原版 1.13，跟读几遍。</p>
+    </article>
+    <p style="text-align:center;color:var(--sub);font-size:13.5px;margin:6px 0 0">📌 课本 S. 20 的 „Die Netzwerk-WG“（练习 9–12，hören und sehen 视频部分）按本系列惯例不收录；S. 22–27 是 Kapitelwortschatz（章节词汇表），不在本页范围。</p>
+  </section>
+  <section class="end-card">
+    <div class="end-emoji">🎉</div>
+    <p>Kapitel 1 完成！打招呼、介绍、问候、数字字母、国家语言——德语的第一步都过了一遍。</p>
+    <p class="end-next">下一章（Kapitel 2 „Freunde, Kollegen und ich“）</p>
+  </section>
+  <footer>Netzwerk neu A1 · 第 1 章 Lesen &amp; Hören 精讲 · Margitta专研</footer>
+</main>
+<script>
+// 逐句点译
+document.querySelectorAll('.sent').forEach(function(s){
+  s.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('.sentplay')) return;
+    s.classList.toggle('open');
+  });
+});
+// 阅读朗读按钮（单音频管理）
+var curAudio = null, curBtn = null;
+function resetPlayBtn(btn){
+  btn.classList.remove('playing');
+  btn.querySelector('.tri').textContent = '▶';
+}
+document.querySelectorAll('.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var src = btn.getAttribute('data-src');
+    if (curBtn === btn && curAudio){
+      if (curAudio.paused){ curAudio.play(); btn.classList.add('playing'); btn.querySelector('.tri').textContent = '❚❚'; }
+      else { curAudio.pause(); resetPlayBtn(btn); }
+      return;
+    }
+    if (curAudio){ curAudio.pause(); }
+    if (curBtn){ resetPlayBtn(curBtn); }
+    curAudio = new Audio(src);
+    curBtn = btn;
+    btn.classList.add('playing');
+    btn.querySelector('.tri').textContent = '❚❚';
+    curAudio.addEventListener('ended', function(){ resetPlayBtn(btn); curAudio = null; curBtn = null; });
+    curAudio.play();
+  });
+});
+// 原版音频变速（仍为原版录音）
+document.querySelectorAll('.rate-row').forEach(function(row){
+  var card = row.closest('.card');
+  var audio = card ? card.querySelector('audio.orig') : null;
+  if (!audio) return;
+  // 同一卡有两条音频时（1.3/1.4），rate-row 紧跟其前一条音频
+  var prev = row.previousElementSibling;
+  if (prev && prev.tagName === 'AUDIO') audio = prev;
+  row.querySelectorAll('.rate-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      audio.playbackRate = parseFloat(b.getAttribute('data-rate'));
+      row.querySelectorAll('.rate-btn').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+    });
+  });
+});
+// 单选互动题：即时判对错
+document.querySelectorAll('.qitem').forEach(function(item){
+  var answer = item.getAttribute('data-answer');
+  var opts = item.querySelectorAll('.opts button');
+  var fb = item.querySelector('.feedback');
+  var an = item.querySelector('.analysis');
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (item.classList.contains('done')) return;
+      item.classList.add('done');
+      var val = btn.getAttribute('data-val');
+      opts.forEach(function(b){
+        b.disabled = true;
+        if (b.getAttribute('data-val') === answer) b.classList.add('right');
+      });
+      if (val === answer){
+        fb.textContent = '✓ 回答正确！';
+        fb.className = 'feedback ok';
+      } else {
+        btn.classList.add('wrong');
+        fb.textContent = '✗ 不对，看看下面的解析。';
+        fb.className = 'feedback no';
+      }
+      if (an) an.classList.add('open');
+    });
+  });
+});
+// 多选题检查（练习 8b）
+document.querySelectorAll('.qmulti').forEach(function(q){
+  var correct = q.getAttribute('data-correct').split(',');
+  var btn = q.querySelector('.check-btn');
+  var score = q.querySelector('.score');
+  var an = q.querySelector('.analysis');
+  btn.addEventListener('click', function(){
+    var got = 0, total = correct.length;
+    q.querySelectorAll('.mlist li').forEach(function(li){
+      var cb = li.querySelector('input[type=checkbox]');
+      var should = correct.indexOf(cb.value) >= 0;
+      li.classList.remove('right','wrong','missed');
+      if (cb.checked && should){ li.classList.add('right'); got++; }
+      else if (cb.checked && !should){ li.classList.add('wrong'); }
+      else if (!cb.checked && should){ li.classList.add('missed'); }
+    });
+    score.textContent = '答对 ' + got + ' / ' + total + ' 句（绿色 = 选对，黄色 = 漏选，红色 = 多选）';
+    score.classList.add('show');
+    if (an) an.classList.add('open');
+  });
+});
+
+// 逐句点读（句首 🔊 小喇叭；与整篇播放器互斥，点按钮不触发翻译展开）
+var sentAudio = null, sentBtn = null;
+function resetSentBtn(){ if (sentBtn){ sentBtn.classList.remove('playing'); sentBtn = null; } }
+document.querySelectorAll('.sentplay').forEach(function(b){
+  b.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (typeof curAudio !== 'undefined' && curAudio){ curAudio.pause(); if (curBtn) resetPlayBtn(curBtn); curAudio = null; curBtn = null; }
+    if (sentBtn === b && sentAudio){
+      if (sentAudio.paused){ sentAudio.play(); b.classList.add('playing'); }
+      else { sentAudio.pause(); b.classList.remove('playing'); }
+      return;
+    }
+    if (sentAudio){ sentAudio.pause(); }
+    resetSentBtn();
+    sentAudio = new Audio(b.getAttribute('data-src'));
+    sentBtn = b;
+    b.classList.add('playing');
+    sentAudio.addEventListener('ended', function(){ b.classList.remove('playing'); if (sentBtn === b){ sentAudio = null; sentBtn = null; } });
+    sentAudio.play();
+  });
+});
+// 「看答案与解析」入口：未作答也可点开（默认全部隐藏）
+document.querySelectorAll('.qitem, .qmulti').forEach(function(item){
+  var an = item.querySelector('.analysis');
+  if (!an) return;
+  var rb = document.createElement('button');
+  rb.className = 'reveal-btn';
+  rb.type = 'button';
+  rb.textContent = '👀 看答案与解析';
+  rb.addEventListener('click', function(){
+    an.classList.toggle('open');
+    if (item.classList.contains('qitem') && an.classList.contains('open')){
+      var ans = item.getAttribute('data-answer');
+      item.querySelectorAll('.opts button').forEach(function(b){
+        if (b.getAttribute('data-val') === ans) b.classList.add('right');
+      });
+    }
+  });
+  an.parentNode.insertBefore(rb, an);
+});
+// 展开 / 收起
+document.querySelectorAll('.detail-toggle').forEach(function(t){
+  t.addEventListener('click', function(){
+    var d = t.nextElementSibling;
+    if (d && d.classList.contains('detail')) d.classList.toggle('open');
+  });
+});
+// 模块导航
+var navBtns = document.querySelectorAll('#modnav button');
+navBtns.forEach(function(b){
+  b.addEventListener('click', function(){
+    navBtns.forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on');
+    var el = document.getElementById(b.getAttribute('data-go'));
+    if (el) el.scrollIntoView({behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
