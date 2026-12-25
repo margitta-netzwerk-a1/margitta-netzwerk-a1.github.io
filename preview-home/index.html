@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netzwerk neu A1 · Lesen &amp; Hören 互动精讲 · Margitta专研</title>
+<style>
+:root{
+  --red:#DB2753; --red-d:#B81B41; --red-dd:#96122F; --red-deep:#74091F;
+  --teal:#1FA8A0; --orange:#F7941E; --orange-d:#E07B00; --yellow:#FFD98A;
+  --bg:#FDEEEC; --card:#FFFDF6; --ink:#2B2416; --sub:#6E6250; --line:#EFC9C2;
+  --cream:#FFF2EF; --mint:#FBE9E7; --shadow:0 6px 20px rgba(130,25,45,.14);
+  --top-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:env(safe-area-inset-bottom,0px)}
+button{font-family:inherit;cursor:pointer;border:none;background:none;min-height:2rem}
+a{color:inherit;text-decoration:none}
+img{display:block}
+/* ===== 顶栏（同 A2 单词带读站） ===== */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;color:#fff;background:linear-gradient(90deg,var(--red-deep) 0%,var(--red-dd) 22%,#CE1F47 55%,var(--red-dd) 85%,var(--red-deep) 100%);box-shadow:0 2px 10px rgba(116,9,31,.35)}
+.topbar-in{max-width:1160px;margin:0 auto;height:var(--top-h);display:flex;align-items:center;gap:12px;padding:0 18px}
+.brand-pill{background:#fff;color:var(--red-dd);font-weight:900;font-size:15px;border-radius:999px;padding:5px 14px;white-space:nowrap}
+.brand-pill .a1{color:var(--orange-d)}
+.topbar .tag{font-size:14.5px;font-weight:700;white-space:nowrap}
+.topbar .spacer{flex:1}
+.margitta{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.margitta img{width:34px;height:34px;flex:0 0 auto;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.margitta .pill{background:linear-gradient(180deg,#FFB02E,#F7941E);color:#fff;font-weight:900;font-size:14px;border-radius:999px;padding:6px 15px;box-shadow:0 3px 8px rgba(0,0,0,.22)}
+main{max-width:1160px;margin:0 auto;padding:calc(var(--top-h) + 26px) 20px 0}
+/* ===== 站首（同 A2 单元页头） ===== */
+.unit-head{text-align:center;padding:8px 6px 0}
+.unit-head .no{font-size:12.5px;font-weight:900;letter-spacing:2.5px;color:var(--red-dd)}
+.unit-head h1{font-size:clamp(28px,4.6vw,40px);font-weight:900;color:var(--red-deep);margin-top:10px;line-height:1.25}
+.unit-head .zh{font-size:17px;font-weight:700;color:var(--orange-d);margin-top:6px}
+.unit-head p{margin:14px auto 0;font-size:15px;color:#55403C;max-width:860px;line-height:1.85}
+.stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:20px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font-size:23px;color:var(--red-dd);font-weight:900}
+.stat span{font-size:13.5px;color:var(--sub)}
+.sec-title{font-size:clamp(23px,3.4vw,30px);font-weight:900;color:var(--red-deep);text-align:center;margin:44px 0 6px}
+.sec-sub{text-align:center;color:var(--sub);font-size:14px;margin-bottom:22px}
+/* ===== 五维横条（同 A2 站） ===== */
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;width:100%;max-width:1120px;margin:28px auto 0}
+.fcard{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%);border:3px solid var(--red);border-radius:16px;box-shadow:var(--shadow);padding:10px 10px 14px;text-align:center;overflow:hidden;transition:transform .22s ease,box-shadow .22s ease}
+.fcard:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 10px 26px rgba(130,25,45,.2)}
+.fcard img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:10px;background:var(--mint)}
+.fname{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 4px 0;line-height:1.35}
+.fname strong{font-size:17px;font-weight:900;color:var(--red-deep);letter-spacing:.02em}
+.fname span{font-size:13px;font-weight:400;color:var(--sub);line-height:1.35}
+@media(max-width:820px){
+  .five{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+  .fcard:last-child{grid-column:1/-1;width:calc((100% - 14px)/2);justify-self:center}
+  .fname strong{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.fcard{transition:none}.fcard:hover{transform:none}}
+/* ===== 章节卡片（与五维卡同款） ===== */
+.chapters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;width:100%;max-width:1120px;margin:6px auto 0}
+a.fcard{display:block}
+.chapters .fname strong{font-size:16.5px;line-height:1.4}
+@media(max-width:820px){
+  .chapters{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .chapters .fcard:last-child{grid-column:auto;width:auto;justify-self:stretch}
+}
+/* ===== 页脚（同 A2 站） ===== */
+.foot{margin-top:56px;background:#3A3A3A;color:#EDEDED;text-align:center;padding:26px 18px}
+.foot .l1{font-size:14px;font-weight:700}
+.foot .l2{font-size:12.5px;color:#BDBDBD;margin-top:6px;line-height:1.7}
+@media(max-width:600px){
+  main{padding-left:14px;padding-right:14px}
+  .topbar .tag{display:none}
+  .topbar-in{padding:0 12px;gap:8px}
+  .brand-pill{font-size:14px;padding:5px 11px}
+  .margitta .pill{font-size:13px;padding:6px 12px}
+  .margitta img{width:34px;height:34px}
+  .stats{gap:18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand-pill">Netzwerk neu <span class="a1">A1</span></span>
+    <span class="tag">Lesen &amp; Hören 互动精讲 · 全 12 章</span>
+    <span class="spacer"></span>
+    <span class="margitta"><img src="assets/margitta-avatar.jpg" alt="Margitta"><span class="pill">Margitta专研</span></span>
+  </div>
+</header>
+<main class="wrap">
+  <section class="unit-head">
+    <div class="no">NETZWERK NEU A1 · LESEN &amp; HÖREN</div>
+    <h1>Netzwerk neu A1 · Lesen &amp; Hören 互动精讲</h1>
+    <div class="zh">课本全 12 章 · 阅读逐句精讲 + 原版听力</div>
+    <p>跟着课本一章一章学：每章都有阅读逐句点读、原版听力、互动小题和 kurz und klar 句式语法总结，每道题都附原文依据。点下面的章节卡片，就开始这一章的精讲。</p>
+    <div class="stats">
+      <div class="stat"><b>12</b><span>章精讲</span></div>
+      <div class="stat"><b>5</b><span>维学习模块</span></div>
+      <div class="stat"><b>100%</b><span>答案附原文依据</span></div>
+    </div>
+  </section>
+
+  <section class="five" aria-label="五维精讲">
+    <div class="fcard"><img src="assets/five-1.jpg" alt="朗读真人秀 Reading Show"><div class="fname"><strong>朗读真人秀</strong><span>Reading Show</span></div></div>
+    <div class="fcard"><img src="assets/five-2.jpg" alt="听力大侦探 Listening Detective"><div class="fname"><strong>听力大侦探</strong><span>Listening Detective</span></div></div>
+    <div class="fcard"><img src="assets/five-3.jpg" alt="语法小工坊 Grammar Workshop"><div class="fname"><strong>语法小工坊</strong><span>Grammar Workshop</span></div></div>
+    <div class="fcard"><img src="assets/five-4.jpg" alt="词汇探险家 Vocabulary Explorer"><div class="fname"><strong>词汇探险家</strong><span>Vocabulary Explorer</span></div></div>
+    <div class="fcard"><img src="assets/five-5.jpg" alt="句型游乐场 Sentence Playground"><div class="fname"><strong>句型游乐场</strong><span>Sentence Playground</span></div></div>
+  </section>
+
+  <h2 class="sec-title">Kapitel 1–12 · 章节目录</h2>
+  <p class="sec-sub">点任意一章，进入这一章的 Lesen &amp; Hören 互动精讲</p>
+
+  <section class="chapters" aria-label="章节目录">
+    <a class="fcard" href="./netzwerk-a1-kapitel1/"><img src="assets/kap01.jpg" alt="Kapitel 1 Guten Tag!"><div class="fname"><strong>Kapitel 1 „Guten Tag!“</strong><span>Lesen &amp; Hören 互动精讲</span></div></a>
+    <a class="fcard" href="./netzwerk-a1-kapitel2/"><img src="assets/kap02.jpg" alt="Kapitel 2 Freunde, Kollegen und ich"><div class="fname"><strong>Kapitel 2 „Freunde, Kollegen und ich“</strong><span>Lesen &amp; Hören 互动精讲</span></div></a>
+    <a class="fcard" href="./netzwerk-a1-kapitel3/"><img src="assets/kap03.jpg" alt="Kapitel 3 In Hamburg"><div class="fname"><strong>Kapitel 3 „In Hamburg“</strong><span>Lesen &amp; Hören 互动精讲</span></div></a>
+    <a class="fcard" href="./netzwerk-a1-kapitel4/"><img src="assets/kap04.jpg" alt="Kapitel 4 Guten Appetit!"><div class="fname"><strong>Kapitel 4 „Guten Appetit!“</strong><span>Lesen &amp; Hören 互动精讲</span></div></a>
+    <a class="fcard" href="./netzwerk-a1-kapitel5/"><img src="assets/kap05.jpg" alt="Kapitel 5 Alltag und Familie"><div class="fname"><strong>Kapitel 5 „Alltag und Familie“</strong><span>Lesen &amp; Hören 互动精讲</span></div></a>
+    <a class="fcard" href="./netzwerk-a1-kapitel6/"><img src="assets/kap06.jpg" alt="Kapitel 6 Zeit mit Freunden"><div class="fname"><strong>Kapitel 6 „Zeit mit Freunden“</strong><span>Lesen &amp; Hören 互动精讲</span></div></a>
+    <a class="fcard" href="./netzwerk-a1-kapitel7/"><img src="assets/kap07.jpg" alt="Kapitel 7 Arbeitsalltag"><div class="fname"><strong>Kapitel 7 „Arbeitsalltag“</strong><span>Lesen &amp; Hören 互动精讲</span></div></a>
+    <a class="fcard" href="./netzwerk-a1-kapitel8/"><img src="assets/kap08.jpg" alt="Kapitel 8 Fit und gesund"><div class="fname"><strong>Kapitel 8 „Fit und gesund“</strong><span>Lesen &amp; Hören 互动精讲</span></div></a>
+    <a class="fcard" href="./netzwerk-a1-kapitel9/"><img src="assets/kap09.jpg" alt="Kapitel 9 Meine Wohnung"><div class="fname"><strong>Kapitel 9 „Meine Wohnung“</strong><span>Lesen &amp; Hören 互动精讲</span></div></a>
+    <a class="fcard" href="./netzwerk-a1-kapitel10/"><img src="assets/kap10.jpg" alt="Kapitel 10 Studium und Beruf"><div class="fname"><strong>Kapitel 10 „Studium und Beruf“</strong><span>Lesen &amp; Hören 互动精讲</span></div></a>
+    <a class="fcard" href="./netzwerk-a1-kapitel11/"><img src="assets/kap11.jpg" alt="Kapitel 11 Die Jacke gefällt mir!"><div class="fname"><strong>Kapitel 11 „Die Jacke gefällt mir!“</strong><span>Lesen &amp; Hören 互动精讲</span></div></a>
+    <a class="fcard" href="./netzwerk-a1-kapitel12/"><img src="assets/kap12.jpg" alt="Kapitel 12 Ab in den Urlaub!"><div class="fname"><strong>Kapitel 12 „Ab in den Urlaub!“</strong><span>Lesen &amp; Hören 互动精讲</span></div></a>
+  </section>
+</main>
+<footer class="foot">
+  <div class="l1">Netzwerk neu A1 · Lesen &amp; Hören 互动精讲</div>
+  <div class="l2">Margitta专研 · 课本 © Ernst Klett Sprachen（外语教学与研究出版社《你好！德语》A1）</div>
+</footer>
+</body>
+</html>
