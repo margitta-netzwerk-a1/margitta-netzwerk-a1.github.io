@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netzwerk neu A1 · Kapitel 8 „Fit und gesund“ · Lesen &amp; Hören 精讲</title>
+<style>
+:root{
+  --red:#DB2753; --red-d:#B81B41; --red-dd:#96122F; --red-deep:#74091F;
+  --teal:#1FA8A0; --orange:#F7941E; --orange-d:#E07B00; --yellow:#FFD98A;
+  --bg:#FDEEEC; --card:#FFFDF6; --ink:#2B2416; --sub:#6E6250; --line:#EFC9C2;
+  --cream:#FFF2EF; --mint:#FBE9E7; --shadow:0 6px 20px rgba(130,25,45,.14);
+  --top-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:env(safe-area-inset-bottom,0px)}
+button{font-family:inherit;cursor:pointer;border:none;background:none;min-height:2rem}
+a{color:inherit;text-decoration:none}
+img{display:block}
+/* ===== 顶栏（同 A2 单词带读站） ===== */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;color:#fff;background:linear-gradient(90deg,var(--red-deep) 0%,var(--red-dd) 22%,#CE1F47 55%,var(--red-dd) 85%,var(--red-deep) 100%);box-shadow:0 2px 10px rgba(116,9,31,.35)}
+.topbar-in{max-width:1160px;margin:0 auto;height:var(--top-h);display:flex;align-items:center;gap:12px;padding:0 18px}
+.brand-pill{background:#fff;color:var(--red-dd);font-weight:900;font-size:15px;border-radius:999px;padding:5px 14px;white-space:nowrap}
+.brand-pill .a1{color:var(--orange-d)}
+.topbar .tag{font-size:14.5px;font-weight:700;white-space:nowrap}
+.topbar .spacer{flex:1}
+.margitta{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.margitta img{width:34px;height:34px;flex:0 0 auto;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.margitta .pill{background:linear-gradient(180deg,#FFB02E,#F7941E);color:#fff;font-weight:900;font-size:14px;border-radius:999px;padding:6px 15px;box-shadow:0 3px 8px rgba(0,0,0,.22)}
+main{max-width:1160px;margin:0 auto;padding:calc(var(--top-h) + 26px) 20px 0}
+/* ===== 章首（同 A2 单元页头） ===== */
+.unit-head{text-align:center;padding:8px 6px 0}
+.unit-head .no{font-size:12.5px;font-weight:900;letter-spacing:2.5px;color:var(--red-dd)}
+.unit-head h1{font-size:clamp(28px,4.6vw,40px);font-weight:900;color:var(--red-deep);margin-top:10px;line-height:1.25}
+.unit-head .zh{font-size:17px;font-weight:700;color:var(--orange-d);margin-top:6px}
+.unit-head p{margin:14px auto 0;font-size:15px;color:#55403C;max-width:860px;line-height:1.85}
+.stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:20px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font-size:23px;color:var(--red-dd);font-weight:900}
+.stat span{font-size:13.5px;color:var(--sub)}
+.sec-title{font-size:clamp(23px,3.4vw,30px);font-weight:900;color:var(--red-deep);text-align:center;margin:44px 0 6px}
+.sec-sub{text-align:center;color:var(--sub);font-size:14px;margin-bottom:22px}
+/* ===== 五维横条（同 A2 站） ===== */
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;width:100%;max-width:1120px;margin:28px auto 0}
+.fcard{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%);border:3px solid var(--red);border-radius:16px;box-shadow:var(--shadow);padding:10px 10px 14px;text-align:center;overflow:hidden;transition:transform .22s ease,box-shadow .22s ease}
+.fcard:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 10px 26px rgba(130,25,45,.2)}
+.fcard img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:10px;background:var(--mint)}
+.fname{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 4px 0;line-height:1.35}
+.fname strong{font-size:17px;font-weight:900;color:var(--red-deep);letter-spacing:.02em}
+.fname span{font-size:13px;font-weight:400;color:var(--sub);line-height:1.35}
+@media(max-width:820px){
+  .five{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+  .fcard:last-child{grid-column:1/-1;width:calc((100% - 14px)/2);justify-self:center}
+  .fname strong{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.fcard{transition:none}.fcard:hover{transform:none}}
+.five .f{display:flex;align-items:stretch}
+.five .thumb{flex:0 0 138px;background:#fff;border-radius:16px 0 0 16px;padding:8px;display:flex}
+.five .thumb img{width:100%;height:100%;min-height:96px;object-fit:cover;border-radius:11px}
+.five .fbody{flex:1;background:linear-gradient(90deg,#CE1F47 0%,var(--red-dd) 55%,var(--red-deep) 100%);color:#fff;border-radius:0 16px 16px 0;padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
+.five .fbody h3{font-size:19px;font-weight:900;display:flex;align-items:baseline;gap:12px}
+.five .num{font-size:15px;font-weight:900;color:var(--yellow)}
+.five .fbody p{font-size:14.5px;margin-top:7px;opacity:.96;line-height:1.7}
+/* ===== 模块导航（同 A2 站） ===== */
+.modnav{position:sticky;top:var(--top-h);z-index:50;background:rgba(253,238,236,.96);backdrop-filter:blur(8px);margin:26px -20px 0;padding:12px 20px;display:flex;gap:9px;overflow-x:auto;scrollbar-width:none}
+.modnav::-webkit-scrollbar{display:none}
+.modnav button{flex:0 0 auto;padding:10px 18px;border-radius:999px;background:#fff;border:1.5px solid var(--red-d);font-size:15px;font-weight:700;color:var(--red-deep);min-height:44px;white-space:nowrap}
+.modnav button.on{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+.module{scroll-margin-top:calc(var(--top-h) + 72px)}
+.mod-head{margin:34px 2px 16px;text-align:center}
+.mod-head h2{font-size:25px;font-weight:900;color:var(--red-deep)}
+.mod-head .meta{color:var(--sub);font-size:14px;margin-top:6px;line-height:1.7;max-width:860px;margin-left:auto;margin-right:auto}
+.mod-head .meta b{color:var(--red-dd)}
+/* ===== 内容大卡（同 A2 站） ===== */
+.cards{display:flex;flex-direction:column;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);padding:22px 24px 24px;position:relative}
+.badge{display:inline-block;background:var(--red-dd);color:#fff;font-size:13px;font-weight:900;padding:6px 13px;border-radius:999px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.badge.orig{background:linear-gradient(180deg,#FFB02E,#F7941E)}
+.badge .star{color:#FFD23F}
+.card h3.ctitle{font-size:clamp(21px,3.6vw,26px);font-weight:900;line-height:1.35;color:var(--red-deep);margin-top:13px}
+.card .csub{font-size:14.5px;color:var(--sub);margin-top:5px;line-height:1.7}
+.task{margin-top:14px;background:var(--mint);border-radius:13px;padding:12px 15px;font-size:14.5px;line-height:1.75;color:#4A2126}
+.task b{color:var(--red-dd)}
+/* 原文与逐句对照 */
+.otext{margin-top:15px;font-size:16.5px;line-height:1.95}
+.otext .who{font-weight:900;color:var(--red-dd)}
+.sent{cursor:pointer;border-bottom:1.5px dotted #DCA9A2;border-radius:4px;padding:1px 1px}
+.sent:active{background:#FFE9E4}
+.sent .zh{display:none;font-size:14.5px;color:#8A5A00;background:#FFF2EF;border:1px solid #F3D2C8;border-radius:9px;padding:3px 10px;margin:3px 0 7px;line-height:1.6}
+.sent.open{background:#FFE9E4}
+.sent.open .zh{display:block}
+.hintline{font-size:12.5px;color:#B08A84;font-weight:700;margin-top:8px}
+/* 播放按钮（同 A2 站） */
+.btns{display:flex;gap:11px;margin-top:16px;flex-wrap:wrap}
+.play{background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:15.5px;font-weight:900;padding:12px 20px;border-radius:999px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 12px rgba(150,18,47,.3)}
+.play:active{filter:brightness(1.1)}
+.play.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.play .tri{font-size:12px}
+.passage{margin-top:16px;background:#FDF0F1;border:1.5px dashed #F2B8C4;border-radius:14px;padding:12px 14px}
+.passage-label{font-size:14px;font-weight:900;color:var(--red-dd);margin-bottom:9px}
+.passage .btns{margin-top:0}
+.sentplay{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:13px;border:none;cursor:pointer;vertical-align:middle;margin-right:5px;padding:0;box-shadow:0 2px 5px rgba(150,18,47,.3);flex:none}
+.sentplay:active{filter:brightness(1.15)}
+.sentplay.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.reveal-btn{margin-top:10px;background:#fff;border:1.5px solid var(--orange);color:var(--orange-d,#D97A06);font-weight:900;font-size:13.5px;border-radius:999px;padding:7px 16px;cursor:pointer}
+
+.audio-note{font-size:12.5px;color:#B08A84;font-weight:700;margin-top:9px}
+audio.orig{width:100%;margin-top:14px;height:44px}
+.rate-row{display:flex;gap:9px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.rate-row .rlab{font-size:13px;color:var(--sub);font-weight:700}
+.rate-btn{padding:7px 15px;border-radius:999px;background:#fff;border:1.5px solid var(--red-d);font-size:13.5px;font-weight:700;color:var(--red-deep);min-height:36px}
+.rate-btn.on{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+/* 互动题 */
+.quiz{margin-top:18px;border-top:1.5px dashed var(--line);padding-top:16px}
+.quiz .qhead{font-size:15.5px;font-weight:900;color:var(--red-dd);margin-bottom:6px}
+.qitem{padding:11px 0 4px}
+.qitem + .qitem{border-top:1px dashed #F6E0DA}
+.qstem{font-size:15.5px;font-weight:700;line-height:1.65}
+.qstem .de{font-weight:700}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.opts button{padding:9px 15px;border-radius:999px;background:#fff;border:1.5px solid #DCA9A2;border:1.5px solid #DCA9A2;font-size:14.5px;font-weight:700;color:var(--ink);min-height:42px}
+.opts button.right{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+.opts button.wrong{background:#C0392B;border-color:#C0392B;color:#fff}
+.opts button:disabled{opacity:.55;cursor:default}
+.opts button.right:disabled,.opts button.wrong:disabled{opacity:1}
+.feedback{font-size:14px;font-weight:900;margin-top:8px;display:none}
+.feedback.ok{display:block;color:var(--red-dd)}
+.feedback.no{display:block;color:#C0392B}
+.analysis{display:none;margin-top:9px;background:var(--cream);border:1px solid #F3D2C8;border-radius:13px;padding:12px 15px;font-size:14px;line-height:1.8;color:#55403C}
+.analysis.open{display:block}
+.analysis b{color:var(--red-deep)}
+.analysis .basis{color:#7A4d00}
+/* 多选题 */
+.qmulti .mlist{list-style:none;margin-top:8px}
+.qmulti .mlist li{padding:7px 10px;border-radius:10px;font-size:15px}
+.qmulti .mlist label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55}
+.qmulti input[type=checkbox]{width:19px;height:19px;margin-top:2px;accent-color:var(--red-dd);flex:0 0 auto}
+.qmulti li.right{background:var(--mint)}
+.qmulti li.wrong{background:#FDECEA}
+.qmulti li.missed{background:#FFE9E4}
+.check-btn{margin-top:12px;background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:15px;font-weight:900;padding:11px 26px;border-radius:999px;min-height:46px;box-shadow:0 4px 12px rgba(150,18,47,.3)}
+.score{font-size:14.5px;font-weight:900;color:var(--red-dd);margin-top:10px;display:none}
+.score.show{display:block}
+/* 展开区（同 A2 站） */
+.detail-toggle{margin-top:16px;width:100%;padding:13px;border-radius:999px;border:2px solid var(--red-d);color:var(--red-dd);font-size:15.5px;font-weight:900;background:#fff;min-height:50px}
+.detail-toggle:active{background:var(--mint)}
+.detail{display:none;margin-top:15px;border-top:1.5px dashed var(--line);padding-top:15px}
+.detail.open{display:block}
+.detail h4{font-size:15px;font-weight:900;color:var(--red-dd);margin:16px 0 6px;display:flex;align-items:center;gap:7px}
+.detail h4:first-child{margin-top:0}
+.detail h4 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:0 0 auto}
+.detail p{font-size:14.5px;line-height:1.8;color:#45322E}
+table.vocab{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+table.vocab th{background:var(--mint);color:var(--red-deep);text-align:left;padding:8px 10px;font-weight:900;border:1px solid #F3D3D9}
+table.vocab td{padding:8px 10px;border:1px solid #F6E0DA;vertical-align:top;line-height:1.6}
+table.vocab td.de{font-weight:700;color:var(--red-deep);white-space:nowrap}
+.pat{margin-top:9px;background:#FFE9E4;border:1px solid #F2C4B8;border-radius:13px;padding:11px 14px}
+.pat .pde{font-size:15px;font-weight:900;color:#7A2436}
+.pat .pzh{font-size:13.5px;color:#6E4A44;margin-top:2px;line-height:1.65}
+.wordnet{font-size:14px;line-height:1.9;color:#45322E}
+.wordnet b{color:var(--red-dd)}
+.end-card{margin-top:40px;text-align:center;background:var(--card);border:1.5px solid var(--red-d);border-radius:20px;padding:32px 22px}
+.end-card h3{font-size:21px;font-weight:900;color:var(--red-deep)}
+.end-card p{color:var(--sub);font-size:14.5px;margin:9px 0 4px;line-height:1.75}
+/* ===== 页脚（同 A2 站） ===== */
+.foot{margin-top:56px;background:#3A3A3A;color:#EDEDED;text-align:center;padding:26px 18px}
+.foot .l1{font-size:14px;font-weight:700}
+.foot .l2{font-size:12.5px;color:#BDBDBD;margin-top:6px;line-height:1.7}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+@media(max-width:600px){
+  main{padding-left:14px;padding-right:14px}
+  .modnav{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
+  .topbar .tag{display:none}
+  .topbar-in{padding:0 12px;gap:8px}
+  .brand-pill{font-size:14px;padding:5px 11px}
+  .margitta .pill{font-size:13px;padding:6px 12px}
+  .margitta img{width:34px;height:34px}
+  .five .thumb{flex-basis:104px}
+  .five .fbody{padding:16px 18px}
+  .five .fbody h3{font-size:17px}
+  .five .fbody p{font-size:13.5px}
+  .stats{gap:18px}
+  .card{padding:18px 16px 20px}
+  table.vocab td.de{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.kbfig{margin:14px 0 8px}
+.kbfig img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.kbfig figcaption,.kbcaption{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.6}
+.kbrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px;margin:14px 0 4px}
+.kbrow figure{margin:0}
+.kbrow img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.kbrow figcaption{font-size:12.5px;color:var(--sub);margin-top:5px;text-align:center}
+.uline{display:inline-block;min-width:230px;border-bottom:2px solid #E5A3B4;height:.9em;vertical-align:bottom}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand-pill">Netzwerk neu <span class="a1">A1</span></span>
+    <span class="tag">第 8 章 · Lesen &amp; Hören 精讲</span>
+    <span class="spacer"></span>
+    <span class="margitta"><img src="assets/margitta-avatar.jpg" alt="Margitta"><span class="pill">Margitta专研</span></span>
+  </div>
+</header>
+<main class="wrap">
+  <section class="unit-head">
+    <div class="unit-kicker">NETZWERK NEU A1 · KAPITEL 8</div>
+    <h1>Kapitel 8 „Fit und gesund“<span class="h1sub">精力充沛和健康的 · Lesen &amp; Hören 精讲</span></h1>
+    <p class="unit-sub">课本第 134–143 页：Annika 的健康生活实验、健身 App 漫画、健身房与看病、家庭偏方和医院里的职业——阅读逐句精讲 + 原版听力，每道题都有原文依据。</p>
+    <div class="unit-stats"><span>📖 4 篇阅读</span><span>🎧 5 组原版听力（11 轨）</span><span>✏️ 52 道互动小题</span><span>🔊 119 条逐句朗读</span></div>
+  </section>
+  <section class="five" aria-label="五维精讲">
+    <div class="fcard"><img src="assets/five-1.jpg" alt="朗读真人秀 Reading Show"><div class="fname"><strong>朗读真人秀</strong><span>Reading Show</span></div></div>
+    <div class="fcard"><img src="assets/five-2.jpg" alt="听力大侦探 Listening Detective"><div class="fname"><strong>听力大侦探</strong><span>Listening Detective</span></div></div>
+    <div class="fcard"><img src="assets/five-3.jpg" alt="语法小工坊 Grammar Workshop"><div class="fname"><strong>语法小工坊</strong><span>Grammar Workshop</span></div></div>
+    <div class="fcard"><img src="assets/five-4.jpg" alt="词汇探险家 Vocabulary Explorer"><div class="fname"><strong>词汇探险家</strong><span>Vocabulary Explorer</span></div></div>
+    <div class="fcard"><img src="assets/five-5.jpg" alt="句型游乐场 Sentence Playground"><div class="fname"><strong>句型游乐场</strong><span>Sentence Playground</span></div></div>
+  </section>
+  <nav class="modnav"><a href="#lesen">📖 阅读精讲</a><a href="#kuk">🧩 句式与语法</a><a href="#hoeren">🎧 听力精讲</a></nav>
+  <section id="lesen">
+    <h2 class="modtitle">📖 Lesen 阅读精讲<span class="modtitle-sub">逐句点读 · 逐句翻译 · 互动练习</span></h2>
+
+    <!-- Lesen 01 -->
+    <article class="card" id="lesen01">
+      <span class="badge">课本 S. 134–135 · 练习 1</span>
+      <h3 class="ctitle">Annikas Experiment · Annika 的健康生活实验（评论）</h3>
+      <p class="csub">Annika Jansen 做两个月的实验：健康地生活。她把六条评论（Kommentare）和六张照片发出来——哪条评论配哪张照片？</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s134-foto-a.jpg" alt="课本照片 A · Annika mit Fahrradhelm"><figcaption>A · mit Fahrradhelm 戴着自行车头盔</figcaption></figure>
+        <figure><img src="assets/kb-s134-foto-b.jpg" alt="课本照片 B · Annika beim Zähneputzen"><figcaption>B · Zähne putzen 刷牙</figcaption></figure>
+        <figure><img src="assets/kb-s134-foto-c.jpg" alt="课本照片 C · Annika räumt Süßigkeiten weg"><figcaption>C · Süßigkeiten wegräumen 收起甜食</figcaption></figure>
+      </div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s135-foto-d.jpg" alt="课本照片 D · Annika isst Schokolade"><figcaption>D · Schokolade essen 吃巧克力</figcaption></figure>
+        <figure><img src="assets/kb-s135-foto-e.jpg" alt="课本照片 E · Annika beim Frühstück"><figcaption>E · Frühstück 早餐</figcaption></figure>
+        <figure><img src="assets/kb-s135-foto-f.jpg" alt="课本照片 F · Annika beim Joggen"><figcaption>F · Joggen 慢跑</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 134–135 练习 1 的六张照片（与下方六条评论配对）。</p>
+      <div class="task"><b>课本任务 1a：</b>Gesund leben. Was kann man machen? Sammeln Sie.（健康地生活。人们可以做什么？请收集。）<b>1b：</b>Annika Jansen macht für zwei Monate ein Experiment. Beschreiben Sie die Bilder. Was macht Annika?（Annika 做两个月的实验。请描述图片。她做了什么？）<b>1c：</b>Lesen Sie Annikas Kommentare. Welches Foto passt? Notieren Sie.（请读 Annika 的评论。哪张照片与之相配？请记录。）</div>
+      <p class="otext"><span class="who">Kommentar 1 · 31.03.</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Morgen geht's los!<span class="zh">明天就开始了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Acht Wochen gesund leben: 3-mal täglich essen und viel trinken.<span class="zh">健康生活八周：每天吃三顿、多喝水。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Schaffe ich das???<span class="zh">我能做到吗？？？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zwei Monate sind laaang.<span class="zh">两个月好漫长啊。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Alle Süßigkeiten (Schokolade …) gebe ich jetzt Nadine.<span class="zh">所有的甜食（巧克力……）我现在都给 Nadine。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie ist meine Nachbarin und ihre Kinder finden es super!<span class="zh">她是我的邻居，她的孩子们觉得这样超棒！</span></span><br>
+        <span class="who">Kommentar 2 · 02.04.</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Uff, es ist so früh: Joggen um halb sieben!<span class="zh">唉，太早了：六点半就去慢跑！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Egal: Ich mache regelmäßig Sport: 5-mal die Woche.<span class="zh">不管了：我定期运动，一周五次。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich jogge oder gehe ins Fitness-Studio.<span class="zh">我慢跑，或者去健身房。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dann dusche ich und bin fit für den Tag …<span class="zh">然后我冲个澡，精神饱满地迎接这一天……</span></span><br>
+        <span class="who">Kommentar 3 · 10.04.</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Lecker: Frühstück!<span class="zh">美味的早餐！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe Hunger!!!<span class="zh">我好饿！！！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mittags esse ich nur Salat und am Abend eine Suppe.<span class="zh">中午我只吃沙拉，晚上喝一碗汤。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Da bin ich morgens richtig hungrig.<span class="zh">所以我早上特别饿。</span></span><br>
+        <span class="who">Kommentar 4 · 30.04.</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Abends bin ich müde und gehe jetzt früh ins Bett.<span class="zh">晚上我很累，现在早早就上床睡觉。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Vielleicht ist das langweilig, aber ich muss früh aufstehen.<span class="zh">也许这很无聊，但我必须早起。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und: Ich kann super schlafen.<span class="zh">而且：我睡得特别香。</span></span><br>
+        <span class="who">Kommentar 5 · 10.05.</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Haha, ihr wartet auf die Straßenbahn …<span class="zh">哈哈，你们在等电车……</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe mein Fahrrad.<span class="zh">我有我的自行车。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Heute bin ich sicher die Erste im Büro …<span class="zh">今天我肯定是办公室第一个到的人……</span></span><br>
+        <span class="who">Kommentar 6 · 31.05.</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hurra, fertig!<span class="zh">万岁，结束了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Endlich kann ich in der Freizeit wieder faul sein und Schokolade essen!<span class="zh">我终于又可以在空闲时间偷懒、吃巧克力了！</span></span><br>
+        </p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap08_Lesen01_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap08_Lesen01_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p><div class="quiz">
+        <div class="qhead">✏️ 练习 1c 互动版 · Welches Foto passt zu welchem Kommentar? 哪张照片配哪条评论？</div>
+        <div class="qitem" data-answer="e">
+          <div class="qstem">1. Foto A · Annika trägt einen Fahrradhelm und lächelt in die Kamera. Annika 戴着自行车头盔对着镜头笑。</div>
+          <div class="opts"><button data-val="a">Kommentar 1</button><button data-val="b">Kommentar 2</button><button data-val="c">Kommentar 3</button><button data-val="d">Kommentar 4</button><button data-val="e">Kommentar 5</button><button data-val="f">Kommentar 6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Kommentar 5（10.05.）。</b><span class="basis">原文依据：„Ich habe mein Fahrrad. Heute bin ich sicher die Erste im Büro …“</span> 解析：评论 5 说她骑自行车上班，正是照片 A 的头盔造型。官方 Lösungen 1c：A5。</div>
+        </div>
+        <div class="qitem" data-answer="d">
+          <div class="qstem">2. Foto B · Annika putzt sich im Bad die Zähne. Annika 在浴室里刷牙。</div>
+          <div class="opts"><button data-val="a">Kommentar 1</button><button data-val="b">Kommentar 2</button><button data-val="c">Kommentar 3</button><button data-val="d">Kommentar 4</button><button data-val="e">Kommentar 5</button><button data-val="f">Kommentar 6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Kommentar 4（30.04.）。</b><span class="basis">原文依据：„Abends bin ich müde und gehe jetzt früh ins Bett.“</span> 解析：刷牙是睡前的动作，对应评论 4 的「早睡」。官方 Lösungen 1c：B4。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Foto C · Annika räumt Schokolade und Chips weg. Annika 在收起巧克力和薯片。</div>
+          <div class="opts"><button data-val="a">Kommentar 1</button><button data-val="b">Kommentar 2</button><button data-val="c">Kommentar 3</button><button data-val="d">Kommentar 4</button><button data-val="e">Kommentar 5</button><button data-val="f">Kommentar 6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Kommentar 1（31.03.）。</b><span class="basis">原文依据：„Alle Süßigkeiten (Schokolade …) gebe ich jetzt Nadine.“</span> 解析：实验开始那天，她把所有甜食送人——照片 C 就是 1b 里课本给的例子（Foto C: Annika räumt Schokolade und Chips weg）。官方 Lösungen 1c：C1。</div>
+        </div>
+        <div class="qitem" data-answer="f">
+          <div class="qstem">4. Foto D · Annika sitzt auf dem Sofa und isst Schokolade. Annika 坐在沙发上吃巧克力。</div>
+          <div class="opts"><button data-val="a">Kommentar 1</button><button data-val="b">Kommentar 2</button><button data-val="c">Kommentar 3</button><button data-val="d">Kommentar 4</button><button data-val="e">Kommentar 5</button><button data-val="f">Kommentar 6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Kommentar 6（31.05.）。</b><span class="basis">原文依据：„Endlich kann ich in der Freizeit wieder faul sein und Schokolade essen!“</span> 解析：实验结束（fertig）之后她才又能吃巧克力。官方 Lösungen 1c：D6。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">5. Foto E · Annika sitzt am Tisch und frühstückt. Annika 坐在桌前吃早餐。</div>
+          <div class="opts"><button data-val="a">Kommentar 1</button><button data-val="b">Kommentar 2</button><button data-val="c">Kommentar 3</button><button data-val="d">Kommentar 4</button><button data-val="e">Kommentar 5</button><button data-val="f">Kommentar 6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Kommentar 3（10.04.）。</b><span class="basis">原文依据：„Lecker: Frühstück! Ich habe Hunger!!!“</span> 解析：评论 3 通篇在说吃：早餐、沙拉和汤。官方 Lösungen 1c：E3。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">6. Foto F · Annika joggt mit Kopfhörern im Park. Annika 戴着耳机在公园里慢跑。</div>
+          <div class="opts"><button data-val="a">Kommentar 1</button><button data-val="b">Kommentar 2</button><button data-val="c">Kommentar 3</button><button data-val="d">Kommentar 4</button><button data-val="e">Kommentar 5</button><button data-val="f">Kommentar 6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Kommentar 2（02.04.）。</b><span class="basis">原文依据：„Joggen um halb sieben! … Ich jogge oder gehe ins Fitness-Studio.“</span> 解析：评论 2 说的就是清晨慢跑。官方 Lösungen 1c：F2。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 1a / 1b 参考（课堂收集与描述）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>1a 参考（课本给的例子 + 评论里的做法）：</b>Viel Obst essen.（课本示例）3-mal täglich essen und viel trinken; regelmäßig Sport machen (joggen / ins Fitness-Studio gehen); früh ins Bett gehen; mit dem Fahrrad fahren.<br>
+        <b>1b 参考（课本给的例子）：</b>Foto C: Annika räumt Schokolade und Chips weg. 其余照片请用 1c 的图注句式自己描述：Foto A: Annika trägt einen Fahrradhelm. Foto F: Annika joggt im Park.（口头练习，无唯一答案。）</p>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">gesund</td><td>形容词</td><td>健康的</td><td>Acht Wochen gesund leben</td></tr>
+          <tr><td class="de">täglich</td><td>形容词/副词</td><td>每天的</td><td>3-mal täglich essen</td></tr>
+          <tr><td class="de">die Süßigkeiten (Pl.)</td><td>名词（阴性，复数）</td><td>甜食</td><td>Alle Süßigkeiten gebe ich Nadine</td></tr>
+          <tr><td class="de">der Nachbar / die Nachbarin</td><td>名词</td><td>邻居</td><td>Sie ist meine Nachbarin</td></tr>
+          <tr><td class="de">regelmäßig</td><td>形容词/副词</td><td>定期地</td><td>Ich mache regelmäßig Sport</td></tr>
+          <tr><td class="de">joggen</td><td>动词</td><td>慢跑</td><td>Joggen um halb sieben</td></tr>
+          <tr><td class="de">duschen</td><td>动词</td><td>淋浴</td><td>Dann dusche ich</td></tr>
+          <tr><td class="de">hungrig</td><td>形容词</td><td>饿的</td><td>Da bin ich morgens richtig hungrig</td></tr>
+          <tr><td class="de">aufstehen</td><td>动词（可分）</td><td>起床</td><td>ich muss früh aufstehen</td></tr>
+          <tr><td class="de">faul</td><td>形容词</td><td>懒的</td><td>wieder faul sein</td></tr>
+        </table>
+        <h4><span class="dot"></span>核心句式（3–5 个）</h4>
+        <div class="pat"><div class="pde">Schaffe ich das?</div><div class="pzh">我能做到吗？（schaffen = 做成、办到）</div></div>
+        <div class="pat"><div class="pde">Ich mache regelmäßig Sport: 5-mal die Woche.</div><div class="pzh">我定期运动：一周五次。（次数：…-mal die Woche）</div></div>
+        <div class="pat"><div class="pde">Ich jogge oder gehe ins Fitness-Studio.</div><div class="pzh">我慢跑，或者去健身房。（ins = in + das）</div></div>
+        <div class="pat"><div class="pde">Endlich kann ich wieder …</div><div class="pzh">我终于又可以……了。（endlich = 终于）</div></div>
+      </div>
+    </article>
+
+    <!-- Lesen 02 -->
+    <article class="card" id="lesen02">
+      <span class="badge">课本 S. 136 · 练习 3</span>
+      <h3 class="ctitle">Die Fitness-App · 健身 App（漫画）</h3>
+      <p class="csub">Leon 想变得运动型（sportlich）。他的健身 App 一直给他下命令——Leon 必须做什么？读完漫画，再看看 3d 里邻居和健身房的人怎么说。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s136-comic-a.jpg" alt="漫画 A · Leon liegt auf dem Sofa"><figcaption>A · Leon 躺在沙发上（做梦想要肌肉）</figcaption></figure>
+        <figure><img src="assets/kb-s136-comic-b.jpg" alt="漫画 B · Die Fitness-App auf dem Handy"><figcaption>B · 手机上的健身 App</figcaption></figure>
+      </div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s136-comic-c.jpg" alt="漫画 C · Leon macht Sport"><figcaption>C · Leon 做运动</figcaption></figure>
+        <figure><img src="assets/kb-s136-comic-d.jpg" alt="漫画 D · Leon sieht auf sein Handy"><figcaption>D · Leon 看着手机</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 136 练习 3a 漫画四格。</p>
+      <div class="task"><b>课本任务 3a：</b>Leon will sportlich sein. Lesen Sie den Comic. Was muss Leon tun?（Leon 想成为运动型的。请读漫画。Leon 必须做什么？）<b>3b：</b>Markieren Sie in 3a die Verben im Imperativ.（请标出 3a 中命令式的动词。）</div>
+      <p class="otext"><span class="who">Die Fitness-App sagt zu Leon:</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Deine Fitness-App: Sei aktiv!<span class="zh">你的健身 App 说：动起来！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mach mit!<span class="zh">一起动起来！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Los geht's: Steh auf!<span class="zh">开始吧：站起来！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mach fünf Minuten Sport.<span class="zh">做五分钟运动。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sehr gut! Mach weiter so! Gib alles!!!<span class="zh">非常好！继续保持！全力以赴！！！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hol ein Glas Wasser!<span class="zh">去拿一杯水！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Trink mindestens 2 Liter!<span class="zh">至少喝 2 升水！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Trinken ist gesund.<span class="zh">喝水有益健康。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zieh die Sportschuhe an, geh raus und lauf!<span class="zh">穿上运动鞋，出门跑起来！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Iss einen Salat!<span class="zh">吃一份沙拉！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Geh früh ins Bett!<span class="zh">早点上床睡觉！</span></span><br>
+        <span class="who">3d · Vor dem Fitness-Studio und im Studio:</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ach, Apps … Gehen Sie ins Fitness-Studio! Machen Sie dort Sport.<span class="zh">唉，这些 App……去健身房吧！在那儿做运动。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Los geht's: Steht auf! Seid aktiv.<span class="zh">开始吧：站起来！动起来。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja, super, macht weiter so!<span class="zh">对，太棒了，继续保持！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Oh nein! Seien Sie bitte ruhig!<span class="zh">哦不！请您安静一点！</span></span></p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap08_Lesen02_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap08_Lesen02_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s136-studio.jpg" alt="3d Szene · Vor dem Fitness-Studio"><figcaption>3d · 健身房门口与健身房里</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 136 练习 3d 的场景图。</p>
+      <button class="detail-toggle">练习 3d 原文与官方参考 · 练习 3e 规则补全答案</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>3d 发生了什么（官方 Lösungsansatz 要点）：</b>Leon hat keine Lust mehr auf die Fitness-App. Sein Nachbar sagt, er soll Sport im Fitness-Studio machen. Leon geht ins Fitness-Studio. Die Trainer im Fitness-Studio sind wie die Apps: Sie machen viel Stress. Leon möchte seine Ruhe haben. / Leon will das nicht hören.<br>
+        <b>3e 规则补全（Imperativ mit ihr und Sie）：</b>ihr macht weiter → <b>Macht</b> weiter!；ihr steht auf → <b>Steht</b> auf!；ihr seid → <b>Seid</b> aktiv!；Sie machen → <b>Machen Sie</b> … Sport!；Sie stehen auf → Stehen Sie auf!（课本已给）；Sie sind → <b>Seien Sie</b> … ruhig!</p>
+      </div>
+      <button class="detail-toggle">课本语法框（原样）· Imperativ mit du</button>
+      <div class="detail">
+        <p class="wordnet">du machst → <b>Mach</b> Sport!<br>du stehst auf → <b>Steh</b> auf!<br>du läufst → <b>Lauf</b>!<br>! du bist → <b>Sei</b> aktiv!</p>
+        <p style="line-height:1.95">说明（中文点睛）：du 的命令式一般 = 动词词干（machst → Mach!）；可分动词的词头照样去句末（Steh auf!）；sein 是特例：Sei! 漫画里 App 对 Leon 说的全是 du 命令式。</p>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">sportlich</td><td>形容词</td><td>运动型的、爱运动的</td><td>Leon will sportlich sein</td></tr>
+          <tr><td class="de">mitmachen</td><td>动词（可分）</td><td>一起参与</td><td>Mach mit!</td></tr>
+          <tr><td class="de">aufstehen</td><td>动词（可分）</td><td>站起来；起床</td><td>Steh auf!</td></tr>
+          <tr><td class="de">weitermachen</td><td>动词（可分）</td><td>继续做</td><td>Mach weiter so!</td></tr>
+          <tr><td class="de">alles geben</td><td>短语</td><td>全力以赴</td><td>Gib alles!!!</td></tr>
+          <tr><td class="de">mindestens</td><td>副词</td><td>至少</td><td>Trink mindestens 2 Liter!</td></tr>
+          <tr><td class="de">die Sportschuhe (Pl.)</td><td>名词（阳性，复数）</td><td>运动鞋</td><td>Zieh die Sportschuhe an</td></tr>
+          <tr><td class="de">anziehen</td><td>动词（可分）</td><td>穿上</td><td>Zieh die Sportschuhe an</td></tr>
+          <tr><td class="de">der Salat, -e</td><td>名词（阳性）</td><td>沙拉</td><td>Iss einen Salat!</td></tr>
+          <tr><td class="de">ruhig</td><td>形容词</td><td>安静的</td><td>Seien Sie bitte ruhig!</td></tr>
+        </table>
+        <h4><span class="dot"></span>核心句式（3–5 个）</h4>
+        <div class="pat"><div class="pde">Los geht's: Steh auf!</div><div class="pzh">开始吧：站起来！（Los geht's 是发令的固定说法）</div></div>
+        <div class="pat"><div class="pde">Mach fünf Minuten Sport.</div><div class="pzh">做五分钟运动。（Sport machen = 做运动）</div></div>
+        <div class="pat"><div class="pde">Gehen Sie ins Fitness-Studio! Machen Sie dort Sport.</div><div class="pzh">去健身房吧！在那儿做运动。（对 Sie 的命令式：动词原形 + Sie）</div></div>
+      </div>
+    </article>
+
+    <!-- Lesen 03 -->
+    <article class="card" id="lesen03">
+      <span class="badge">课本 S. 140 · 练习 12</span>
+      <h3 class="ctitle">Unsere Hausmittel · 我们的偏方（论坛）</h3>
+      <p class="csub">牙疼、睡不着、流鼻涕——论坛里三个人在求偏方（Hausmittel），下面有三条小贴士（Tipps）。哪条贴士帮哪个人？</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s140-foto-a.jpg" alt="课本照片 A · Zahnschmerzen haben"><figcaption>A · Zahnschmerzen haben 牙疼</figcaption></figure>
+        <figure><img src="assets/kb-s140-foto-b.jpg" alt="课本照片 B · nicht schlafen können"><figcaption>B · nicht schlafen können 睡不着</figcaption></figure>
+        <figure><img src="assets/kb-s140-foto-c.jpg" alt="课本照片 C · Schnupfen haben"><figcaption>C · Schnupfen haben 流鼻涕</figcaption></figure>
+      </div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s140-hausmittel.jpg" alt="Hühnersuppe, Nelken, Milch mit Honig"><figcaption>Hühnersuppe 鸡汤 · Nelken 丁香 · Milch mit Honig 蜂蜜牛奶</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 140 练习 12a 的三张照片与三样偏方。</p>
+      <div class="task"><b>课本任务 12a：</b>Was hilft? Was vermuten Sie? Ordnen Sie zu.（什么有帮助？请您猜一猜。请配对。）<b>12b：</b>Lesen Sie die Forumsbeiträge und die Tipps. Was passt zusammen? Notieren Sie die Namen.（请读论坛帖子和小贴士。哪些是对应的？请记录名字。）</div>
+      <p class="otext"><span class="who">flo@seattle</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich kann oft nicht einschlafen.<span class="zh">我常常睡不着觉。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin total müde, aber es geht nicht.<span class="zh">我累极了，但就是睡不着。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hat jemand einen Tipp?<span class="zh">有人有办法吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich will keine Schlaftabletten nehmen.<span class="zh">我不想吃安眠药。</span></span><br>
+        <span class="who">MimiWe</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin so oft erkältet und habe immer Schnupfen.<span class="zh">我老是感冒，总流鼻涕。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Tee trinken, baden, Tabletten oder inhalieren: nichts hilft.<span class="zh">喝茶、泡澡、吃药或者吸入疗法：什么都不管用。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Was gibt es noch?<span class="zh">还有什么办法呢？</span></span><br>
+        <span class="who">Jack Jacket</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hilfe, ich habe eine Bitte!<span class="zh">救命，我有个请求！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin im Urlaub und habe Zahnschmerzen.<span class="zh">我在度假，牙疼。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich möchte nicht immer Tabletten nehmen!<span class="zh">我不想总是吃药！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Gibt es ein gutes Hausmittel?<span class="zh">有什么好的偏方吗？</span></span><br>
+        <span class="who">Tipp 1</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Versuch mal Nelken.<span class="zh">试试丁香吧。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Nimm eine Nelke (immer nur eine!) in den Mund, mindestens 10 Minuten lang.<span class="zh">拿一颗丁香（一次只能一颗！）含在嘴里，至少含 10 分钟。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das sagt auch meine Zahnärztin.<span class="zh">我的牙科医生也这么说。</span></span><br>
+        <span class="who">Tipp 2</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Steh früh auf.<span class="zh">早点起床。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dann bist du am Abend richtig müde.<span class="zh">这样你晚上就会真的累了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und trink vor dem Schlafen eine Tasse heiße Milch mit Honig.<span class="zh">睡前喝一杯热蜂蜜牛奶。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Für mich ist das perfekt.<span class="zh">对我来说这办法完美。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Versuch es auch.<span class="zh">你也试试吧。</span></span><br>
+        <span class="who">Tipp 3</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Meine Oma sagt immer: Hühnersuppe hilft.<span class="zh">我奶奶总说：鸡汤管用。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Nase ist sofort wieder frei.<span class="zh">鼻子立刻就通了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Rezept für die Hühnersuppe: 1 halbes Suppenhuhn, 1 Zwiebel, Salz und Pfeffer.<span class="zh">鸡汤的做法：半只炖汤鸡、1 个洋葱、盐和胡椒。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Koch die Suppe mindestens eine Stunde lang.<span class="zh">把汤至少煮一个小时。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Iss die Suppe heiß.<span class="zh">趁热把汤喝了。</span></span><br>
+        </p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap08_Lesen03_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap08_Lesen03_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p><div class="quiz">
+        <div class="qhead">✏️ 练习 12a 互动版 · Was hilft? 什么有帮助？</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Foto A · Zahnschmerzen haben 牙疼</div>
+          <div class="opts"><button data-val="a">Nelken</button><button data-val="b">Milch mit Honig</button><button data-val="c">Hühnersuppe</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Nelken（丁香）。</b><span class="basis">原文依据（Tipp 1）：„Versuch mal Nelken. Nimm eine Nelke … in den Mund … Das sagt auch meine Zahnärztin.“</span> 解析：官方 Lösungen 12a：A Zahnschmerzen – „Da helfen Nelken.“</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">2. Foto B · nicht schlafen können 睡不着觉</div>
+          <div class="opts"><button data-val="a">Nelken</button><button data-val="b">Milch mit Honig</button><button data-val="c">Hühnersuppe</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Milch mit Honig（蜂蜜牛奶）。</b><span class="basis">原文依据（Tipp 2）：„Und trink vor dem Schlafen eine Tasse heiße Milch mit Honig.“</span> 解析：官方 Lösungen 12a：B nicht schlafen können – Milch mit Honig。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">3. Foto C · Schnupfen haben 流鼻涕</div>
+          <div class="opts"><button data-val="a">Nelken</button><button data-val="b">Milch mit Honig</button><button data-val="c">Hühnersuppe</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Hühnersuppe（鸡汤）。</b><span class="basis">原文依据（Tipp 3）：„Hühnersuppe hilft. Die Nase ist sofort wieder frei.“</span> 解析：流鼻涕是鼻子不通，鸡汤正对症。官方 Lösungen 12a：C Schnupfen haben – Hühnersuppe。</div>
+        </div>
+        <div class="qhead" style="margin-top:18px">✏️ 练习 12b 互动版 · Welcher Tipp passt zu welchem Namen? 哪条贴士配哪个名字？</div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">1. Tipp 1（Nelken gegen Zahnschmerzen）· Für wen ist der Tipp? 这条贴士是给谁的？</div>
+          <div class="opts"><button data-val="a">flo@seattle</button><button data-val="b">MimiWe</button><button data-val="c">Jack Jacket</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Jack Jacket。</b><span class="basis">原文依据：„Ich bin im Urlaub und habe Zahnschmerzen. … Gibt es ein gutes Hausmittel?“</span> 解析：只有 Jack Jacket 在求治牙疼的偏方。官方 Lösungen 12b：1 @Jack Jacket。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Tipp 2（früh aufstehen + Milch mit Honig）· Für wen ist der Tipp? 这条贴士是给谁的？</div>
+          <div class="opts"><button data-val="a">flo@seattle</button><button data-val="b">MimiWe</button><button data-val="c">Jack Jacket</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：flo@seattle。</b><span class="basis">原文依据：„Ich kann oft nicht einschlafen. Ich bin total müde, aber es geht nicht.“</span> 解析：早起 + 睡前热牛奶是给睡不着的人的。官方 Lösungen 12b：2 @flo@seattle。<b>教材出入提示：</b>官方答案册把这位用户印作 „eva@seattle“，课本论坛里印的是 „flo@seattle“——本页按课本原文呈现，答案以内容对应为准。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">3. Tipp 3（Hühnersuppe von der Oma）· Für wen ist der Tipp? 这条贴士是给谁的？</div>
+          <div class="opts"><button data-val="a">flo@seattle</button><button data-val="b">MimiWe</button><button data-val="c">Jack Jacket</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：MimiWe。</b><span class="basis">原文依据：„Ich bin so oft erkältet und habe immer Schnupfen.“</span> 解析：鸡汤让鼻子通气，对应 MimiWe 的感冒流鼻涕。官方 Lösungen 12b：3 @MimiWe。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">das Hausmittel, –</td><td>名词（中性）</td><td>家庭偏方</td><td>Gibt es ein gutes Hausmittel?</td></tr>
+          <tr><td class="de">die Zahnschmerzen (Pl.)</td><td>名词（阳性，复数）</td><td>牙疼</td><td>ich habe Zahnschmerzen</td></tr>
+          <tr><td class="de">der Schnupfen</td><td>名词（阳性）</td><td>（感冒）流鼻涕</td><td>habe immer Schnupfen</td></tr>
+          <tr><td class="de">erkältet</td><td>形容词</td><td>感冒了的</td><td>Ich bin so oft erkältet</td></tr>
+          <tr><td class="de">einschlafen</td><td>动词（可分）</td><td>入睡</td><td>Ich kann oft nicht einschlafen</td></tr>
+          <tr><td class="de">die Schlaftablette, -n</td><td>名词（阴性）</td><td>安眠药</td><td>Ich will keine Schlaftabletten nehmen</td></tr>
+          <tr><td class="de">die Nelke, -n</td><td>名词（阴性）</td><td>丁香</td><td>Versuch mal Nelken</td></tr>
+          <tr><td class="de">der Honig</td><td>名词（阳性）</td><td>蜂蜜</td><td>Milch mit Honig</td></tr>
+          <tr><td class="de">die Hühnersuppe, -n</td><td>名词（阴性）</td><td>鸡汤</td><td>Hühnersuppe hilft</td></tr>
+          <tr><td class="de">die Zwiebel, -n</td><td>名词（阴性）</td><td>洋葱</td><td>1 Zwiebel, Salz und Pfeffer</td></tr>
+          <tr><td class="de">der Urlaub</td><td>名词（阳性）</td><td>假期</td><td>Ich bin im Urlaub</td></tr>
+        </table>
+        <h4><span class="dot"></span>核心句式（3–5 个）</h4>
+        <div class="pat"><div class="pde">Hat jemand einen Tipp?</div><div class="pzh">有人有办法吗？（求建议的固定问法）</div></div>
+        <div class="pat"><div class="pde">Versuch mal Nelken.</div><div class="pzh">试试丁香吧。（mal 让命令语气更委婉）</div></div>
+        <div class="pat"><div class="pde">Meine Oma sagt immer: Hühnersuppe hilft.</div><div class="pzh">我奶奶总说：鸡汤管用。</div></div>
+        <div class="pat"><div class="pde">Ich möchte nicht immer Tabletten nehmen.</div><div class="pzh">我不想总是吃药。（möchte = 想要，礼貌版 wollen）</div></div>
+      </div>
+    </article>
+
+    <!-- Lesen 04 -->
+    <article class="card" id="lesen04">
+      <span class="badge">课本 S. 141 · 练习 13a</span>
+      <h3 class="ctitle">Berufe im Krankenhaus · 医院里的职业</h3>
+      <p class="csub">四位医院工作者（Aussagen A–D）介绍自己的职业：急救医生、物理治疗师、护理员、化验员——哪段话配哪张照片？</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s141-foto-1.jpg" alt="课本照片 1"><figcaption>Foto 1</figcaption></figure>
+        <figure><img src="assets/kb-s141-foto-2.jpg" alt="课本照片 2"><figcaption>Foto 2</figcaption></figure>
+      </div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s141-foto-3.jpg" alt="课本照片 3"><figcaption>Foto 3</figcaption></figure>
+        <figure><img src="assets/kb-s141-foto-4.jpg" alt="课本照片 4"><figcaption>Foto 4</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 141 练习 13a 的四张照片。</p>
+      <div class="task"><b>课本任务 13a：</b>Lesen Sie die Aussagen und markieren Sie die Berufe. Schreiben Sie die Berufe zu den Fotos.（请读这些陈述并标出职业。请把职业写到照片下面。）</div>
+      <p class="otext"><span class="who">Aussage A</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Unfälle sind Stress.<span class="zh">事故让人压力很大。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber ein Notarzt muss immer ruhig bleiben.<span class="zh">但急救医生必须始终保持冷静。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich helfe bei einem Unfall sofort und bringe die Patienten ins Krankenhaus.<span class="zh">发生事故时我立刻提供帮助，把病人送到医院。</span></span><br>
+        <span class="who">Aussage B</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich war Sportlerin und war auch oft verletzt.<span class="zh">我以前是运动员，也经常受伤。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Da war Physiotherapie für mich immer wichtig.<span class="zh">那时物理治疗对我一直很重要。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Jetzt bin ich selbst Physiotherapeutin und zeige meinen Patienten Übungen.<span class="zh">现在我自己成了物理治疗师，教我的病人做练习。</span></span><br>
+        <span class="who">Aussage C</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich arbeite gern mit Menschen.<span class="zh">我喜欢和人打交道。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mein Beruf ist Krankenpfleger.<span class="zh">我的职业是男护士（护理员）。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich helfe den Patienten beim Waschen, gebe ihnen die Medikamente oder wechsle Verbände.<span class="zh">我帮病人洗漱、给他们吃药，或者更换绷带。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Arbeit im Krankenhaus ist anstrengend, aber ich bin glücklich.<span class="zh">医院里的工作很累，但我很开心。</span></span><br>
+        <span class="who">Aussage D</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin Laborantin.<span class="zh">我是女化验员。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Oft machen die Ärzte Tests.<span class="zh">医生们经常做检测。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Im Labor untersuchen wir dann zum Beispiel das Blut.<span class="zh">然后我们在实验室里化验，比如验血。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Ärzte bekommen dann das Ergebnis.<span class="zh">然后医生们拿到结果。</span></span><br>
+        </p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap08_Lesen04_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap08_Lesen04_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p><div class="quiz">
+        <div class="qhead">✏️ 练习 13a 互动版 · Schreiben Sie die Berufe zu den Fotos. 把职业配到照片下。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Foto 1 · Ein Mann steht hinter einer Frau im Rollstuhl. 一位男子站在坐轮椅的女子身后。Welcher Beruf ist das? 是哪个职业？</div>
+          <div class="opts"><button data-val="a">der Notarzt</button><button data-val="b">die Physiotherapeutin</button><button data-val="c">der Krankenpfleger</button><button data-val="d">die Laborantin</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：der Notarzt（急救医生）——Aussage A。</b><span class="basis">原文依据：„Aber ein Notarzt muss immer ruhig bleiben. Ich helfe bei einem Unfall sofort und bringe die Patienten ins Krankenhaus.“</span> 解析：官方 Lösungen 13a：1A der Notarzt。先按陈述里的职业词定位，再对照片编号。</div>
+        </div>
+        <div class="qitem" data-answer="d">
+          <div class="qstem">2. Foto 2 · Eine Frau im Labor hält ein Tablett mit Röhrchen. 一位女子在实验室里拿着一排试管。Welcher Beruf ist das? 是哪个职业？</div>
+          <div class="opts"><button data-val="a">der Notarzt</button><button data-val="b">die Physiotherapeutin</button><button data-val="c">der Krankenpfleger</button><button data-val="d">die Laborantin</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：die Laborantin（女化验员）——Aussage D。</b><span class="basis">原文依据：„Ich bin Laborantin. … Im Labor untersuchen wir dann zum Beispiel das Blut.“</span> 解析：官方 Lösungen 13a：2D die Laborantin。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">3. Foto 3 · Ein Rettungsteam arbeitet an einem Krankenwagen. 一支急救队在救护车旁工作。Welcher Beruf ist das? 是哪个职业？</div>
+          <div class="opts"><button data-val="a">der Notarzt</button><button data-val="b">die Physiotherapeutin</button><button data-val="c">der Krankenpfleger</button><button data-val="d">die Laborantin</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：der Krankenpfleger（男护理员）——Aussage C。</b><span class="basis">原文依据：„Mein Beruf ist Krankenpfleger. Ich helfe den Patienten beim Waschen, gebe ihnen die Medikamente oder wechsle Verbände.“</span> 解析：官方 Lösungen 13a：3C der Krankenpfleger。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">4. Foto 4 · Eine Frau übt mit einem Mann auf einer Matte. 一位女子在垫子上和一位男子做练习。Welcher Beruf ist das? 是哪个职业？</div>
+          <div class="opts"><button data-val="a">der Notarzt</button><button data-val="b">die Physiotherapeutin</button><button data-val="c">der Krankenpfleger</button><button data-val="d">die Laborantin</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：die Physiotherapeutin（女物理治疗师）——Aussage B。</b><span class="basis">原文依据：„Jetzt bin ich selbst Physiotherapeutin und zeige meinen Patienten Übungen.“</span> 解析：官方 Lösungen 13a：4B die Physiotherapeutin。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 13b 学习策略（课本原样）· Wörter erschließen</button>
+      <div class="detail">
+        <p class="wordnet"><b>Wörter zerlegen (Komposita):</b> Welche Teile hat das Wort? der Zahn – die Ärztin: die Zahnärztin; der Bauch – die Schmerzen: die Bauchschmerzen. Das zweite Wort gibt den Artikel.<br>
+        <b>Kontext:</b> Wie ist die Situation? Welche Wörter gehören dazu?<br>
+        <b>Internationale Wörter:</b> Kennen Sie das Wort (oder Teile) aus anderen Sprachen?<br>
+        <b>Wort und Bild:</b> Gibt es ein Foto oder eine Zeichnung als Hilfe?</p>
+        <p style="line-height:1.95">课本例子：Krankenhaus? krank + Haus → ein Haus für kranke Menschen（给病人住的房子）；Notarzt? bei Unfällen helfen, Patienten ins Krankenhaus bringen；Physiotherapeut? Physio|therapeut – le/la thérapeute, therapist … 用拆词、语境、国际词和图片四种办法猜词义，是本章的学习策略。</p>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">der Notarzt, -ärzte</td><td>名词（阳性）</td><td>急救医生</td><td>ein Notarzt muss immer ruhig bleiben</td></tr>
+          <tr><td class="de">der Unfall, Unfälle</td><td>名词（阳性）</td><td>事故</td><td>bei einem Unfall sofort</td></tr>
+          <tr><td class="de">ruhig bleiben</td><td>短语</td><td>保持冷静</td><td>muss immer ruhig bleiben</td></tr>
+          <tr><td class="de">der Krankenpfleger, –</td><td>名词（阳性）</td><td>男护士、护理员</td><td>Mein Beruf ist Krankenpfleger</td></tr>
+          <tr><td class="de">das Medikament, -e</td><td>名词（中性）</td><td>药物</td><td>gebe ihnen die Medikamente</td></tr>
+          <tr><td class="de">der Verband, Verbände</td><td>名词（阳性）</td><td>绷带</td><td>oder wechsle Verbände</td></tr>
+          <tr><td class="de">die Physiotherapeutin, -nen</td><td>名词（阴性）</td><td>女物理治疗师</td><td>ich bin selbst Physiotherapeutin</td></tr>
+          <tr><td class="de">verletzt</td><td>形容词</td><td>受伤的</td><td>war auch oft verletzt</td></tr>
+          <tr><td class="de">die Laborantin, -nen</td><td>名词（阴性）</td><td>女化验员</td><td>Ich bin Laborantin</td></tr>
+          <tr><td class="de">untersuchen</td><td>动词</td><td>检查、化验</td><td>Im Labor untersuchen wir das Blut</td></tr>
+          <tr><td class="de">das Blut</td><td>名词（中性）</td><td>血</td><td>zum Beispiel das Blut</td></tr>
+          <tr><td class="de">das Ergebnis, -se</td><td>名词（中性）</td><td>结果</td><td>bekommen dann das Ergebnis</td></tr>
+          <tr><td class="de">anstrengend</td><td>形容词</td><td>累人的</td><td>Die Arbeit ist anstrengend</td></tr>
+        </table>
+        <h4><span class="dot"></span>核心句式（3–5 个）</h4>
+        <div class="pat"><div class="pde">Mein Beruf ist Krankenpfleger.</div><div class="pzh">我的职业是护理员。（Beruf 提问：Was sind Sie von Beruf?）</div></div>
+        <div class="pat"><div class="pde">Ich arbeite gern mit Menschen.</div><div class="pzh">我喜欢和人打交道。（mit + 三格）</div></div>
+        <div class="pat"><div class="pde">Die Arbeit im Krankenhaus ist anstrengend, aber ich bin glücklich.</div><div class="pzh">医院里的工作很累，但我很开心。</div></div>
+      </div>
+    </article>
+
+    <!-- Körper -->
+    <article class="card" id="koerper">
+      <span class="badge">课本 S. 137 · 练习 6 · 词汇专项</span>
+      <h3 class="ctitle">Der Körper · 身体部位</h3>
+      <p class="csub">先看图：十个身体部位的词，按图中的编号对号入座。图里已经给了五个英文提示（arm / hand / finger / knee / foot）。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s137-koerper.jpg" alt="课本插图 · Der Körper 身体部位编号图"><figcaption>练习 6a · 身体部位编号图（1–10）</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 137 练习 6a 的身体图，编号位置与原图一致。</p>
+      <div class="task"><b>课本任务 6a：</b>Der Körper. Ordnen Sie die Wörter zu. Die englischen Wörter können helfen.（身体。请将单词归类。英语单词可以帮忙。）<br>das Knie | der Hals | der Rücken | der Fuß | der Bauch | der Arm | die Hand | der Finger | das Bein | der Kopf<br><b>6b：</b>Arbeiten Sie zu zweit. A nennt einen Körperteil mit Artikel, B zeigt auf den Körperteil. Wechseln Sie dann.（请两人一组练习。A 说出带冠词的身体部位，B 指出这个身体部位。然后交换。）</div>
+      <button class="detail-toggle">👀 看参考答案（按图中编号位置整理）</button>
+      <div class="detail">
+        <p style="line-height:1.95">1. <b>der Hals</b>（脖子）　2. der Arm（手臂，图已给 arm）　3. die Hand（手，图已给 hand）　4. <b>das Bein</b>（腿）　5. <b>der Bauch</b>（肚子）　6. <b>der Rücken</b>（后背）　7. der Finger（手指，图已给 finger）　8. <b>der Kopf</b>（头）　9. das Knie（膝盖，图已给 knee）　10. der Fuß（脚，图已给 foot）<br>
+        <span style="color:var(--sub)">说明：官方答案册（Lösungen）未收录练习 6a 的答案，以上按课本图中引线的落点位置整理，供核对参考。</span></p>
+      </div>
+    </article>
+
+    <!-- kurz und klar -->
+    <article class="card" id="kuk">
+      <span class="badge">课本 S. 143 · kurz und klar</span>
+      <h3 class="ctitle">本章重点句式与语法总结</h3>
+      <p class="csub">课本第 143 页 kurz und klar 的内容：Redemittel（交际句式）+ Grammatik（语法）。带 🔊 的句子都可以点读；带 „/“ 的句式录音读第一个版本。</p>
+      <p class="otext">
+        <br><span class="who">Redemittel · Persönliche Angaben machen（做个人说明）</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie alt bist du?<span class="zh">你多大了？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie groß bist du?<span class="zh">你多高？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie viel wiegst du?<span class="zh">你多重？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin 27 Jahre alt.<span class="zh">我 27 岁。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin ein Meter 75 groß.<span class="zh">我身高一米七五。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich wiege 73 Kilo.<span class="zh">我体重 73 公斤。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Circa 73 Kilo.<span class="zh">大约 73 公斤。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das möchte ich nicht sagen.<span class="zh">这个我不想说。</span></span>
+        <br><span class="who">Redemittel · Gespräche beim Arzt führen — Arzt/Ärztin（医生说）</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie geht es Ihnen?<span class="zh">您感觉怎么样？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Was tut Ihnen weh?<span class="zh">您哪儿疼？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Haben Sie Schmerzen?<span class="zh">您疼吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Haben Sie Fieber?<span class="zh">您发烧吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich schreibe Ihnen ein Rezept für Tabletten.<span class="zh">我给您开一张药片的处方。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Nehmen Sie die Tabletten vor dem Essen.<span class="zh">请在饭前吃药片。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Gute Besserung!<span class="zh">祝您早日康复！</span></span>
+        <br><span class="who">Redemittel · Gespräche beim Arzt führen — Patient/Patientin（病人说）</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin krank.<span class="zh">我生病了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mir ist schlecht.<span class="zh">我不舒服（恶心）。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mein Kopf tut weh.<span class="zh">我头疼。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe Kopfschmerzen.<span class="zh">我头疼。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie lange muss ich im Bett bleiben?<span class="zh">我必须在床上躺多久？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Darf ich duschen?<span class="zh">我可以淋浴吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Muss ich zu Hause bleiben?<span class="zh">我必须待在家里吗？</span></span>
+        <br><span class="who">Redemittel · Anweisungen wiedergeben（转述说明）</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Trinken Sie viel!<span class="zh">请多喝水！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bewegen Sie das Bein wenig!<span class="zh">腿要少动！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S25.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Arzt sagt, ich soll viel trinken.<span class="zh">医生说，我应该多喝水。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S26.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich soll das Bein wenig bewegen.<span class="zh">我应该少动这条腿。</span></span>
+        <br><span class="who">Redemittel · Erlaubnis, Gebote und Verbote ausdrücken（允许、要求与禁止）</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S27.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie dürfen duschen.<span class="zh">您可以淋浴。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S28.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie dürfen mit Fieber nicht baden.<span class="zh">您发烧时不可以泡澡。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S29.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Du darfst viel Tee trinken.<span class="zh">你可以多喝茶。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S30.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Du darfst nicht zur Arbeit gehen.<span class="zh">你不可以去上班。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S31.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie müssen im Bett bleiben.<span class="zh">您必须卧床。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S32.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Du musst zu Hause bleiben.<span class="zh">你必须待在家里。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S33.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie dürfen das nicht machen. Es ist verboten.<span class="zh">您不可以做这个。这是禁止的。</span></span>
+        <br><span class="who">Grammatik · Imperativ 例句（命令式）</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S34.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mach!<span class="zh">做吧！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S35.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Steh auf!<span class="zh">站起来！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S36.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Lauf!<span class="zh">跑！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S37.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sei sportlich!<span class="zh">运动起来！（sei 是 sein 的 du 命令式）</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S38.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Seid sportlich!<span class="zh">（你们）运动起来！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S39.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Seien Sie sportlich!<span class="zh">（您）请运动起来！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S40.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Warte!<span class="zh">等一下！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S41.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Arbeite nicht so viel!<span class="zh">别工作这么多！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S42.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Geh früh ins Bett!<span class="zh">早点上床睡觉！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S43.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Macht Sport!<span class="zh">（你们）做运动吧！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S44.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Steht auf!<span class="zh">（你们）站起来！</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读（合成音频，AI 配音，非原版录音）；点句子本身，展开 / 收起中文。</p>
+      <button class="detail-toggle">语法表（课本原样）· Imperativ mit du, ihr, Sie</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th></th><th>machen</th><th>aufstehen</th><th>laufen</th><th>sein</th></tr>
+          <tr><td class="de">du</td><td>Mach!</td><td>Steh auf!</td><td>Lauf!</td><td>Sei sportlich!</td></tr>
+          <tr><td class="de">ihr</td><td>Macht!</td><td>Steht auf!</td><td>Lauft!</td><td>Seid sportlich!</td></tr>
+          <tr><td class="de">Sie</td><td>Machen Sie!</td><td>Stehen Sie auf!</td><td>Laufen Sie!</td><td>Seien Sie sportlich!</td></tr>
+        </table>
+        <p style="line-height:1.95">Verben mit <b>-ten</b> haben im Imperativ oft die Endung <b>-e</b>: Warte! Arbeite nicht so viel!（词尾是 -ten 的动词，du 命令式常带 -e。）<br>
+        <b>Imperativsätze（命令句的骨架）：</b>变位动词站 Position 1，可分词头去句末（Satzende）：Geh … früh ins Bett! / Macht … Sport! / Steht … auf! / Trinken Sie … viel Wasser!</p>
+      </div>
+      <button class="detail-toggle">语法表（课本原样）· Modalverben: dürfen, sollen</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th></th><th>dürfen</th><th>sollen</th></tr>
+          <tr><td class="de">ich</td><td>darf</td><td>soll</td></tr>
+          <tr><td class="de">du</td><td>darfst</td><td>sollst</td></tr>
+          <tr><td class="de">er/es/sie</td><td>darf</td><td>soll</td></tr>
+          <tr><td class="de">wir</td><td>dürfen</td><td>sollen</td></tr>
+          <tr><td class="de">ihr</td><td>dürft</td><td>sollt</td></tr>
+          <tr><td class="de">sie/Sie</td><td>dürfen</td><td>sollen</td></tr>
+        </table>
+        <p style="line-height:1.95">Sie dürfen das <b>nicht</b> machen. Es ist verboten.（nicht 放在 dürfen 后面：dürfen nicht = 禁止。）</p>
+      </div>
+      <button class="detail-toggle">语法要点速记（中文）</button>
+      <div class="detail">
+        <p style="line-height:1.95">
+        <b>1. 命令式（Imperativ）</b>：对 du —— 动词词干（machst → Mach!），sein 特例 Sei!；对 ihr —— 和陈述句 ihr 形式相同（Macht! Steht auf!）；对 Sie —— 动词原形 + Sie（Machen Sie!）。可分动词词头永远去句末。<br>
+        <b>2. dürfen</b>：可以（允许）；nicht dürfen = 不可以、禁止（Sie dürfen mit Fieber nicht baden.）。<br>
+        <b>3. müssen</b>：必须（müssen im Bett bleiben）；nicht müssen 不是「禁止」，是「不必」——本章表「禁止」用 nicht dürfen，别混。<br>
+        <b>4. sollen</b>：转述别人的要求：医生说 „Wechseln Sie den Verband!“ → 病人转述 Ich soll den Verband wechseln. sollen 本身变位，第二动词（原形）去句末。<br>
+        <b>5. Maße sprechen（说尺寸）</b>：1,75 m = ein Meter 75；Ich bin eins fünfundsiebzig (groß).（课本 S. 137 边栏）<br>
+        <b>6. tut weh</b>：Mein Knie tut weh. / Meine Augen tun weh.（单数 tut，复数 tun）</p>
+      </div>
+    </article>
+  </section>
+  <section id="hoeren">
+    <h2 class="modtitle">🎧 Hören 听力精讲<span class="modtitle-sub">原版录音 · 原文与答案都藏在折叠里，先听再看</span></h2>
+
+    <!-- Hören 01 -->
+    <article class="card" id="hoeren01">
+      <span class="badge">课本 S. 135 · 练习 2 · 录音 2.12–2.14</span>
+      <h3 class="ctitle">Sprachnachrichten · 三条语音留言（原版录音）</h3>
+      <p class="csub">Annika 的手机里有三条留言：Thomas、Claire 和妈妈都对她的健康实验表了态。他们分别说了什么？先听，再做练习 2a。</p>
+      <div class="task"><b>课本任务 2a：</b>Hören Sie die Sprachnachrichten. Was sagen die Personen zum Experiment? Kreuzen Sie an.（请听语音留言。这些人对实验说了什么？请打叉。）</div>
+      <p style="line-height:1.95;color:var(--sub)">📌 <b>教材小注：</b>录音 2.12 的开头说 „Sie haben vier neue Nachrichten.“（您有四条新留言），但课本练习与官方答案都只收录了三条留言（Thomas / Claire / Mutter），本页按三条处理。</p>
+<p class="otext"><span class="who">Nachricht 1 · Thomas（原版录音 2.12）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_8-1_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><p class="otext"><span class="who">Nachricht 2 · Claire（原版录音 2.13）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_8-2_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><p class="otext"><span class="who">Nachricht 3 · Mutter（原版录音 2.14）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_8-3_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><br><span class="who">Thomas：</span>
+        <span class="sent">Hi, Thomas hier.<span class="zh">嗨，我是 Thomas。</span></span>
+        <span class="sent">Du, ich finde dein Experiment okay – also, gesund …<span class="zh">哎，我觉得你的实验还行——就是，很健康……</span></span>
+        <span class="sent">Aber ist es nicht langweilig?<span class="zh">但不会无聊吗？</span></span>
+        <span class="sent">Du gehst jeden Abend früh ins Bett …<span class="zh">你每天晚上都早早睡觉……</span></span>
+        <span class="sent">Wir vermissen dich schon!<span class="zh">我们都想你了！</span></span>
+        <span class="sent">Gesund leben ist ja okay, aber die Freunde vergessen?<span class="zh">健康生活是没问题，但把朋友都忘了？</span></span>
+        <span class="sent">Das finde ich nicht okay.<span class="zh">我觉得这样不好。</span></span>
+        <span class="sent">Also komm!<span class="zh">所以来吧！</span></span>
+        <span class="sent">Am Freitag gehen wir wieder ins „Nightlife“ – Wir warten auf dich!!!<span class="zh">周五我们又去 „Nightlife“——我们等你！！！</span></span><br><span class="who">Claire：</span>
+        <span class="sent">Hallo Annika, ich bin’s, Claire.<span class="zh">你好 Annika，我是 Claire。</span></span>
+        <span class="sent">Na, wie geht’s dir?<span class="zh">哎，你怎么样？</span></span>
+        <span class="sent">Ich finde dein Experiment echt gut!<span class="zh">我觉得你的实验真的很棒！</span></span>
+        <span class="sent">Du machst das super.<span class="zh">你做得特别好。</span></span>
+        <span class="sent">Ich will auch mehr Sport machen, das ist so wichtig, aber alleine ist es langweilig … hm …<span class="zh">我也想多运动，这很重要，但一个人太无聊了……嗯……</span></span>
+        <span class="sent">Ich will heute schwimmen gehen.<span class="zh">我今天想去游泳。</span></span>
+        <span class="sent">Hast du Lust?<span class="zh">你有兴趣吗？</span></span>
+        <span class="sent">Bitte komm mit!<span class="zh">请跟我一起去吧！</span></span>
+        <span class="sent">Um halb sieben, okay?<span class="zh">六点半，行吗？</span></span>
+        <span class="sent">Tschüs.<span class="zh">拜拜。</span></span><br><span class="who">Mutter：</span>
+        <span class="sent">Ja hallo, ich bin’s, Mama.<span class="zh">喂，我是妈妈。</span></span>
+        <span class="sent">Wie geht es dir?<span class="zh">你怎么样？</span></span>
+        <span class="sent">Du isst ja jetzt so wenig und machst so viel Sport!<span class="zh">你现在吃得这么少，运动又做这么多！</span></span>
+        <span class="sent">Ich weiß nicht …<span class="zh">我不知道……</span></span>
+        <span class="sent">Ist das wirklich gut für dich?<span class="zh">这真的对你好吗？</span></span>
+        <span class="sent">Das ist gefährlich …<span class="zh">这很危险……</span></span>
+        <span class="sent">Geht es dir gut?<span class="zh">你还好吗？</span></span>
+        <span class="sent">Hast du am Wochenende Zeit?<span class="zh">你周末有时间吗？</span></span>
+        <span class="sent">Komm doch zu uns.<span class="zh">来我们这儿吧。</span></span>
+        <span class="sent">Ich koche dir etwas.<span class="zh">我给你做点吃的。</span></span>
+        <span class="sent">Dein Lieblingsessen!<span class="zh">你最爱吃的东西！</span></span>
+        <span class="sent">Melde dich.<span class="zh">给我回个消息。</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 2a 互动版 · Was sagen die Personen zum Experiment? 他们对实验说了什么？</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Thomas: Ich finde das Experiment ___.</div>
+          <div class="opts"><button data-val="a">gesund</button><button data-val="b">interessant</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：gesund。</b><span class="basis">原文依据：„ich finde dein Experiment okay – also, gesund …“</span> 解析：Thomas 的评价是「健康」，但他觉得有点无聊、还想念 Annika。官方 Lösungen 2a：Thomas: gesund。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Thomas: Die Freunde ___ Annika.</div>
+          <div class="opts"><button data-val="a">vermissen</button><button data-val="b">vergessen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：vermissen。</b><span class="basis">原文依据：„Wir vermissen dich schon!“</span> 解析：vergessen（忘记）是 Thomas 的指责方向（„die Freunde vergessen?“），主语是 Annika；朋友们对 Annika 是 vermissen（想念）。官方 Lösungen 2a：Thomas: vermissen。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Claire: Das Experiment ist ___.</div>
+          <div class="opts"><button data-val="a">super</button><button data-val="b">nicht gut</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：super。</b><span class="basis">原文依据：„Ich finde dein Experiment echt gut! Du machst das super.“</span> 解析：官方 Lösungen 2a：Claire: super。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Claire: Sport ist ___.</div>
+          <div class="opts"><button data-val="a">wichtig</button><button data-val="b">langweilig</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：wichtig。</b><span class="basis">原文依据：„Ich will auch mehr Sport machen, das ist so wichtig“</span> 解析：langweilig 在 Claire 的话里指的是「一个人运动无聊」，不是说运动本身无聊。官方 Lösungen 2a：Claire: wichtig。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. Mutter: Annika isst gerade ___.</div>
+          <div class="opts"><button data-val="a">zu wenig</button><button data-val="b">zu viel</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：zu wenig。</b><span class="basis">原文依据：„Du isst ja jetzt so wenig und machst so viel Sport!“</span> 解析：官方 Lösungen 2a：Mutter: zu wenig。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">6. Mutter: Das Experiment ist ___.</div>
+          <div class="opts"><button data-val="a">sehr gut</button><button data-val="b">gefährlich</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：gefährlich。</b><span class="basis">原文依据：„Das ist gefährlich …“</span> 解析：妈妈是担心，所以邀请 Annika 周末回家吃饭。官方 Lösungen 2a：Mutter: gefährlich。</div>
+        </div>
+        <div class="qhead" style="margin-top:18px">✏️ 练习 2b · Wie finden Sie das Experiment? Möchten Sie so etwas auch machen?（口头讨论，无固定答案）</div>
+        <p class="csub" style="margin-top:8px">课本给的开头：<i>Ich finde das Experiment …</i> 可以这样接：interessant / gesund / langweilig / zu viel Sport … 用 Thomas、Claire 或妈妈的理由支持自己的看法。</p>
+      </div>
+    </article>
+
+    <!-- Hören 02 -->
+    <article class="card" id="hoeren02">
+      <span class="badge">课本 S. 137 · 练习 5 · 录音 2.15</span>
+      <h3 class="ctitle">Im Fitness-Studio · 在健身房里（原版录音）</h3>
+      <p class="csub">教练先给 Svenja 做 Fitness-Test（体能测试）：年龄、身高、体重都要问清楚。听对话，把答案配给问题（练习 5a）。</p>
+      <div class="task"><b>课本任务 5a：</b>Hören Sie das Gespräch und ordnen Sie die Antworten zu.（请听对话并匹配答案。）<b>5b：</b>Was glauben Sie: Wie alt, wie groß und wie schwer sind die Personen?（猜一猜图中三人的年龄、身高和体重，口头练习。）</div>
+<p class="otext"><span class="who">Fitness-Test mit Svenja（原版录音 2.15）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_8-4_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><br><span class="who">Trainer：</span>
+        <span class="sent">Also, Svenja, wir machen jetzt einen Fitness-Test.<span class="zh">那么，Svenja，我们现在做一个体能测试。</span></span><br><span class="who">Svenja：</span>
+        <span class="sent">Okay. Hoffentlich bin ich fit genug.<span class="zh">好的。希望我体能够好。</span></span><br><span class="who">Trainer：</span>
+        <span class="sent">Ich muss erst das Gerät einstellen.<span class="zh">我得先调一下仪器。</span></span>
+        <span class="sent">Wie alt bist du?<span class="zh">你多大了？</span></span><br><span class="who">Svenja：</span>
+        <span class="sent">Ich bin jetzt 27.<span class="zh">我现在 27 岁。</span></span><br><span class="who">Trainer：</span>
+        <span class="sent">Alles klar. Und wie groß bist du?<span class="zh">好的。你多高？</span></span><br><span class="who">Svenja：</span>
+        <span class="sent">1,75 m.<span class="zh">一米七五。</span></span><br><span class="who">Trainer：</span>
+        <span class="sent">Und dann brauche ich bitte noch dein Gewicht. Wie viel wiegst du?<span class="zh">然后我还需要你的体重。你多重？</span></span><br><span class="who">Svenja：</span>
+        <span class="sent">Oh, das möchte ich eigentlich nicht sagen.<span class="zh">哦，这个我其实不想说。</span></span><br><span class="who">Trainer：</span>
+        <span class="sent">Entschuldige, aber das brauche ich für den Test.<span class="zh">抱歉，但测试需要这个数据。</span></span><br><span class="who">Svenja：</span>
+        <span class="sent">Also gut, ungefähr 73 kg.<span class="zh">好吧，大约 73 公斤。</span></span><br><span class="who">Trainer：</span>
+        <span class="sent">Gut, dann machen wir jetzt zuerst den Fitness-Test.<span class="zh">好，那我们现在先做体能测试。</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 5a 互动版 · Ordnen Sie die Antworten zu. 把答案配给问题。</div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">1. Wie alt bist du? 你多大了？</div>
+          <div class="opts"><button data-val="a">A · 73 Kilo.</button><button data-val="b">B · Ich bin jetzt 27.</button><button data-val="c">C · 1,75 m.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B · Ich bin jetzt 27.</b><span class="basis">原文依据：„Wie alt bist du? – Ich bin jetzt 27.“</span> 解析：官方 Lösungen 5a：1B。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">2. Wie groß bist du? 你多高？</div>
+          <div class="opts"><button data-val="a">A · 73 Kilo.</button><button data-val="b">B · Ich bin jetzt 27.</button><button data-val="c">C · 1,75 m.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C · 1,75 m.</b><span class="basis">原文依据：„Und wie groß bist du? – 1,75 m.“</span> 解析：官方 Lösungen 5a：2C。说身高：1,75 m = ein Meter 75（见总结页）。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Wie viel wiegst du? 你多重？</div>
+          <div class="opts"><button data-val="a">A · 73 Kilo.</button><button data-val="b">B · Ich bin jetzt 27.</button><button data-val="c">C · 1,75 m.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A · 73 Kilo.</b><span class="basis">原文依据：„Wie viel wiegst du? – Also gut, ungefähr 73 kg.“</span> 解析：官方 Lösungen 5a：3A。</div>
+        </div>
+      </div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s137-persons.jpg" alt="练习 5b · Drei Personen 三个人物全身像"><figcaption>练习 5b · 三位人物（A · B · C）</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 137 练习 5b 的三位人物。</p>
+      <button class="detail-toggle">练习 5b 提示（口头猜测，无固定答案）</button>
+      <div class="detail">
+        <p style="line-height:1.95">课本句式：<i>Ich glaube, der Mann auf Foto B wiegt …</i>（我觉得照片 B 上的男子体重……）按 Foto A / B / C 逐项猜 Alter（年龄）、Größe（身高）、Gewicht（体重），再两人一组说一说。这是猜测练习，没有标准答案。</p>
+      </div>
+      <button class="detail-toggle">课本边栏（原样）· Maße sprechen</button>
+      <div class="detail">
+        <p class="wordnet">1,75 m = ein Meter 75<br>Ich bin eins fünfundsiebzig (groß).</p>
+      </div>
+    </article>
+
+    <!-- Hören 03 -->
+    <article class="card" id="hoeren03">
+      <span class="badge">课本 S. 137 · 练习 7 · 录音 2.16–2.17</span>
+      <h3 class="ctitle">Werbung im Radio · 电台广告与发音（原版录音）</h3>
+      <p class="csub">三家健身机构的电台广告：名字和地点里藏着 p/b、t/d、k/g 的发音陷阱——听清楚到底是哪个？（练习 7a）然后跟读 2.17 的词表（7b）。</p>
+      <div class="task"><b>课本任务 7a：</b>p oder b, t oder d, k oder g? Was hören Sie? Kreuzen Sie an.（是 p 还是 b，是 t 还是 d，是 k 还是 g？您听到了什么？请打叉。）<b>7b：</b>Hören Sie und sprechen Sie nach.（请听并跟读。）</div>
+<p class="otext"><span class="who">Radio-Werbung（原版录音 2.16）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_8-5_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><br><span class="who">Werbung 1：</span>
+        <span class="sent">Kommen Sie zum neuen Fitness-Studio Bause in der Hauptstraße 27 in Buchheim.<span class="zh">欢迎来到位于 Buchheim Hauptstraße 27 号的新健身工作室 Bause。</span></span>
+        <span class="sent">Trainieren Sie bei uns – mit Erfolg!<span class="zh">来我们这儿训练——效果保证！</span></span><br><span class="who">Werbung 2：</span>
+        <span class="sent">Wir haben ein neues Sommerprogramm für Sie – im Sportclub Tegel am Marktplatz in Dorfen.<span class="zh">我们为您准备了新的夏季课程——就在 Dorfen Marktplatz 的 Sportclub Tegel。</span></span>
+        <span class="sent">Kommen Sie zum Sportclub Tegel!<span class="zh">来 Sportclub Tegel 吧！</span></span><br><span class="who">Werbung 3：</span>
+        <span class="sent">Nach dem Winter wieder fit werden – das geht ganz einfach im Fitness-Studio Karo.<span class="zh">冬天过后重新恢复体能——在健身工作室 Karo 轻松做到。</span></span>
+        <span class="sent">Sie finden uns in Kösnitz im Sportzentrum.<span class="zh">我们在 Kösnitz 的体育中心。</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 7a 互动版 · p oder b, t oder d, k oder g? 是清音还是浊音？</div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">1. Was hören Sie? 您听到的是哪个？</div>
+          <div class="opts"><button data-val="a">Fitness-Studio Pause in Puchheim</button><button data-val="b">Fitness-Studio Bause in Buchheim</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：b · Fitness-Studio Bause in Buchheim。</b><span class="basis">原文依据：„Kommen Sie zum neuen Fitness-Studio Bause in der Hauptstraße 27 in Buchheim.“</span> 解析：开头是 b 不是 p，地名 Buchheim 的 B 也是浊音。官方 Lösungen 7a：1b。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Was hören Sie? 您听到的是哪个？</div>
+          <div class="opts"><button data-val="a">Sportclub Tegel in Dorfen</button><button data-val="b">Sportclub Degel in Torfen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：a · Sportclub Tegel in Dorfen。</b><span class="basis">原文依据：„im Sportclub Tegel am Marktplatz in Dorfen“</span> 解析：Tegel 的 T、Dorfen 的 D 都是清音 t/d 对立的清音一侧。官方 Lösungen 7a：2a。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Was hören Sie? 您听到的是哪个？</div>
+          <div class="opts"><button data-val="a">Fitness-Studio Karo in Kösnitz</button><button data-val="b">Fitness-Studio Garo in Gösnitz</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：a · Fitness-Studio Karo in Kösnitz。</b><span class="basis">原文依据：„das geht ganz einfach im Fitness-Studio Karo. Sie finden uns in Kösnitz im Sportzentrum.“</span> 解析：Karo 和 Kösnitz 都是 k 开头。官方 Lösungen 7a：3a。</div>
+        </div>
+      </div>
+<p class="otext"><span class="who">Gut gesagt · Aussprache p/b, t/d, k/g（原版录音 2.17）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_8-6_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <button class="detail-toggle">练习 7b 词表（课本原样 · 跟读材料）</button>
+      <div class="detail">
+        <p class="wordnet"><b>p:</b> die Pause, die Suppe, der Körper<br>
+        <b>b:</b> der Bauch, das Bein, das Buch<br>
+        <b>t:</b> der Tag, die Fitness, das Bett<br>
+        <b>d:</b> duschen, die Schokolade, du<br>
+        <b>k:</b> die Kinder, die Kekse, lecker<br>
+        <b>g:</b> gut, joggen, gesund</p>
+        <p style="line-height:1.95">跟读提示：每组三个词的开头音相同，先听原版 2.17，再逐组跟读，注意 p/b、t/d、k/g 的清浊区别。</p>
+      </div>
+    </article>
+
+    <!-- Hören 04 -->
+    <article class="card" id="hoeren04">
+      <span class="badge">课本 S. 138 · 练习 8–9 · 录音 2.18–2.19</span>
+      <h3 class="ctitle">Der Unfall · 事故：Pohn 女士看医生（原版录音）</h3>
+      <p class="csub">Frau Pohn 骑车摔伤了膝盖，去看 Klimke 医生。先给照片配句子（8a），再整理对话顺序（8b），最后判断她回家后的转述对不对（8c）。</p>
+      <div class="task"><b>课本任务 8a：</b>Sehen Sie die Fotos an. Ordnen Sie die Sätze zu.（看照片。把句子配给照片。）<b>8b：</b>Ordnen Sie das Gespräch. Hören Sie dann und kontrollieren Sie.（整理对话。然后听录音检查。）<b>8c：</b>Nach dem Arztbesuch. Frau Pohn berichtet. Was ist richtig? Kreuzen Sie an.（看完医生后 Pohn 女士转述。什么正确？请打叉。）</div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s138-foto-a.jpg" alt="课本照片 A · Frau Pohn hatte einen Unfall"><figcaption>A</figcaption></figure>
+        <figure><img src="assets/kb-s138-foto-b.jpg" alt="课本照片 B · Frau Doktor Klimke macht einen Verband"><figcaption>B</figcaption></figure>
+        <figure><img src="assets/kb-s138-foto-c.jpg" alt="课本照片 C · Frau Pohn bekommt ein Rezept"><figcaption>C</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 138 练习 8a 的三张照片。</p>
+<p class="otext"><span class="who">Beim Arzt · Frau Pohn und Frau Doktor Klimke（原版录音 2.18）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_8-7_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><br><span class="who">Ärztin：</span>
+        <span class="sent">Frau Pohn, bitte.<span class="zh">Pohn 女士，请进。</span></span><br><span class="who">Frau Pohn：</span>
+        <span class="sent">Guten Tag, Frau Doktor Klimke. Pohn.<span class="zh">您好，Klimke 医生。我是 Pohn。</span></span><br><span class="who">Ärztin：</span>
+        <span class="sent">Was ist los, Frau Pohn?<span class="zh">您怎么了，Pohn 女士？</span></span><br><span class="who">Frau Pohn：</span>
+        <span class="sent">Ich hatte einen Unfall mit dem Fahrrad. Mein Knie tut weh.<span class="zh">我骑自行车出了事故。我的膝盖疼。</span></span><br><span class="who">Ärztin：</span>
+        <span class="sent">Legen Sie sich da hin, bitte. Tut das weh?<span class="zh">请您躺到那儿去。疼吗？</span></span><br><span class="who">Frau Pohn：</span>
+        <span class="sent">Ja, ein bisschen. Aua!<span class="zh">疼，有一点。哎哟！</span></span><br><span class="who">Ärztin：</span>
+        <span class="sent">Ich muss die Wunde sauber machen. Dann mache ich einen Verband.<span class="zh">我得把伤口清理干净。然后给您包扎。</span></span><br><span class="who">Frau Pohn：</span>
+        <span class="sent">Wann muss ich den Verband wechseln?<span class="zh">我什么时候得换绷带？</span></span><br><span class="who">Ärztin：</span>
+        <span class="sent">Immer morgens und abends. Bewegen Sie das Bein nur wenig. Ich gebe Ihnen auch ein Rezept für eine Salbe.<span class="zh">每天早上和晚上。腿要少动。我还给您开一张药膏的处方。</span></span><br><span class="who">Frau Pohn：</span>
+        <span class="sent">Dann gehe ich gleich zur Apotheke und hole die Salbe. Muss ich noch einmal zur Kontrolle kommen?<span class="zh">那我马上去药房取药膏。我还得来复查吗？</span></span><br><span class="who">Ärztin：</span>
+        <span class="sent">Nein, aber bei Problemen kommen Sie bitte gleich. Auf Wiedersehen und gute Besserung.<span class="zh">不用，但有问题请马上来。再见，祝您早日康复。</span></span><br><span class="who">Frau Pohn：</span>
+        <span class="sent">Vielen Dank. Auf Wiedersehen.<span class="zh">非常感谢。再见。</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 8a 互动版 · Ordnen Sie die Sätze zu. 把句子配给照片。</div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">1. Foto A · Welcher Satz passt? 哪句配照片 A？</div>
+          <div class="opts"><button data-val="a">Satz 1 · Frau Pohn bekommt ein Rezept für eine Salbe.</button><button data-val="b">Satz 2 · Frau Pohn hatte einen Unfall. Ihr Knie ist verletzt.</button><button data-val="c">Satz 3 · Frau Doktor Klimke macht einen Verband.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Satz 2 · Frau Pohn hatte einen Unfall. Ihr Knie ist verletzt.</b><span class="basis">原文依据：„Ich hatte einen Unfall mit dem Fahrrad. Mein Knie tut weh.“</span> 解析：照片 A 是她摔倒在自行车旁、抱着膝盖。官方 Lösungen 8a：A2。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">2. Foto B · Welcher Satz passt? 哪句配照片 B？</div>
+          <div class="opts"><button data-val="a">Satz 1 · Frau Pohn bekommt ein Rezept für eine Salbe.</button><button data-val="b">Satz 2 · Frau Pohn hatte einen Unfall. Ihr Knie ist verletzt.</button><button data-val="c">Satz 3 · Frau Doktor Klimke macht einen Verband.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Satz 3 · Frau Doktor Klimke macht einen Verband.</b><span class="basis">原文依据：„Dann mache ich einen Verband.“</span> 解析：照片 B 是医生给膝盖缠绷带。官方 Lösungen 8a：B3。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Foto C · Welcher Satz passt? 哪句配照片 C？</div>
+          <div class="opts"><button data-val="a">Satz 1 · Frau Pohn bekommt ein Rezept für eine Salbe.</button><button data-val="b">Satz 2 · Frau Pohn hatte einen Unfall. Ihr Knie ist verletzt.</button><button data-val="c">Satz 3 · Frau Doktor Klimke macht einen Verband.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Satz 1 · Frau Pohn bekommt ein Rezept für eine Salbe.</b><span class="basis">原文依据：„Ich gebe Ihnen auch ein Rezept für eine Salbe.“</span> 解析：照片 C 在药房柜台前。官方 Lösungen 8a：C1。</div>
+        </div>
+        <div class="qhead" style="margin-top:18px">✏️ 练习 8b 互动版 · Ordnen Sie das Gespräch. 整理对话顺序（选出每句的下一句）。</div>
+        <div class="qitem" data-answer="d">
+          <div class="qstem">4. 8b · 1. „Was ist los, Frau Pohn?“ 之后 Frau Pohn 说什么？</div>
+          <div class="opts"><button data-val="a">A · Dann gehe ich gleich zur Apotheke und hole die Salbe. Muss ich noch einmal zur Kontrolle kommen?</button><button data-val="b">B · Vielen Dank. Auf Wiedersehen.</button><button data-val="c">C · Ja, ein bisschen. – Aua!</button><button data-val="d">D · Ich hatte einen Unfall mit dem Fahrrad. Mein Knie tut weh.</button><button data-val="e">E · Wann muss ich den Verband wechseln?</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：D · Ich hatte einen Unfall mit dem Fahrrad. Mein Knie tut weh.</b><span class="basis">原文依据：录音 2.18 开头 „Was ist los, Frau Pohn? – Ich hatte einen Unfall mit dem Fahrrad.“</span> 解析：官方 Lösungen 8b：1D。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">5. 8b · 2. „Legen Sie sich da hin, bitte. Tut das weh?“ 之后？</div>
+          <div class="opts"><button data-val="a">A · Dann gehe ich gleich zur Apotheke und hole die Salbe. Muss ich noch einmal zur Kontrolle kommen?</button><button data-val="b">B · Vielen Dank. Auf Wiedersehen.</button><button data-val="c">C · Ja, ein bisschen. – Aua!</button><button data-val="d">D · Ich hatte einen Unfall mit dem Fahrrad. Mein Knie tut weh.</button><button data-val="e">E · Wann muss ich den Verband wechseln?</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C · Ja, ein bisschen. – Aua!</b><span class="basis">原文依据：„Tut das weh? – Ja, ein bisschen. Aua!“</span> 解析：官方 Lösungen 8b：2C。</div>
+        </div>
+        <div class="qitem" data-answer="e">
+          <div class="qstem">6. 8b · 3. „Ich muss die Wunde sauber machen. Dann mache ich einen Verband.“ 之后？</div>
+          <div class="opts"><button data-val="a">A · Dann gehe ich gleich zur Apotheke und hole die Salbe. Muss ich noch einmal zur Kontrolle kommen?</button><button data-val="b">B · Vielen Dank. Auf Wiedersehen.</button><button data-val="c">C · Ja, ein bisschen. – Aua!</button><button data-val="d">D · Ich hatte einen Unfall mit dem Fahrrad. Mein Knie tut weh.</button><button data-val="e">E · Wann muss ich den Verband wechseln?</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：E · Wann muss ich den Verband wechseln?</b><span class="basis">原文依据：„Dann mache ich einen Verband. – Wann muss ich den Verband wechseln?“</span> 解析：官方 Lösungen 8b：3E。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">7. 8b · 4. „Immer morgens und abends. Bewegen Sie das Bein nur wenig. Ich gebe Ihnen auch ein Rezept für eine Salbe.“ 之后？</div>
+          <div class="opts"><button data-val="a">A · Dann gehe ich gleich zur Apotheke und hole die Salbe. Muss ich noch einmal zur Kontrolle kommen?</button><button data-val="b">B · Vielen Dank. Auf Wiedersehen.</button><button data-val="c">C · Ja, ein bisschen. – Aua!</button><button data-val="d">D · Ich hatte einen Unfall mit dem Fahrrad. Mein Knie tut weh.</button><button data-val="e">E · Wann muss ich den Verband wechseln?</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A · Dann gehe ich gleich zur Apotheke und hole die Salbe. Muss ich noch einmal zur Kontrolle kommen?</b><span class="basis">原文依据：„Ich gebe Ihnen auch ein Rezept für eine Salbe. – Dann gehe ich gleich zur Apotheke …“</span> 解析：官方 Lösungen 8b：4A。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">8. 8b · 5. „Nein, aber bei Problemen kommen Sie bitte gleich. Auf Wiedersehen und gute Besserung!“ 之后？</div>
+          <div class="opts"><button data-val="a">A · Dann gehe ich gleich zur Apotheke und hole die Salbe. Muss ich noch einmal zur Kontrolle kommen?</button><button data-val="b">B · Vielen Dank. Auf Wiedersehen.</button><button data-val="c">C · Ja, ein bisschen. – Aua!</button><button data-val="d">D · Ich hatte einen Unfall mit dem Fahrrad. Mein Knie tut weh.</button><button data-val="e">E · Wann muss ich den Verband wechseln?</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B · Vielen Dank. Auf Wiedersehen.</b><span class="basis">原文依据：对话最后一句 „Vielen Dank. Auf Wiedersehen.“</span> 解析：官方 Lösungen 8b：5B。</div>
+        </div>
+        <div class="qmulti" data-correct="s3,s4">
+          <div class="qstem">9. 练习 8c · Frau Pohn berichtet. Was ist richtig? Pohn 女士的转述哪些正确？（多选，点「检查」看结果）</div>
+          <ul class="mlist">
+            <li><label><input type="checkbox" value="s1">1. Ich soll jeden Morgen den Verband wechseln.</label></li>
+            <li><label><input type="checkbox" value="s2">2. Ich soll viel schlafen.</label></li>
+            <li><label><input type="checkbox" value="s3">3. Ich soll das Bein nur wenig bewegen.</label></li>
+            <li><label><input type="checkbox" value="s4">4. Ich soll bei Problemen sofort kommen.</label></li>
+            <li><label><input type="checkbox" value="s5">5. Ich soll viel Tee trinken.</label></li>
+          </ul>
+          <button class="check-btn">检查</button>
+          <div class="score"></div>
+          <div class="analysis"><b>正确答案：3 和 4。</b><span class="basis">原文依据：„Bewegen Sie das Bein nur wenig.“ / „bei Problemen kommen Sie bitte gleich.“</span> 解析：第 1 句只对了一半——医生说的是 „Immer morgens <b>und abends</b>“（官方注：aber nur halb richtig: auch jeden Abend），所以不能算全对；第 2、5 句医生根本没说。官方 Lösungen 8c：1（半对）, 3, 4。</div>
+        </div>
+      </div>
+<p class="otext"><span class="who">Gut gesagt: Das tut weh!（原版录音 2.19）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_8-8_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext" style="text-align:center;font-size:19px"><b>Au!　Autsch!　Aua!　Ahh!</b></p>
+      <p class="csub">疼的时候德国人这样喊：Au! / Autsch! / Aua! / Ahh! ——听原版 2.19，跟读几遍。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s138-sollen.jpg" alt="练习 9 插图 · Ich bin so krank!"><figcaption>练习 9 · „Ich bin so krank!“</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 138 练习 9 的插图：女士下命令，男士用 sollen 转述。</p>
+      <button class="detail-toggle">练习 9 原题与官方配对（sollen 转述）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本原题 9：</b>Ich bin so krank! Arbeiten Sie zu zweit. Was sagt die Frau, was sagt der Mann?（我病得好重！请两人一组练习。女士说什么，男士说什么？）课本给的例子：Kauf bitte Brot! → Ich soll zu Hause bleiben.（例子句）<br>
+        <b>官方配对（Lösungen 9）：</b><br>
+        Steh bitte auf! − Ich soll viel schlafen.<br>
+        Koch bitte das Mittagessen! – Ich soll den Arm nicht bewegen.<br>
+        Hol bitte die Kinder ab! – Der Arzt sagt, ich soll nicht Auto fahren.<br>
+        Ruf deine Mutter an! – Ich soll nicht so viel sprechen.<br>
+        Wasch bitte das Auto! – Ich soll nicht arbeiten.<br>
+        词条池：Brot kaufen | aufstehen | das Mittagessen kochen | die Kinder abholen | deine Mutter anrufen | das Auto waschen | zu Hause bleiben | viel schlafen | nicht Auto fahren | nicht arbeiten | den Arm nicht bewegen | nicht so viel sprechen。转述诀窍：命令句（Imperativ）→ Ich soll + 动词原形（放句末）。</p>
+      </div>
+      <button class="detail-toggle">课本语法框（原样）· sollen</button>
+      <div class="detail">
+        <p class="wordnet">Die Ärztin sagt: „Wechseln Sie den Verband!“<br>Frau Pohn erzählt: „Ich <b>soll</b> den Verband wechseln.“</p>
+      </div>
+    </article>
+
+    <!-- Hören 05 -->
+    <article class="card" id="hoeren05">
+      <span class="badge">课本 S. 139 · 练习 10 · 录音 2.20–2.22</span>
+      <h3 class="ctitle">Beim Arzt · 看医生：三位病人（原版录音）</h3>
+      <p class="csub">三段看病对话：肚子疼（A）、感冒发烧（B）、手臂受伤（C）。先把 10a 的六句病人自述配给三张图，再听对话完成 10b 的医嘱配对。</p>
+      <div class="task"><b>课本任务 10a：</b>Wer sagt was? Ordnen Sie die Aussagen zu.（谁说什么？请将陈述归类。）<b>10b：</b>Was müssen die Patienten tun? Was dürfen sie (nicht) tun? Ordnen Sie die Aussagen den Bildern in 10a zu.（病人们必须做什么？他们（不）被允许做什么？请将陈述与 10a 中的图片对应起来。）<b>10c：</b>Welche Anweisungen gibt der Arzt? Schreiben Sie Sätze mit müssen oder nicht dürfen.（医生给了哪些说明？请用 müssen 或 nicht dürfen 写句子。）</div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s139-bild-a.jpg" alt="课本图 A · Mann mit Bauchschmerzen"><figcaption>A · Bauchschmerzen 肚子疼</figcaption></figure>
+        <figure><img src="assets/kb-s139-bild-b.jpg" alt="课本图 B · Frau mit Erkältung"><figcaption>B · Erkältung 感冒</figcaption></figure>
+        <figure><img src="assets/kb-s139-bild-c.jpg" alt="课本图 C · Mann mit Armschmerzen beim Arzt"><figcaption>C · Arm verletzt 手臂受伤</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 139 练习 10a 的三张图。</p>
+<p class="otext"><span class="who">Gespräch 1 · Bauchschmerzen（原版录音 2.20）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_8-9_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文 1（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><br><span class="who">Patient：</span>
+        <span class="sent">Herr Doktor, ich habe Bauchschmerzen! Und mir ist so schlecht.<span class="zh">医生，我肚子疼！而且我很恶心。</span></span><br><span class="who">Arzt：</span>
+        <span class="sent">Wo genau tut es denn weh?<span class="zh">具体哪儿疼？</span></span><br><span class="who">Patient：</span>
+        <span class="sent">Ja, hier. Da auch, überall.<span class="zh">嗯，这儿。那儿也疼，到处都疼。</span></span><br><span class="who">Arzt：</span>
+        <span class="sent">Wie lange haben Sie die Schmerzen schon?<span class="zh">您疼了多久了？</span></span><br><span class="who">Patient：</span>
+        <span class="sent">Seit gestern!<span class="zh">从昨天开始！</span></span><br><span class="who">Arzt：</span>
+        <span class="sent">Was haben Sie denn gestern Abend gegessen?<span class="zh">您昨天晚上吃了什么？</span></span><br><span class="who">Patient：</span>
+        <span class="sent">Abendbrot, ganz normal, wie immer.<span class="zh">晚餐，很正常，跟平时一样。</span></span><br><span class="who">Arzt：</span>
+        <span class="sent">Essen Sie heute nichts. Aber Sie dürfen viel trinken. Tee, Kamillentee ist gut. Sie müssen drei Tage zu Hause bleiben.<span class="zh">您今天什么都别吃。但可以多喝水。茶，洋甘菊茶很好。您必须在家休息三天。</span></span><br><span class="who">Patient：</span>
+        <span class="sent">Aber, ich muss arbeiten!<span class="zh">可是，我得工作！</span></span><br><span class="who">Arzt：</span>
+        <span class="sent">Nein. Sie dürfen nicht arbeiten. Bleiben Sie zu Hause.<span class="zh">不行。您不许工作。待在家里。</span></span><br><span class="who">Patient：</span>
+        <span class="sent">Aber es ist so wichtig.<span class="zh">可是这很重要。</span></span></p></div><p class="otext"><span class="who">Gespräch 2 · Erkältung und Fieber（原版录音 2.21）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_8-10_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文 2（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><br><span class="who">Doktor：</span>
+        <span class="sent">Wie lange sind Sie schon krank?<span class="zh">您病了多久了？</span></span><br><span class="who">Patientin：</span>
+        <span class="sent">Schon drei Tage.<span class="zh">已经三天了。</span></span><br><span class="who">Doktor：</span>
+        <span class="sent">Setzen Sie sich. Ich muss Sie untersuchen. Sagen Sie „Aah“.<span class="zh">请坐。我得给您检查一下。请说"啊"。</span></span><br><span class="who">Patientin：</span>
+        <span class="sent">„Ooooh“<span class="zh">"哦……"</span></span><br><span class="who">Doktor：</span>
+        <span class="sent">Haben Sie auch Fieber?<span class="zh">您也发烧吗？</span></span><br><span class="who">Patientin：</span>
+        <span class="sent">Ja. Heute Morgen hatte ich 38,6.<span class="zh">发烧。今天早上我烧到 38.6 度。</span></span><br><span class="who">Doktor：</span>
+        <span class="sent">Und husten? Müssen Sie oft husten?<span class="zh">咳嗽呢？您经常咳嗽吗？</span></span><br><span class="who">Patientin：</span>
+        <span class="sent">Ja.<span class="zh">是的。</span></span><br><span class="who">Doktor：</span>
+        <span class="sent">Das ist eine Erkältung, alle sind im Moment erkältet. Ich gebe Ihnen ein Rezept für Hustensaft. Den müssen Sie abends nehmen.<span class="zh">这是感冒，现在大家都感冒了。我给您开一张止咳糖浆的处方。您得在晚上喝。</span></span><br><span class="who">Patientin：</span>
+        <span class="sent">Darf ich baden?<span class="zh">我可以泡澡吗？</span></span><br><span class="who">Doktor：</span>
+        <span class="sent">Nein. Mit Fieber dürfen Sie nicht baden oder Ihre Haare waschen. Kurz duschen, das geht. Und rauchen Sie nicht!<span class="zh">不行。发烧时您不可以泡澡或洗头。快速冲个淋浴可以。还有，不要抽烟！</span></span><br><span class="who">Patientin：</span>
+        <span class="sent">Und wie lange darf …?<span class="zh">那我多久可以……？</span></span></p></div><p class="otext"><span class="who">Gespräch 3 · Der Arm tut weh（原版录音 2.22）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_8-11_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文 3（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><br><span class="who">Doktor：</span>
+        <span class="sent">Was ist das Problem, Herr Köck?<span class="zh">您怎么了，Köck 先生？</span></span><br><span class="who">Herr Köck：</span>
+        <span class="sent">Mein Arm tut weh, ich kann ihn nicht richtig bewegen.<span class="zh">我的胳膊疼，没法正常活动。</span></span><br><span class="who">Doktor：</span>
+        <span class="sent">Legen Sie sich mal hin, bitte. Ich nehme mal Ihren Arm. Tut das weh?<span class="zh">请您躺下。我拿一下您的胳膊。疼吗？</span></span><br><span class="who">Herr Köck：</span>
+        <span class="sent">Ja, ein bisschen.<span class="zh">疼，有一点。</span></span><br><span class="who">Doktor：</span>
+        <span class="sent">Und diese Bewegung? Geht das?<span class="zh">这样动呢？可以吗？</span></span><br><span class="who">Herr Köck：</span>
+        <span class="sent">Aua! Das tut so weh.<span class="zh">哎哟！太疼了。</span></span><br><span class="who">Doktor：</span>
+        <span class="sent">Ich muss Sie ins Krankenhaus schicken. Sie bekommen eine Überweisung. Ich gebe Ihnen auch noch ein Rezept. Nehmen Sie zwei Mal pro Tag eine Tablette gegen die Schmerzen.<span class="zh">我得把您送到医院去。您会拿到一张转诊单。我再给您开个处方。止痛药每天吃两次，一次一片。</span></span><br><span class="who">Herr Köck：</span>
+        <span class="sent">Okay, dann gehe ich gleich ins Krankenhaus.<span class="zh">好的，那我马上去医院。</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 10a 互动版 · Wer sagt was? Ordnen Sie die Aussagen zu. 谁说什么？</div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">1. „Ich bin total erkältet und krank.“</div>
+          <div class="opts"><button data-val="a">Foto A · der Mann mit Bauchschmerzen</button><button data-val="b">Foto B · die Frau mit Erkältung</button><button data-val="c">Foto C · der Mann mit Armschmerzen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto B。</b><span class="basis">原文依据（2.21）：„Das ist eine Erkältung, alle sind im Moment erkältet.“</span> 解析：官方 Lösungen 10a：B: 1, 6。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">2. „Ich kann den Arm nicht bewegen.“</div>
+          <div class="opts"><button data-val="a">Foto A · der Mann mit Bauchschmerzen</button><button data-val="b">Foto B · die Frau mit Erkältung</button><button data-val="c">Foto C · der Mann mit Armschmerzen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto C。</b><span class="basis">原文依据（2.22）：„Mein Arm tut weh, ich kann ihn nicht richtig bewegen.“</span> 解析：官方 Lösungen 10a：C: 2, 3。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">3. „Mein Arm tut sehr weh.“</div>
+          <div class="opts"><button data-val="a">Foto A · der Mann mit Bauchschmerzen</button><button data-val="b">Foto B · die Frau mit Erkältung</button><button data-val="c">Foto C · der Mann mit Armschmerzen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto C。</b><span class="basis">原文依据（2.22）：„Aua! Das tut so weh.“</span> 解析：官方 Lösungen 10a：C: 2, 3。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. „Mir ist so schlecht.“</div>
+          <div class="opts"><button data-val="a">Foto A · der Mann mit Bauchschmerzen</button><button data-val="b">Foto B · die Frau mit Erkältung</button><button data-val="c">Foto C · der Mann mit Armschmerzen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto A。</b><span class="basis">原文依据（2.20）：„Herr Doktor, ich habe Bauchschmerzen! Und mir ist so schlecht.“</span> 解析：官方 Lösungen 10a：A: 4, 5。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. „Ich habe Bauchschmerzen.“</div>
+          <div class="opts"><button data-val="a">Foto A · der Mann mit Bauchschmerzen</button><button data-val="b">Foto B · die Frau mit Erkältung</button><button data-val="c">Foto C · der Mann mit Armschmerzen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto A。</b><span class="basis">原文依据（2.20）：„ich habe Bauchschmerzen!“</span> 解析：官方 Lösungen 10a：A: 4, 5。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">6. „Ich muss immer husten und habe Fieber.“</div>
+          <div class="opts"><button data-val="a">Foto A · der Mann mit Bauchschmerzen</button><button data-val="b">Foto B · die Frau mit Erkältung</button><button data-val="c">Foto C · der Mann mit Armschmerzen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto B。</b><span class="basis">原文依据（2.21）：„Heute Morgen hatte ich 38,6.“ + „Müssen Sie oft husten? – Ja.“</span> 解析：官方 Lösungen 10a：B: 1, 6。</div>
+        </div>
+        <div class="qhead" style="margin-top:18px">✏️ 练习 10b 互动版 · Was müssen die Patienten tun? Was dürfen sie (nicht) tun? 病人们必须做什么、（不）被允许做什么？</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">7. „Essen Sie heute nichts.“</div>
+          <div class="opts"><button data-val="a">Foto A · der Mann mit Bauchschmerzen</button><button data-val="b">Foto B · die Frau mit Erkältung</button><button data-val="c">Foto C · der Mann mit Armschmerzen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto A。</b><span class="basis">原文依据（2.20）：„Essen Sie heute nichts. Aber Sie dürfen viel trinken.“</span> 解析：官方 Lösungen 10b：1A。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">8. „Sie müssen ins Krankenhaus gehen.“</div>
+          <div class="opts"><button data-val="a">Foto A · der Mann mit Bauchschmerzen</button><button data-val="b">Foto B · die Frau mit Erkältung</button><button data-val="c">Foto C · der Mann mit Armschmerzen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto C。</b><span class="basis">原文依据（2.22）：„Ich muss Sie ins Krankenhaus schicken.“</span> 解析：官方 Lösungen 10b：2C。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">9. „Rauchen Sie nicht!“</div>
+          <div class="opts"><button data-val="a">Foto A · der Mann mit Bauchschmerzen</button><button data-val="b">Foto B · die Frau mit Erkältung</button><button data-val="c">Foto C · der Mann mit Armschmerzen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto B。</b><span class="basis">原文依据（2.21）：„Und rauchen Sie nicht!“</span> 解析：官方 Lösungen 10b：3B。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">10. „Den Hustensaft müssen Sie abends nehmen.“</div>
+          <div class="opts"><button data-val="a">Foto A · der Mann mit Bauchschmerzen</button><button data-val="b">Foto B · die Frau mit Erkältung</button><button data-val="c">Foto C · der Mann mit Armschmerzen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto B。</b><span class="basis">原文依据（2.21）：„Ich gebe Ihnen ein Rezept für Hustensaft. Den müssen Sie abends nehmen.“</span> 解析：官方 Lösungen 10b：4B。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">11. „Sie dürfen kurz duschen, das geht.“</div>
+          <div class="opts"><button data-val="a">Foto A · der Mann mit Bauchschmerzen</button><button data-val="b">Foto B · die Frau mit Erkältung</button><button data-val="c">Foto C · der Mann mit Armschmerzen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto B。</b><span class="basis">原文依据（2.21）：„Kurz duschen, das geht.“</span> 解析：官方 Lösungen 10b：5B。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">12. „Sie dürfen viel trinken. Tee ist gut.“</div>
+          <div class="opts"><button data-val="a">Foto A · der Mann mit Bauchschmerzen</button><button data-val="b">Foto B · die Frau mit Erkältung</button><button data-val="c">Foto C · der Mann mit Armschmerzen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto A。</b><span class="basis">原文依据（2.20）：„Aber Sie dürfen viel trinken. Tee, Kamillentee ist gut.“</span> 解析：官方 Lösungen 10b：6A。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">13. „Mit Fieber dürfen Sie nicht baden oder Ihre Haare waschen.“</div>
+          <div class="opts"><button data-val="a">Foto A · der Mann mit Bauchschmerzen</button><button data-val="b">Foto B · die Frau mit Erkältung</button><button data-val="c">Foto C · der Mann mit Armschmerzen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto B。</b><span class="basis">原文依据（2.21）：„Mit Fieber dürfen Sie nicht baden oder Ihre Haare waschen.“</span> 解析：官方 Lösungen 10b：7B。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">14. „Nehmen Sie zweimal täglich eine Tablette gegen die Schmerzen.“</div>
+          <div class="opts"><button data-val="a">Foto A · der Mann mit Bauchschmerzen</button><button data-val="b">Foto B · die Frau mit Erkältung</button><button data-val="c">Foto C · der Mann mit Armschmerzen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto C。</b><span class="basis">原文依据（2.22）：„Nehmen Sie zwei Mal pro Tag eine Tablette gegen die Schmerzen.“</span> 解析：官方 Lösungen 10b：8C。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">15. „Sie dürfen nicht arbeiten. Bleiben Sie zu Hause.“</div>
+          <div class="opts"><button data-val="a">Foto A · der Mann mit Bauchschmerzen</button><button data-val="b">Foto B · die Frau mit Erkältung</button><button data-val="c">Foto C · der Mann mit Armschmerzen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Foto A。</b><span class="basis">原文依据（2.20）：„Sie dürfen nicht arbeiten. Bleiben Sie zu Hause.“</span> 解析：官方 Lösungen 10b：9A。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 10c 官方答案（用 müssen / nicht dürfen 写医嘱）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本原题：</b>1. Jonas (10 Jahre alt) hat Halsschmerzen. rausgehen, Tee trinken　2. Herr Schöpf hat Rückenschmerzen. joggen, Medikamente nehmen　3. Frau Fischer hat Kopfschmerzen. arbeiten, Tabletten nehmen<br>
+        <b>官方 Lösungen 10c：</b><br>
+        1. Du darfst nicht rausgehen. Du musst Tee trinken.<br>
+        2. Sie dürfen nicht joggen. Sie müssen Medikamente nehmen.<br>
+        3. Sie dürfen nicht arbeiten. Sie müssen Tabletten nehmen.</p>
+      </div>
+      <button class="detail-toggle">课本语法框（原样）· müssen – nicht dürfen – dürfen</button>
+      <div class="detail">
+        <p class="wordnet">Sie <b>müssen</b> im Bett bleiben.（必须）<br>
+        Sie <b>dürfen nicht</b> baden. Baden ist verboten.（禁止）<br>
+        Sie <b>dürfen</b> duschen. Duschen ist erlaubt.（允许）</p>
+      </div>
+    </article>
+    <p style="text-align:center;color:var(--sub);font-size:13.5px;margin:6px 0 0">📌 课本 S. 142 的 „Die Netzwerk-WG“（练习 14–16）是 hören und sehen 视频部分，按本系列惯例不收录；S. 139 练习 11 是课堂角色扮演（口头），句式已收进上方总结页的 Arzt/Patientin 部分。</p>
+  </section>
+  <section class="end-card">
+    <div class="end-emoji">🎉</div>
+    <p>Kapitel 8 完成！本章的健康话题（身体部位、看病对话、命令式与 dürfen / müssen / sollen）都过了一遍。</p>
+    <p class="end-next">下一章（Kapitel 9 „Meine Wohnung“）</p>
+  </section>
+  <footer>Netzwerk neu A1 · 第 8 章 Lesen &amp; Hören 精讲 · Margitta专研</footer>
+</main>
+<script>
+// 逐句点译
+document.querySelectorAll('.sent').forEach(function(s){
+  s.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('.sentplay')) return;
+    s.classList.toggle('open');
+  });
+});
+// 阅读朗读按钮（单音频管理）
+var curAudio = null, curBtn = null;
+function resetPlayBtn(btn){
+  btn.classList.remove('playing');
+  btn.querySelector('.tri').textContent = '▶';
+}
+document.querySelectorAll('.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var src = btn.getAttribute('data-src');
+    if (curBtn === btn && curAudio){
+      if (curAudio.paused){ curAudio.play(); btn.classList.add('playing'); btn.querySelector('.tri').textContent = '❚❚'; }
+      else { curAudio.pause(); resetPlayBtn(btn); }
+      return;
+    }
+    if (curAudio){ curAudio.pause(); }
+    if (curBtn){ resetPlayBtn(curBtn); }
+    curAudio = new Audio(src);
+    curBtn = btn;
+    btn.classList.add('playing');
+    btn.querySelector('.tri').textContent = '❚❚';
+    curAudio.addEventListener('ended', function(){ resetPlayBtn(btn); curAudio = null; curBtn = null; });
+    curAudio.play();
+  });
+});
+// 原版音频变速（仍为原版录音）
+document.querySelectorAll('.rate-row').forEach(function(row){
+  var card = row.closest('.card');
+  var audio = card ? card.querySelector('audio.orig') : null;
+  if (!audio) return;
+  // 同一卡有两条音频时（1.3/1.4），rate-row 紧跟其前一条音频
+  var prev = row.previousElementSibling;
+  if (prev && prev.tagName === 'AUDIO') audio = prev;
+  row.querySelectorAll('.rate-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      audio.playbackRate = parseFloat(b.getAttribute('data-rate'));
+      row.querySelectorAll('.rate-btn').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+    });
+  });
+});
+// 单选互动题：即时判对错
+document.querySelectorAll('.qitem').forEach(function(item){
+  var answer = item.getAttribute('data-answer');
+  var opts = item.querySelectorAll('.opts button');
+  var fb = item.querySelector('.feedback');
+  var an = item.querySelector('.analysis');
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (item.classList.contains('done')) return;
+      item.classList.add('done');
+      var val = btn.getAttribute('data-val');
+      opts.forEach(function(b){
+        b.disabled = true;
+        if (b.getAttribute('data-val') === answer) b.classList.add('right');
+      });
+      if (val === answer){
+        fb.textContent = '✓ 回答正确！';
+        fb.className = 'feedback ok';
+      } else {
+        btn.classList.add('wrong');
+        fb.textContent = '✗ 不对，看看下面的解析。';
+        fb.className = 'feedback no';
+      }
+      if (an) an.classList.add('open');
+    });
+  });
+});
+// 多选题检查（练习 8b）
+document.querySelectorAll('.qmulti').forEach(function(q){
+  var correct = q.getAttribute('data-correct').split(',');
+  var btn = q.querySelector('.check-btn');
+  var score = q.querySelector('.score');
+  var an = q.querySelector('.analysis');
+  btn.addEventListener('click', function(){
+    var got = 0, total = correct.length;
+    q.querySelectorAll('.mlist li').forEach(function(li){
+      var cb = li.querySelector('input[type=checkbox]');
+      var should = correct.indexOf(cb.value) >= 0;
+      li.classList.remove('right','wrong','missed');
+      if (cb.checked && should){ li.classList.add('right'); got++; }
+      else if (cb.checked && !should){ li.classList.add('wrong'); }
+      else if (!cb.checked && should){ li.classList.add('missed'); }
+    });
+    score.textContent = '答对 ' + got + ' / ' + total + ' 句（绿色 = 选对，黄色 = 漏选，红色 = 多选）';
+    score.classList.add('show');
+    if (an) an.classList.add('open');
+  });
+});
+
+// 逐句点读（句首 🔊 小喇叭；与整篇播放器互斥，点按钮不触发翻译展开）
+var sentAudio = null, sentBtn = null;
+function resetSentBtn(){ if (sentBtn){ sentBtn.classList.remove('playing'); sentBtn = null; } }
+document.querySelectorAll('.sentplay').forEach(function(b){
+  b.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (typeof curAudio !== 'undefined' && curAudio){ curAudio.pause(); if (curBtn) resetPlayBtn(curBtn); curAudio = null; curBtn = null; }
+    if (sentBtn === b && sentAudio){
+      if (sentAudio.paused){ sentAudio.play(); b.classList.add('playing'); }
+      else { sentAudio.pause(); b.classList.remove('playing'); }
+      return;
+    }
+    if (sentAudio){ sentAudio.pause(); }
+    resetSentBtn();
+    sentAudio = new Audio(b.getAttribute('data-src'));
+    sentBtn = b;
+    b.classList.add('playing');
+    sentAudio.addEventListener('ended', function(){ b.classList.remove('playing'); if (sentBtn === b){ sentAudio = null; sentBtn = null; } });
+    sentAudio.play();
+  });
+});
+// 「看答案与解析」入口：未作答也可点开（默认全部隐藏）
+document.querySelectorAll('.qitem, .qmulti').forEach(function(item){
+  var an = item.querySelector('.analysis');
+  if (!an) return;
+  var rb = document.createElement('button');
+  rb.className = 'reveal-btn';
+  rb.type = 'button';
+  rb.textContent = '👀 看答案与解析';
+  rb.addEventListener('click', function(){
+    an.classList.toggle('open');
+    if (item.classList.contains('qitem') && an.classList.contains('open')){
+      var ans = item.getAttribute('data-answer');
+      item.querySelectorAll('.opts button').forEach(function(b){
+        if (b.getAttribute('data-val') === ans) b.classList.add('right');
+      });
+    }
+  });
+  an.parentNode.insertBefore(rb, an);
+});
+// 展开 / 收起
+document.querySelectorAll('.detail-toggle').forEach(function(t){
+  t.addEventListener('click', function(){
+    var d = t.nextElementSibling;
+    if (d && d.classList.contains('detail')) d.classList.toggle('open');
+  });
+});
+// 模块导航
+var navBtns = document.querySelectorAll('#modnav button');
+navBtns.forEach(function(b){
+  b.addEventListener('click', function(){
+    navBtns.forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on');
+    var el = document.getElementById(b.getAttribute('data-go'));
+    if (el) el.scrollIntoView({behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
