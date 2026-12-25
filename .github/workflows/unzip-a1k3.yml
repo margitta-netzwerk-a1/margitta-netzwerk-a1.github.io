@@ -28,4 +28,5 @@ jobs:
           git add -A
           git status --short
           git commit -m "Add Netzwerk neu A1 Kapitel 3" || echo "Nothing to commit"
-          git push
+          git pull --rebase origin main
+          git push || (git pull --rebase origin main && git push)
