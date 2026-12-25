@@ -1,0 +1,28 @@
+name: Unpack A1 Kapitel 11
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip Kapitel 11 parts
+        run: |
+          unzip -o a1k11-part1.zip
+          unzip -o a1k11-part2.zip
+          rm a1k11-part1.zip a1k11-part2.zip
+          ls -R netzwerk-a1-kapitel11 | head -n 200
+          echo "FILES: $(find netzwerk-a1-kapitel11 -type f | wc -l)"
+      - name: Commit unpacked files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add netzwerk-a1-kapitel11
+          git status --short
+          git commit -m "Unpack Netzwerk neu A1 Kapitel 11 (104 files)" || echo "Nothing to commit"
+          git push
