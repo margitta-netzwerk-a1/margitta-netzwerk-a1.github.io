@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netzwerk neu A1 · Kapitel 11 „Die Jacke gefällt mir!“ · Lesen &amp; Hören 精讲</title>
+<style>
+:root{
+  --red:#DB2753; --red-d:#B81B41; --red-dd:#96122F; --red-deep:#74091F;
+  --teal:#1FA8A0; --orange:#F7941E; --orange-d:#E07B00; --yellow:#FFD98A;
+  --bg:#FDEEEC; --card:#FFFDF6; --ink:#2B2416; --sub:#6E6250; --line:#EFC9C2;
+  --cream:#FFF2EF; --mint:#FBE9E7; --shadow:0 6px 20px rgba(130,25,45,.14);
+  --top-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:env(safe-area-inset-bottom,0px)}
+button{font-family:inherit;cursor:pointer;border:none;background:none;min-height:2rem}
+a{color:inherit;text-decoration:none}
+img{display:block}
+/* ===== 顶栏（同 A2 单词带读站） ===== */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;color:#fff;background:linear-gradient(90deg,var(--red-deep) 0%,var(--red-dd) 22%,#CE1F47 55%,var(--red-dd) 85%,var(--red-deep) 100%);box-shadow:0 2px 10px rgba(116,9,31,.35)}
+.topbar-in{max-width:1160px;margin:0 auto;height:var(--top-h);display:flex;align-items:center;gap:12px;padding:0 18px}
+.brand-pill{background:#fff;color:var(--red-dd);font-weight:900;font-size:15px;border-radius:999px;padding:5px 14px;white-space:nowrap}
+.brand-pill .a1{color:var(--orange-d)}
+.topbar .tag{font-size:14.5px;font-weight:700;white-space:nowrap}
+.topbar .spacer{flex:1}
+.margitta{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.margitta img{width:34px;height:34px;flex:0 0 auto;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.margitta .pill{background:linear-gradient(180deg,#FFB02E,#F7941E);color:#fff;font-weight:900;font-size:14px;border-radius:999px;padding:6px 15px;box-shadow:0 3px 8px rgba(0,0,0,.22)}
+main{max-width:1160px;margin:0 auto;padding:calc(var(--top-h) + 26px) 20px 0}
+/* ===== 章首（同 A2 单元页头） ===== */
+.unit-head{text-align:center;padding:8px 6px 0}
+.unit-head .no{font-size:12.5px;font-weight:900;letter-spacing:2.5px;color:var(--red-dd)}
+.unit-head h1{font-size:clamp(28px,4.6vw,40px);font-weight:900;color:var(--red-deep);margin-top:10px;line-height:1.25}
+.unit-head .zh{font-size:17px;font-weight:700;color:var(--orange-d);margin-top:6px}
+.unit-head p{margin:14px auto 0;font-size:15px;color:#55403C;max-width:860px;line-height:1.85}
+.stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:20px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font-size:23px;color:var(--red-dd);font-weight:900}
+.stat span{font-size:13.5px;color:var(--sub)}
+.sec-title{font-size:clamp(23px,3.4vw,30px);font-weight:900;color:var(--red-deep);text-align:center;margin:44px 0 6px}
+.sec-sub{text-align:center;color:var(--sub);font-size:14px;margin-bottom:22px}
+/* ===== 五维横条（同 A2 站） ===== */
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;width:100%;max-width:1120px;margin:28px auto 0}
+.fcard{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%);border:3px solid var(--red);border-radius:16px;box-shadow:var(--shadow);padding:10px 10px 14px;text-align:center;overflow:hidden;transition:transform .22s ease,box-shadow .22s ease}
+.fcard:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 10px 26px rgba(130,25,45,.2)}
+.fcard img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:10px;background:var(--mint)}
+.fname{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 4px 0;line-height:1.35}
+.fname strong{font-size:17px;font-weight:900;color:var(--red-deep);letter-spacing:.02em}
+.fname span{font-size:13px;font-weight:400;color:var(--sub);line-height:1.35}
+@media(max-width:820px){
+  .five{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+  .fcard:last-child{grid-column:1/-1;width:calc((100% - 14px)/2);justify-self:center}
+  .fname strong{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.fcard{transition:none}.fcard:hover{transform:none}}
+.five .f{display:flex;align-items:stretch}
+.five .thumb{flex:0 0 138px;background:#fff;border-radius:16px 0 0 16px;padding:8px;display:flex}
+.five .thumb img{width:100%;height:100%;min-height:96px;object-fit:cover;border-radius:11px}
+.five .fbody{flex:1;background:linear-gradient(90deg,#CE1F47 0%,var(--red-dd) 55%,var(--red-deep) 100%);color:#fff;border-radius:0 16px 16px 0;padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
+.five .fbody h3{font-size:19px;font-weight:900;display:flex;align-items:baseline;gap:12px}
+.five .num{font-size:15px;font-weight:900;color:var(--yellow)}
+.five .fbody p{font-size:14.5px;margin-top:7px;opacity:.96;line-height:1.7}
+/* ===== 模块导航（同 A2 站） ===== */
+.modnav{position:sticky;top:var(--top-h);z-index:50;background:rgba(253,238,236,.96);backdrop-filter:blur(8px);margin:26px -20px 0;padding:12px 20px;display:flex;gap:9px;overflow-x:auto;scrollbar-width:none}
+.modnav::-webkit-scrollbar{display:none}
+.modnav button{flex:0 0 auto;padding:10px 18px;border-radius:999px;background:#fff;border:1.5px solid var(--red-d);font-size:15px;font-weight:700;color:var(--red-deep);min-height:44px;white-space:nowrap}
+.modnav button.on{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+.module{scroll-margin-top:calc(var(--top-h) + 72px)}
+.mod-head{margin:34px 2px 16px;text-align:center}
+.mod-head h2{font-size:25px;font-weight:900;color:var(--red-deep)}
+.mod-head .meta{color:var(--sub);font-size:14px;margin-top:6px;line-height:1.7;max-width:860px;margin-left:auto;margin-right:auto}
+.mod-head .meta b{color:var(--red-dd)}
+/* ===== 内容大卡（同 A2 站） ===== */
+.cards{display:flex;flex-direction:column;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);padding:22px 24px 24px;position:relative}
+.badge{display:inline-block;background:var(--red-dd);color:#fff;font-size:13px;font-weight:900;padding:6px 13px;border-radius:999px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.badge.orig{background:linear-gradient(180deg,#FFB02E,#F7941E)}
+.badge .star{color:#FFD23F}
+.card h3.ctitle{font-size:clamp(21px,3.6vw,26px);font-weight:900;line-height:1.35;color:var(--red-deep);margin-top:13px}
+.card .csub{font-size:14.5px;color:var(--sub);margin-top:5px;line-height:1.7}
+.task{margin-top:14px;background:var(--mint);border-radius:13px;padding:12px 15px;font-size:14.5px;line-height:1.75;color:#4A2126}
+.task b{color:var(--red-dd)}
+/* 原文与逐句对照 */
+.otext{margin-top:15px;font-size:16.5px;line-height:1.95}
+.otext .who{font-weight:900;color:var(--red-dd)}
+.sent{cursor:pointer;border-bottom:1.5px dotted #DCA9A2;border-radius:4px;padding:1px 1px}
+.sent:active{background:#FFE9E4}
+.sent .zh{display:none;font-size:14.5px;color:#8A5A00;background:#FFF2EF;border:1px solid #F3D2C8;border-radius:9px;padding:3px 10px;margin:3px 0 7px;line-height:1.6}
+.sent.open{background:#FFE9E4}
+.sent.open .zh{display:block}
+.hintline{font-size:12.5px;color:#B08A84;font-weight:700;margin-top:8px}
+/* 播放按钮（同 A2 站） */
+.btns{display:flex;gap:11px;margin-top:16px;flex-wrap:wrap}
+.play{background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:15.5px;font-weight:900;padding:12px 20px;border-radius:999px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 12px rgba(150,18,47,.3)}
+.play:active{filter:brightness(1.1)}
+.play.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.play .tri{font-size:12px}
+.passage{margin-top:16px;background:#FDF0F1;border:1.5px dashed #F2B8C4;border-radius:14px;padding:12px 14px}
+.passage-label{font-size:14px;font-weight:900;color:var(--red-dd);margin-bottom:9px}
+.passage .btns{margin-top:0}
+.sentplay{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:13px;border:none;cursor:pointer;vertical-align:middle;margin-right:5px;padding:0;box-shadow:0 2px 5px rgba(150,18,47,.3);flex:none}
+.sentplay:active{filter:brightness(1.15)}
+.sentplay.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.reveal-btn{margin-top:10px;background:#fff;border:1.5px solid var(--orange);color:var(--orange-d,#D97A06);font-weight:900;font-size:13.5px;border-radius:999px;padding:7px 16px;cursor:pointer}
+
+.audio-note{font-size:12.5px;color:#B08A84;font-weight:700;margin-top:9px}
+audio.orig{width:100%;margin-top:14px;height:44px}
+.rate-row{display:flex;gap:9px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.rate-row .rlab{font-size:13px;color:var(--sub);font-weight:700}
+.rate-btn{padding:7px 15px;border-radius:999px;background:#fff;border:1.5px solid var(--red-d);font-size:13.5px;font-weight:700;color:var(--red-deep);min-height:36px}
+.rate-btn.on{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+/* 互动题 */
+.quiz{margin-top:18px;border-top:1.5px dashed var(--line);padding-top:16px}
+.quiz .qhead{font-size:15.5px;font-weight:900;color:var(--red-dd);margin-bottom:6px}
+.qitem{padding:11px 0 4px}
+.qitem + .qitem{border-top:1px dashed #F6E0DA}
+.qstem{font-size:15.5px;font-weight:700;line-height:1.65}
+.qstem .de{font-weight:700}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.opts button{padding:9px 15px;border-radius:999px;background:#fff;border:1.5px solid #DCA9A2;border:1.5px solid #DCA9A2;font-size:14.5px;font-weight:700;color:var(--ink);min-height:42px}
+.opts button.right{background:var(--red-dd);border-color:var(--red-dd);color:#fff}
+.opts button.wrong{background:#C0392B;border-color:#C0392B;color:#fff}
+.opts button:disabled{opacity:.55;cursor:default}
+.opts button.right:disabled,.opts button.wrong:disabled{opacity:1}
+.feedback{font-size:14px;font-weight:900;margin-top:8px;display:none}
+.feedback.ok{display:block;color:var(--red-dd)}
+.feedback.no{display:block;color:#C0392B}
+.analysis{display:none;margin-top:9px;background:var(--cream);border:1px solid #F3D2C8;border-radius:13px;padding:12px 15px;font-size:14px;line-height:1.8;color:#55403C}
+.analysis.open{display:block}
+.analysis b{color:var(--red-deep)}
+.analysis .basis{color:#7A4d00}
+/* 多选题 */
+.qmulti .mlist{list-style:none;margin-top:8px}
+.qmulti .mlist li{padding:7px 10px;border-radius:10px;font-size:15px}
+.qmulti .mlist label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55}
+.qmulti input[type=checkbox]{width:19px;height:19px;margin-top:2px;accent-color:var(--red-dd);flex:0 0 auto}
+.qmulti li.right{background:var(--mint)}
+.qmulti li.wrong{background:#FDECEA}
+.qmulti li.missed{background:#FFE9E4}
+.check-btn{margin-top:12px;background:linear-gradient(180deg,#CE1F47,var(--red-dd));color:#fff;font-size:15px;font-weight:900;padding:11px 26px;border-radius:999px;min-height:46px;box-shadow:0 4px 12px rgba(150,18,47,.3)}
+.score{font-size:14.5px;font-weight:900;color:var(--red-dd);margin-top:10px;display:none}
+.score.show{display:block}
+/* 展开区（同 A2 站） */
+.detail-toggle{margin-top:16px;width:100%;padding:13px;border-radius:999px;border:2px solid var(--red-d);color:var(--red-dd);font-size:15.5px;font-weight:900;background:#fff;min-height:50px}
+.detail-toggle:active{background:var(--mint)}
+.detail{display:none;margin-top:15px;border-top:1.5px dashed var(--line);padding-top:15px}
+.detail.open{display:block}
+.detail h4{font-size:15px;font-weight:900;color:var(--red-dd);margin:16px 0 6px;display:flex;align-items:center;gap:7px}
+.detail h4:first-child{margin-top:0}
+.detail h4 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:0 0 auto}
+.detail p{font-size:14.5px;line-height:1.8;color:#45322E}
+table.vocab{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+table.vocab th{background:var(--mint);color:var(--red-deep);text-align:left;padding:8px 10px;font-weight:900;border:1px solid #F3D3D9}
+table.vocab td{padding:8px 10px;border:1px solid #F6E0DA;vertical-align:top;line-height:1.6}
+table.vocab td.de{font-weight:700;color:var(--red-deep);white-space:nowrap}
+.pat{margin-top:9px;background:#FFE9E4;border:1px solid #F2C4B8;border-radius:13px;padding:11px 14px}
+.pat .pde{font-size:15px;font-weight:900;color:#7A2436}
+.pat .pzh{font-size:13.5px;color:#6E4A44;margin-top:2px;line-height:1.65}
+.wordnet{font-size:14px;line-height:1.9;color:#45322E}
+.wordnet b{color:var(--red-dd)}
+.end-card{margin-top:40px;text-align:center;background:var(--card);border:1.5px solid var(--red-d);border-radius:20px;padding:32px 22px}
+.end-card h3{font-size:21px;font-weight:900;color:var(--red-deep)}
+.end-card p{color:var(--sub);font-size:14.5px;margin:9px 0 4px;line-height:1.75}
+/* ===== 页脚（同 A2 站） ===== */
+.foot{margin-top:56px;background:#3A3A3A;color:#EDEDED;text-align:center;padding:26px 18px}
+.foot .l1{font-size:14px;font-weight:700}
+.foot .l2{font-size:12.5px;color:#BDBDBD;margin-top:6px;line-height:1.7}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+@media(max-width:600px){
+  main{padding-left:14px;padding-right:14px}
+  .modnav{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
+  .topbar .tag{display:none}
+  .topbar-in{padding:0 12px;gap:8px}
+  .brand-pill{font-size:14px;padding:5px 11px}
+  .margitta .pill{font-size:13px;padding:6px 12px}
+  .margitta img{width:34px;height:34px}
+  .five .thumb{flex-basis:104px}
+  .five .fbody{padding:16px 18px}
+  .five .fbody h3{font-size:17px}
+  .five .fbody p{font-size:13.5px}
+  .stats{gap:18px}
+  .card{padding:18px 16px 20px}
+  table.vocab td.de{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.kbfig{margin:14px 0 8px}
+.kbfig img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.kbfig figcaption,.kbcaption{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.6}
+.kbrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px;margin:14px 0 4px}
+.kbrow figure{margin:0}
+.kbrow img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.kbrow figcaption{font-size:12.5px;color:var(--sub);margin-top:5px;text-align:center}
+.uline{display:inline-block;min-width:230px;border-bottom:2px solid #E5A3B4;height:.9em;vertical-align:bottom}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand-pill">Netzwerk neu <span class="a1">A1</span></span>
+    <span class="tag">第 11 章 · Lesen &amp; Hören 精讲</span>
+    <span class="spacer"></span>
+    <span class="margitta"><img src="assets/margitta-avatar.jpg" alt="Margitta"><span class="pill">Margitta专研</span></span>
+  </div>
+</header>
+<main class="wrap">
+  <section class="unit-head">
+    <div class="unit-kicker">NETZWERK NEU A1 · KAPITEL 11</div>
+    <h1>Kapitel 11 „Die Jacke gefällt mir!“<span class="h1sub">我喜欢这件夹克！ · Lesen &amp; Hören 精讲</span></h1>
+    <p class="unit-sub">课本第 184–193 页：谈服装、听懂赞美、讲过去的事、在店里买衣服、在百货商场找楼层——阅读逐句精讲 + 原版听力，每道题都有原文依据。</p>
+    <div class="unit-stats"><span>📖 2 篇阅读</span><span>🎧 7 组原版听力（11 轨）</span><span>✏️ 57 道互动小题</span><span>🔊 64 条逐句朗读</span></div>
+  </section>
+  <section class="five" aria-label="五维精讲">
+    <div class="fcard"><img src="assets/five-1.jpg" alt="朗读真人秀 Reading Show"><div class="fname"><strong>朗读真人秀</strong><span>Reading Show</span></div></div>
+    <div class="fcard"><img src="assets/five-2.jpg" alt="听力大侦探 Listening Detective"><div class="fname"><strong>听力大侦探</strong><span>Listening Detective</span></div></div>
+    <div class="fcard"><img src="assets/five-3.jpg" alt="语法小工坊 Grammar Workshop"><div class="fname"><strong>语法小工坊</strong><span>Grammar Workshop</span></div></div>
+    <div class="fcard"><img src="assets/five-4.jpg" alt="词汇探险家 Vocabulary Explorer"><div class="fname"><strong>词汇探险家</strong><span>Vocabulary Explorer</span></div></div>
+    <div class="fcard"><img src="assets/five-5.jpg" alt="句型游乐场 Sentence Playground"><div class="fname"><strong>句型游乐场</strong><span>Sentence Playground</span></div></div>
+  </section>
+  <nav class="modnav"><a href="#lesen">📖 阅读精讲</a><a href="#kuk">🧩 句式与语法</a><a href="#hoeren">🎧 听力精讲</a></nav>
+  <section id="lesen">
+    <h2 class="modtitle">📖 Lesen 阅读精讲<span class="modtitle-sub">逐句点读 · 逐句翻译 · 互动练习</span></h2>
+
+    <!-- 章首漫画 · S. 184–185 -->
+    <article class="card" id="comic">
+      <span class="badge">课本 S. 184–185 · 练习 1a/1b/2</span>
+      <h3 class="ctitle">Die Verabredung · 约会（章首漫画）</h3>
+      <p class="csub">Sehen Sie den Comic an. Welche Aussage passt wo? Ordnen Sie zu und vergleichen Sie.（请看漫画。哪个说法对应哪幅图？请配对并比较。）Hanna 和 Felix 晚上要去派对——之前先逛街、试衣服、喝咖啡。八幅图 A–H，十句话往里配。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s184-comic-a.jpg" alt="Comic Bild A · zu Hause am Tisch"><figcaption>Bild A</figcaption></figure>
+        <figure><img src="assets/kb-s184-comic-b.jpg" alt="Comic Bild B · Kleidung anprobieren"><figcaption>Bild B</figcaption></figure>
+        <figure><img src="assets/kb-s184-comic-c.jpg" alt="Comic Bild C · an der Rolltreppe"><figcaption>Bild C</figcaption></figure>
+      </div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s185-comic-d.jpg" alt="Comic Bild D · ein Kleid ansehen"><figcaption>Bild D</figcaption></figure>
+        <figure><img src="assets/kb-s185-comic-e.jpg" alt="Comic Bild E · an der Parfümtheke"><figcaption>Bild E</figcaption></figure>
+        <figure><img src="assets/kb-s185-comic-f.jpg" alt="Comic Bild F · jemanden treffen"><figcaption>Bild F</figcaption></figure>
+      </div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s185-comic-g.jpg" alt="Comic Bild G · im Café"><figcaption>Bild G</figcaption></figure>
+        <figure><img src="assets/kb-s185-comic-h.jpg" alt="Comic Bild H · auf der Party tanzen"><figcaption>Bild H</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 184–185 练习 1a 的八幅漫画，人物、场景与字母编号与原图一致（图 D 连衣裙上的价格牌 119,- € 也在）。</p>
+      <div class="task"><b>课本任务 1a：</b>Die Verabredung. Sehen Sie den Comic an. Welche Aussage passt wo? Ordnen Sie zu und vergleichen Sie.（约会。请看漫画。哪个说法对应哪幅图？请配对并比较。）</div>
+<div class="quiz">
+        <div class="qhead">✏️ 练习 1a 互动版 · Welche Aussage passt zu welchem Bild? 哪句话配哪幅图？</div>
+        <div class="qitem" data-answer="e">
+          <div class="qstem">1. „Das macht 119 Euro, bitte.“ 这句话出自哪幅图？</div>
+          <div class="opts"><button data-val="a">Bild A · zu Hause am Tisch（在家里餐桌旁）</button><button data-val="b">Bild B · im Geschäft Kleidung anprobieren（在店里试衣服）</button><button data-val="c">Bild C · im Kaufhaus an der Rolltreppe（在商场扶梯旁）</button><button data-val="d">Bild D · ein Kleid im Geschäft ansehen（在店里看连衣裙）</button><button data-val="e">Bild E · an der Parfümtheke（在香水柜台）</button><button data-val="f">Bild F · im Geschäft jemanden treffen（在店里遇见熟人）</button><button data-val="g">Bild G · im Café sitzen（坐在咖啡馆里）</button><button data-val="h">Bild H · auf einer Party tanzen（在派对上跳舞）</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild E。</b><span class="basis">官方依据：Lösungen 练习 1 的配对结果里，这句话归 Bild E。</span> 解析：结合图的内容判断——说话的场合（在家 / 试衣 / 结账 / 派对）就是最强的线索。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. „Ich freue mich auf heute Abend! Hm … Was ziehe ich nur an?!“ 这句话出自哪幅图？</div>
+          <div class="opts"><button data-val="a">Bild A · zu Hause am Tisch（在家里餐桌旁）</button><button data-val="b">Bild B · im Geschäft Kleidung anprobieren（在店里试衣服）</button><button data-val="c">Bild C · im Kaufhaus an der Rolltreppe（在商场扶梯旁）</button><button data-val="d">Bild D · ein Kleid im Geschäft ansehen（在店里看连衣裙）</button><button data-val="e">Bild E · an der Parfümtheke（在香水柜台）</button><button data-val="f">Bild F · im Geschäft jemanden treffen（在店里遇见熟人）</button><button data-val="g">Bild G · im Café sitzen（坐在咖啡馆里）</button><button data-val="h">Bild H · auf einer Party tanzen（在派对上跳舞）</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild A。</b><span class="basis">官方依据：Lösungen 练习 1 的配对结果里，这句话归 Bild A。</span> 解析：结合图的内容判断——说话的场合（在家 / 试衣 / 结账 / 派对）就是最强的线索。</div>
+        </div>
+        <div class="qitem" data-answer="d">
+          <div class="qstem">3. „Das Hemd und die Hose stehen Ihnen sehr gut!“ 这句话出自哪幅图？</div>
+          <div class="opts"><button data-val="a">Bild A · zu Hause am Tisch（在家里餐桌旁）</button><button data-val="b">Bild B · im Geschäft Kleidung anprobieren（在店里试衣服）</button><button data-val="c">Bild C · im Kaufhaus an der Rolltreppe（在商场扶梯旁）</button><button data-val="d">Bild D · ein Kleid im Geschäft ansehen（在店里看连衣裙）</button><button data-val="e">Bild E · an der Parfümtheke（在香水柜台）</button><button data-val="f">Bild F · im Geschäft jemanden treffen（在店里遇见熟人）</button><button data-val="g">Bild G · im Café sitzen（坐在咖啡馆里）</button><button data-val="h">Bild H · auf einer Party tanzen（在派对上跳舞）</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild D。</b><span class="basis">官方依据：Lösungen 练习 1 的配对结果里，这句话归 Bild D。</span> 解析：结合图的内容判断——说话的场合（在家 / 试衣 / 结账 / 派对）就是最强的线索。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">4. „Das T-Shirt ist doof, zu weit und viel zu lang. Ich muss einkaufen!“ 这句话出自哪幅图？</div>
+          <div class="opts"><button data-val="a">Bild A · zu Hause am Tisch（在家里餐桌旁）</button><button data-val="b">Bild B · im Geschäft Kleidung anprobieren（在店里试衣服）</button><button data-val="c">Bild C · im Kaufhaus an der Rolltreppe（在商场扶梯旁）</button><button data-val="d">Bild D · ein Kleid im Geschäft ansehen（在店里看连衣裙）</button><button data-val="e">Bild E · an der Parfümtheke（在香水柜台）</button><button data-val="f">Bild F · im Geschäft jemanden treffen（在店里遇见熟人）</button><button data-val="g">Bild G · im Café sitzen（坐在咖啡馆里）</button><button data-val="h">Bild H · auf einer Party tanzen（在派对上跳舞）</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild B。</b><span class="basis">官方依据：Lösungen 练习 1 的配对结果里，这句话归 Bild B。</span> 解析：结合图的内容判断——说话的场合（在家 / 试衣 / 结账 / 派对）就是最强的线索。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">5. „Hoffentlich finde ich hier etwas!“ 这句话出自哪幅图？</div>
+          <div class="opts"><button data-val="a">Bild A · zu Hause am Tisch（在家里餐桌旁）</button><button data-val="b">Bild B · im Geschäft Kleidung anprobieren（在店里试衣服）</button><button data-val="c">Bild C · im Kaufhaus an der Rolltreppe（在商场扶梯旁）</button><button data-val="d">Bild D · ein Kleid im Geschäft ansehen（在店里看连衣裙）</button><button data-val="e">Bild E · an der Parfümtheke（在香水柜台）</button><button data-val="f">Bild F · im Geschäft jemanden treffen（在店里遇见熟人）</button><button data-val="g">Bild G · im Café sitzen（坐在咖啡馆里）</button><button data-val="h">Bild H · auf einer Party tanzen（在派对上跳舞）</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild C。</b><span class="basis">官方依据：Lösungen 练习 1 的配对结果里，这句话归 Bild C。</span> 解析：结合图的内容判断——说话的场合（在家 / 试衣 / 结账 / 派对）就是最强的线索。</div>
+        </div>
+        <div class="qitem" data-answer="f">
+          <div class="qstem">6. „Oh, hallo! Was machst du denn hier?“ 这句话出自哪幅图？</div>
+          <div class="opts"><button data-val="a">Bild A · zu Hause am Tisch（在家里餐桌旁）</button><button data-val="b">Bild B · im Geschäft Kleidung anprobieren（在店里试衣服）</button><button data-val="c">Bild C · im Kaufhaus an der Rolltreppe（在商场扶梯旁）</button><button data-val="d">Bild D · ein Kleid im Geschäft ansehen（在店里看连衣裙）</button><button data-val="e">Bild E · an der Parfümtheke（在香水柜台）</button><button data-val="f">Bild F · im Geschäft jemanden treffen（在店里遇见熟人）</button><button data-val="g">Bild G · im Café sitzen（坐在咖啡馆里）</button><button data-val="h">Bild H · auf einer Party tanzen（在派对上跳舞）</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild F。</b><span class="basis">官方依据：Lösungen 练习 1 的配对结果里，这句话归 Bild F。</span> 解析：结合图的内容判断——说话的场合（在家 / 试衣 / 结账 / 派对）就是最强的线索。</div>
+        </div>
+        <div class="qitem" data-answer="d">
+          <div class="qstem">7. „Das ist aber schön! Und teuer! Egal, ich kaufe es.“ 这句话出自哪幅图？</div>
+          <div class="opts"><button data-val="a">Bild A · zu Hause am Tisch（在家里餐桌旁）</button><button data-val="b">Bild B · im Geschäft Kleidung anprobieren（在店里试衣服）</button><button data-val="c">Bild C · im Kaufhaus an der Rolltreppe（在商场扶梯旁）</button><button data-val="d">Bild D · ein Kleid im Geschäft ansehen（在店里看连衣裙）</button><button data-val="e">Bild E · an der Parfümtheke（在香水柜台）</button><button data-val="f">Bild F · im Geschäft jemanden treffen（在店里遇见熟人）</button><button data-val="g">Bild G · im Café sitzen（坐在咖啡馆里）</button><button data-val="h">Bild H · auf einer Party tanzen（在派对上跳舞）</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild D。</b><span class="basis">官方依据：Lösungen 练习 1 的配对结果里，这句话归 Bild D。</span> 解析：结合图的内容判断——说话的场合（在家 / 试衣 / 结账 / 派对）就是最强的线索。</div>
+        </div>
+        <div class="qitem" data-answer="g">
+          <div class="qstem">8. „Super T-Shirt.“ 这句话出自哪幅图？</div>
+          <div class="opts"><button data-val="a">Bild A · zu Hause am Tisch（在家里餐桌旁）</button><button data-val="b">Bild B · im Geschäft Kleidung anprobieren（在店里试衣服）</button><button data-val="c">Bild C · im Kaufhaus an der Rolltreppe（在商场扶梯旁）</button><button data-val="d">Bild D · ein Kleid im Geschäft ansehen（在店里看连衣裙）</button><button data-val="e">Bild E · an der Parfümtheke（在香水柜台）</button><button data-val="f">Bild F · im Geschäft jemanden treffen（在店里遇见熟人）</button><button data-val="g">Bild G · im Café sitzen（坐在咖啡馆里）</button><button data-val="h">Bild H · auf einer Party tanzen（在派对上跳舞）</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild G。</b><span class="basis">官方依据：Lösungen 练习 1 的配对结果里，这句话归 Bild G。</span> 解析：结合图的内容判断——说话的场合（在家 / 试衣 / 结账 / 派对）就是最强的线索。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">9. „Der Rock ist zu kurz. Und die Hose ist zu eng.“ 这句话出自哪幅图？</div>
+          <div class="opts"><button data-val="a">Bild A · zu Hause am Tisch（在家里餐桌旁）</button><button data-val="b">Bild B · im Geschäft Kleidung anprobieren（在店里试衣服）</button><button data-val="c">Bild C · im Kaufhaus an der Rolltreppe（在商场扶梯旁）</button><button data-val="d">Bild D · ein Kleid im Geschäft ansehen（在店里看连衣裙）</button><button data-val="e">Bild E · an der Parfümtheke（在香水柜台）</button><button data-val="f">Bild F · im Geschäft jemanden treffen（在店里遇见熟人）</button><button data-val="g">Bild G · im Café sitzen（坐在咖啡馆里）</button><button data-val="h">Bild H · auf einer Party tanzen（在派对上跳舞）</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild B。</b><span class="basis">官方依据：Lösungen 练习 1 的配对结果里，这句话归 Bild B。</span> 解析：结合图的内容判断——说话的场合（在家 / 试衣 / 结账 / 派对）就是最强的线索。</div>
+        </div>
+        <div class="qitem" data-answer="g">
+          <div class="qstem">10. „Ja, und du siehst auch toll aus!“ 这句话出自哪幅图？</div>
+          <div class="opts"><button data-val="a">Bild A · zu Hause am Tisch（在家里餐桌旁）</button><button data-val="b">Bild B · im Geschäft Kleidung anprobieren（在店里试衣服）</button><button data-val="c">Bild C · im Kaufhaus an der Rolltreppe（在商场扶梯旁）</button><button data-val="d">Bild D · ein Kleid im Geschäft ansehen（在店里看连衣裙）</button><button data-val="e">Bild E · an der Parfümtheke（在香水柜台）</button><button data-val="f">Bild F · im Geschäft jemanden treffen（在店里遇见熟人）</button><button data-val="g">Bild G · im Café sitzen（坐在咖啡馆里）</button><button data-val="h">Bild H · auf einer Party tanzen（在派对上跳舞）</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild G。</b><span class="basis">官方依据：Lösungen 练习 1 的配对结果里，这句话归 Bild G。</span> 解析：结合图的内容判断——说话的场合（在家 / 试衣 / 结账 / 派对）就是最强的线索。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 1a 官方答案（Lösungen · 完整配对）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>官方 Lösungen 1：</b>A2, B9+4, C5, D7+3, E1, F6, G10+8。<br>
+        也就是：图 A 是第 2 句；图 B 是第 9、4 句；图 C 是第 5 句；图 D 是第 7、3 句；图 E 是第 1 句；图 F 是第 6 句；图 G 是第 10、8 句。<b>图 H（派对跳舞）没有配到句子</b>——它是故事的结尾画面。<br>
+        <b>课本 1b：</b>Hören Sie zwei Gespräche. Welches Gespräch passt zu der Geschichte: 1 oder 2?（请听两段对话。哪段与这个故事相符：1 还是 2？）——到本页 Hören 01 完成，官方答案 Gespräch 2。</p>
+      </div>
+      <button class="detail-toggle">练习 2 提示 · Kleidung sammeln（收集服装词）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本 2a：</b>Welche Kleidung tragen Sie wann oder wo? Sammeln Sie Wörter aus 1a und ergänzen Sie mit dem Wörterbuch. Erzählen Sie dann.（您在什么时间、什么场合穿什么衣服？请收集 1a 中的词并用词典补充。然后请讲述。）课本词网的例子：<i>das Kleid</i> → beim Ausgehen；<i>der Pullover</i> → zu Hause；<i>der Anzug</i> → bei der Arbeit / in der Uni/Schule；<i>die Sportschuhe</i> → beim Sport。课本例句：<i>Bei der Arbeit trage ich meistens einen Anzug, aber keine Krawatte.</i><br>
+        <b>课本 2b：</b>Welche Wörter sind in anderen Sprachen ähnlich oder gleich? Sammeln Sie.（哪些词在其他语言里相似或相同？请收集。）课本给的开头：<i>das T-Shirt …</i></p>
+      </div>
+    </article>
+
+    <!-- Lesen 01 -->
+    <article class="card" id="lesen01">
+      <span class="badge">课本 S. 187 · 练习 5a</span>
+      <h3 class="ctitle">Die Reaktionen · 大家的反应（聊天记录）</h3>
+      <p class="csub">Lesen Sie die Nachrichten. Wem gefällt das T-Shirt, wem der Hut?（请读这些消息。谁喜欢 T 恤，谁喜欢帽子？）Andreas 在网上晒了新买的黑 T 恤和黑帽子，Susi、Jana、Timo 纷纷留言。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s187-andreas.jpg" alt="课本照片 · Andreas mit Hut und T-Shirt"><figcaption>Andreas 的帖子照片：„T-Shirt und Hut neu! 😎 #trendsetter #mode-mann“</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 187 练习 5a 中 Andreas 的照片：黑帽子 + 黑 T 恤。</p>
+      <p class="otext"><span class="who">Susi</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen01_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hey cool!<span class="zh">哇，太酷了！</span></span><br>
+        <span class="who">Andreas</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen01_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja, die Sachen habe ich vorgestern bestellt.<span class="zh">是啊，这些东西是我前天订的。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen01_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Hut hat schon im Internet super ausgesehen.<span class="zh">这顶帽子在网上看着就超级棒。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen01_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er ist heute angekommen.<span class="zh">它今天到了。</span></span><br>
+        <span class="who">Jana</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen01_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das T-Shirt habe ich gefunden und Andreas empfohlen.<span class="zh">这件 T 恤是我找到并推荐给 Andreas 的。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen01_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er hat es sofort gekauft, es ist ja schwarz.<span class="zh">他立刻就买了，它可是黑色的呀。</span></span><br>
+        <span class="who">Susi</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen01_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>@Jana Ja, das hast du schon erzählt.<span class="zh">@Jana 是啊，你已经说过了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen01_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>@Andreas Ich finde das T-Shirt cool, aber der Hut …!<span class="zh">@Andreas 我觉得 T 恤很酷，可那顶帽子嘛……！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen01_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sei nicht böse, aber du siehst ohne Hut besser aus!<span class="zh">别生气啊，但你不戴帽子更好看！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen01_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe auch schon online Klamotten gekauft, aber dann haben sie nicht gepasst.<span class="zh">我也在网上买过衣服，但后来都不合身。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen01_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe alles zurückgeschickt oder umgetauscht.<span class="zh">我把所有东西都退回去或者换掉了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen01_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das nervt!<span class="zh">真让人恼火！</span></span><br>
+        <span class="who">Timo</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen01_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>@Andreas Das hast du super gemacht!<span class="zh">@Andreas 你做得太棒了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen01_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wo hast du den Hut entdeckt?<span class="zh">你在哪儿发现这顶帽子的？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen01_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hast du viel bezahlt?<span class="zh">你花了很多钱吗？</span></span><br>
+        <span class="who">Andreas</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen01_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>@Susi Okay, ich habe verstanden, du findest den Hut doof.<span class="zh">@Susi 好吧，我懂了，你觉得帽子很蠢。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen01_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>@Timo 29,- €.<span class="zh">@Timo 29 欧元。</span></span></p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap11_Lesen01_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap11_Lesen01_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p><div class="quiz">
+        <div class="qhead">✏️ 练习 5a 互动版 · Lesen Sie die Nachrichten. 请读消息。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Wem gefällt das T-Shirt? 谁喜欢这件 T 恤？</div>
+          <div class="opts"><button data-val="a">Jana, Andreas und Susi</button><button data-val="b">nur Timo</button><button data-val="c">nur Susi</button><button data-val="d">Timo und Susi</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Jana, Andreas und Susi。</b><span class="basis">原文依据：Jana „Das T-Shirt habe ich gefunden und Andreas empfohlen.“；Susi „Ich finde das T-Shirt cool“。</span> 解析：官方 Lösungen 5a：das T-Shirt gefällt Jana, Andreas und Susi。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Wem gefällt der Hut? 谁喜欢这顶帽子？</div>
+          <div class="opts"><button data-val="a">Andreas und Timo</button><button data-val="b">Susi und Jana</button><button data-val="c">nur Susi</button><button data-val="d">niemandem</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Andreas und Timo。</b><span class="basis">原文依据：Timo „Das hast du super gemacht! Wo hast du den Hut entdeckt?“</span> 解析：Susi 恰恰相反——„du siehst ohne Hut besser aus“。官方 Lösungen 5a：der Hut gefällt Andreas und Timo。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Wann hat Andreas die Sachen bestellt? Andreas 是什么时候订的这些东西？</div>
+          <div class="opts"><button data-val="a">vorgestern</button><button data-val="b">gestern</button><button data-val="c">heute</button><button data-val="d">letzte Woche</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：vorgestern（前天）。</b><span class="basis">原文依据：„Ja, die Sachen habe ich vorgestern bestellt.“</span> 解析：heute 是 „Er ist heute angekommen.“（今天到货），别混。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Wie viel hat der Hut gekostet? 帽子花了多少钱？</div>
+          <div class="opts"><button data-val="a">29,- €</button><button data-val="b">19,- €</button><button data-val="c">39,- €</button><button data-val="d">49,90 €</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：29,- €。</b><span class="basis">原文依据：Andreas 回 Timo：„@Timo 29,- €.“</span> 解析：49,90 € 是练习 8 里那件 Pullover 的价格。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">5. Was sagt Susi über den Hut? Susi 对帽子说了什么？</div>
+          <div class="opts"><button data-val="a">Du siehst ohne Hut besser aus.</button><button data-val="b">Der Hut ist super.</button><button data-val="c">Der Hut ist zu teuer.</button><button data-val="d">Der Hut passt sehr gut.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Du siehst ohne Hut besser aus.（你不戴帽子更好看。）</b><span class="basis">原文依据：„Sei nicht böse, aber du siehst ohne Hut besser aus!“</span> 解析：Andreas 也听懂了：„du findest den Hut doof“。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 5b 原题与答案 · Partizipien markieren und die Regel ergänzen（标出分词并补全规则）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本原题 5b：</b>Lesen Sie die Nachrichten noch einmal und markieren Sie die Partizipien. Ergänzen Sie dann die Regel.（请再读一遍消息，标出第二分词，然后补全规则。）答案全部在上面 5a 的消息里：<br>
+        <b>Verben ohne Präfix（无前缀）：</b>finden → gefunden；kaufen → gekauft；passen → gepasst；machen → gemacht。<br>
+        <b>Verben mit Präfix, nicht trennbar（不可分前缀，不加 -ge-）：</b>bestellen → bestellt（课本例子）；empfehlen → empfohlen；erzählen → erzählt；entdecken → entdeckt；bezahlen → bezahlt；verstehen → verstanden。前缀：be-, emp(f)-, ent-, er-, ge-, ver-, zer-。<br>
+        <b>Verben mit Präfix, trennbar（可分前缀，加 -ge-）：</b>aussehen → ausgesehen；ankommen → angekommen；zurückschicken → zurückgeschickt；umtauschen → umgetauscht。前缀：ab-, an-, auf-, aus-, ein-, mit-, zu-, zurück- …<br>
+        规则一句话：可分动词的 -ge- 插在前缀和词干之间（an·ge·kommen），不可分动词完全不加 -ge-。语法表见本章 kurz und klar 板块。</p>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th>德语</th><th>词性</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">bestellen</td><td>动词</td><td>订购</td><td>die Sachen habe ich vorgestern bestellt</td></tr>
+          <tr><td class="de">empfehlen</td><td>动词</td><td>推荐</td><td>Das T-Shirt habe ich gefunden und Andreas empfohlen</td></tr>
+          <tr><td class="de">ankommen</td><td>动词（可分）</td><td>到达</td><td>Er ist heute angekommen</td></tr>
+          <tr><td class="de">zurückschicken</td><td>动词（可分）</td><td>退回、寄回</td><td>Ich habe alles zurückgeschickt</td></tr>
+          <tr><td class="de">umtauschen</td><td>动词（可分）</td><td>调换</td><td>oder umgetauscht</td></tr>
+          <tr><td class="de">entdecken</td><td>动词</td><td>发现</td><td>Wo hast du den Hut entdeckt?</td></tr>
+          <tr><td class="de">die Klamotten (Pl.)</td><td>名词（复数）</td><td>衣服（口语）</td><td>online Klamotten gekauft</td></tr>
+        </table>
+        <p style="line-height:1.95"><b>核心句式：</b>Die Sachen habe ich vorgestern bestellt.（东西我前天就订了。——完成时：habe … bestellt）/ Das hast du super gemacht!（你做得太棒了！）/ Sei nicht böse, aber …（别生气，不过……）</p>
+      </div>
+    </article>
+
+    <!-- 词汇卡 · S. 186 -->
+    <article class="card" id="vokabeln">
+      <span class="badge">课本 S. 186 · 练习 3a 与 4b</span>
+      <h3 class="ctitle">Wo kaufen Sie Kleidung? · 在哪里买衣服（服装词汇）</h3>
+      <p class="csub">Wo kaufen Sie Kleidung? Vergleichen Sie im Kurs.（您在哪里买衣服？请在课上比较。）五个买衣服的地方 + 十二件衣服，先认全，本章听力全要用。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s186-orte.jpg" alt="练习 3a · 五个买衣服的地方"><figcaption>练习 3a · A im Kleidergeschäft / B im Internet / C auf dem Markt / D im Kaufhaus / E im Secondhand-Laden</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 186 练习 3a 的五张照片，字母 A–E 与原图一致。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s186-kleidung.jpg" alt="练习 4b · 十二件衣服与名称"><figcaption>练习 4b · 十二件衣服（带名称）</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 186 练习 4b 的十二件衣服：das Kleid, der Rock, das Tuch, der Schal, das Hemd, das T-Shirt, die Stiefel, die Schuhe, das Sweatshirt, der Pullover, der Hut, die Mütze——图内名称已逐字核对。</p>
+      <div class="task"><b>课本任务 4b：</b>Variieren Sie das Gespräch von 4a.（请改编 4a 的对话。）——用上面十二件衣服替换对话里的 Mantel / Jacke / Hut / T-Shirt 练一遍；4a 对话原文与 welcher/dieser 规则在本页 Hören 03 的折叠里。</div>
+    </article>
+
+    <!-- Lesen 02 -->
+    <article class="card" id="lesen02">
+      <span class="badge">课本 S. 190–191 · 练习 12a/12b</span>
+      <h3 class="ctitle">Berlin, Berlin · 柏林，柏林（时尚之都小贴士）</h3>
+      <p class="csub">Lesen Sie zuerst den Infotext. Welche Überschrift passt?（请先读这篇信息型文本。哪个标题合适？）读完信息文本，再读 A–E 五则购物小贴士（In Berlin unterwegs）。</p>
+      <p class="otext"><span class="who">Infotext</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Berlin ist kreativ.<span class="zh">柏林充满创意。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Mode-Szene ist lebendig und individuell.<span class="zh">这里的时尚圈充满活力、个性十足。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>600 bis 800 Modedesigner haben ein eigenes Label und oft auch ein eigenes Geschäft.<span class="zh">600 到 800 位时装设计师拥有自己的品牌，常常还有自己的店铺。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Rund 1.000 Studenten gibt es an den neun Modeschulen.<span class="zh">九所时装学校里有大约 1000 名学生。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Es gibt hier 20.000 Künstler, 1.100 Firmen für Film- und Fernsehproduktionen, 500 Firmen für Musikproduktion, 2.700 Architekten, 400 Fotografen und 1.300 Design-Ateliers.<span class="zh">这里有 20000 名艺术家、1100 家影视制作公司、500 家音乐制作公司、2700 名建筑师、400 名摄影师和 1300 家设计工作室。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Für Mode- und Designfans ist Berlin auf jeden Fall sehr attraktiv.<span class="zh">对时尚与设计爱好者来说，柏林绝对非常有吸引力。</span></span></p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s190-berlin-a.jpg" alt="Tipp A · Schuhladen Trippen"><figcaption>A · Schuhladen Trippen</figcaption></figure>
+        <figure><img src="assets/kb-s190-berlin-b.jpg" alt="Tipp B · Tausche"><figcaption>B · Tausche</figcaption></figure>
+        <figure><img src="assets/kb-s190-berlin-c.jpg" alt="Tipp C · Aus Berlin"><figcaption>C · Aus Berlin</figcaption></figure>
+      </div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s191-berlin-d.jpg" alt="Tipp D · Hackesche Höfe"><figcaption>D · Hackesche Höfe</figcaption></figure>
+        <figure><img src="assets/kb-s191-berlin-e.jpg" alt="Tipp E · erfinderladen"><figcaption>E · Der erfinderladen</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 190–191 练习 12 的五张照片：A 红色高跟鞋造型（Trippen 鞋店）/ B 彩色包盖墙（Tausche）/ C „ausberlin“ 橱窗与电视塔 / D 哈克庭院 / E 发明者商店内景。课本页上的柏林地图是背景图，五则贴士的位置标在地图上（A、B 在米特与普伦茨劳尔贝格一带，C 在亚历山大广场旁，D 在哈克市场，E 在吕歇纳街）。</p>
+      <p class="otext"><span class="who">A · Schuhladen Trippen</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hier gibt es Schuhe in allen Formen und Farben – für Schuhfans und Individualisten.<span class="zh">这里有各种款式和颜色的鞋子——适合爱鞋人士和追求个性的人。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Schuhe sehen toll aus, sind bequem und nicht nur für eine Saison.<span class="zh">这些鞋子好看、舒适，而且不只穿一季。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie finden den Flagship-Store in den Hackeschen Höfen.<span class="zh">您可以在哈克庭院找到这家旗舰店。</span></span><br>
+        <span class="who">B · Tausche</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Taschen für alle, mit Variationen für alle.<span class="zh">适合所有人的包，人人都有不同款式。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zwölf verschiedene Taschen-Modelle in drei Größen und für jedes Modell viele verschiedene Deckel.<span class="zh">十二种不同的包型、三种尺寸，每个款式都有许多不同的包盖。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie wählen Ihre Tasche nach Wetter, Jahreszeit, Aktivität und und und.<span class="zh">您可以根据天气、季节、活动等等来挑选您的包。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Shop in Berlin ist am Helmholtzplatz.<span class="zh">柏林的这家店在亥姆霍兹广场。</span></span><br>
+        <span class="who">C · Aus Berlin</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie suchen originelle Geschenke?<span class="zh">您在找有创意的礼物吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Im Kaufhaus „Ausberlin“ kann man nur Sachen von Berliner Designern kaufen – für Männer, Frauen, Kinder.<span class="zh">在 „Ausberlin“ 百货商店只能买到柏林设计师的作品——男士、女士、儿童的都有。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Einfach für jeden.<span class="zh">简单说，适合每一个人。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kaufhaus „Ausberlin“, Karl-Liebknecht-Str. 17, gleich am Alexanderplatz!<span class="zh">„Ausberlin“ 百货，卡尔-李卜克内西街 17 号，就在亚历山大广场旁边！</span></span><br>
+        <span class="who">D · Hackesche Höfe</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Tolle Architektur, tolle Geschäfte, tolle Cafés – mehr kann man über die acht Höfe aus dem Jahr 1907 nicht sagen.<span class="zh">出色的建筑、出色的商店、出色的咖啡馆——关于这八座 1907 年的庭院，没什么可多说的了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Immer noch topaktuell!<span class="zh">至今依然超级时尚！</span></span><br>
+        <span class="who">E · Gibt es nicht? – Oh, doch! Der erfinderladen</span><br>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Gibt es nicht? – Oh, doch! Der erfinderladen.<span class="zh">不存在？——哦，当然有！发明者商店。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Lieben Sie Erfindungen und Gadgets?<span class="zh">您喜欢发明和小玩意儿吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Alles das gibt es im erfinderladen.berlin.<span class="zh">这一切在 erfinderladen.berlin 都能找到。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_Lesen02_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Praktische Dinge und Geschenke – für Freundinnen und Freunde, für Kinder und für sich selbst – finden Sie im Geschäft in der Lychener Str. 8 oder online.<span class="zh">实用的物品和礼物——送女朋友、男朋友、孩子，或送给自己的——您可以在吕歇纳街 8 号的店里或在网上找到。</span></span></p><p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p><div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap11_Lesen02_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap11_Lesen02_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p><div class="quiz">
+        <div class="qhead">✏️ 练习 12a 互动版 · Lesen Sie den Infotext und die Tipps. 请读文本与贴士。</div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">1. 练习 12a · Welche Überschrift passt zum Infotext? 哪个标题最适合信息文本？</div>
+          <div class="opts"><button data-val="a">Hauptstadt Berlin</button><button data-val="b">Trendstadt Berlin</button><button data-val="c">Berlin gestern und heute</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Trendstadt Berlin（潮流之都柏林）。</b><span class="basis">原文依据：全文只谈 Mode-Szene、Modedesigner、Design-Ateliers 等时尚与设计话题。</span> 解析：官方 Lösungen 12a：Trendstadt Berlin。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Wie viele Modedesigner haben ein eigenes Label? 有多少位设计师拥有自己的品牌？</div>
+          <div class="opts"><button data-val="a">600 bis 800</button><button data-val="b">rund 1.000</button><button data-val="c">20.000</button><button data-val="d">1.300</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：600 bis 800。</b><span class="basis">原文依据：„600 bis 800 Modedesigner haben ein eigenes Label und oft auch ein eigenes Geschäft.“</span> 解析：1.000 是时装学校的学生数，20.000 是艺术家数，1.300 是设计工作室数。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Wo ist der Flagship-Store vom Schuhladen Trippen? Trippen 鞋店的旗舰店在哪里？</div>
+          <div class="opts"><button data-val="a">in den Hackeschen Höfen</button><button data-val="b">gleich am Alexanderplatz</button><button data-val="c">am Helmholtzplatz</button><button data-val="d">in der Lychener Str. 8</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：in den Hackeschen Höfen。</b><span class="basis">原文依据（Tipp A）：„Sie finden den Flagship-Store in den Hackeschen Höfen.“</span> 解析：Alexanderplatz 是 Tipp C 的 Ausberlin；Helmholtzplatz 是 Tipp B 的 Tausche；Lychener Str. 8 是 Tipp E 的 erfinderladen。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Was kann man im Kaufhaus „Ausberlin“ kaufen? 在 „Ausberlin“ 百货能买到什么？</div>
+          <div class="opts"><button data-val="a">nur Sachen von Berliner Designern</button><button data-val="b">nur Schuhe</button><button data-val="c">nur Taschen mit vielen Deckeln</button><button data-val="d">nur Erfindungen und Gadgets</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：nur Sachen von Berliner Designern（只有柏林设计师的作品）。</b><span class="basis">原文依据（Tipp C）：„Im Kaufhaus „Ausberlin“ kann man nur Sachen von Berliner Designern kaufen“。</span> 解析：Erfindungen und Gadgets 是 Tipp E 的 erfinderladen。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 12b 官方答案 · Zu welchen Stichpunkten passen die Tipps?（贴士配关键词）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本原题 12b：</b>In Berlin unterwegs. Lesen Sie die Tipps. Zu welchen Stichpunkten passen sie? Sie finden nichts: Notieren Sie 0.（在柏林的路上。请读这些贴士。它们跟哪些关键词相配？如果找不到对应的，就写 0。）<br>
+        <b>官方 Lösungen 12b：</b>Architektur <b>D</b>；Taschen <b>B</b>；Kleidung <b>0</b>；Souvenirs/Geschenke <b>C, E</b>；Bilder <b>0</b>；Dinge für den Haushalt <b>0</b>；Schuhe <b>A</b>；Essen <b>D</b>；Möbel <b>0</b>；Bücher <b>0</b>；Ausstellungen <b>0</b>；Mode <b>A, B, (D)</b>。<br>
+        <b>课本 12c：</b>Welche zwei Orte möchten Sie besuchen? Recherchieren Sie eine neue Information dazu und präsentieren Sie sie im Kurs.（您想参观哪两个地点？请查询一条新信息并在课上展示。）——开放任务，自己动手查。</p>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <table class="vocab">
+          <tr><th>德语</th><th>词性</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">die Mode-Szene</td><td>名词（阴性）</td><td>时尚圈</td><td>Die Mode-Szene ist lebendig und individuell</td></tr>
+          <tr><td class="de">das Label, -s</td><td>名词（中性）</td><td>品牌、商标</td><td>ein eigenes Label</td></tr>
+          <tr><td class="de">bequem</td><td>形容词</td><td>舒适的</td><td>Die Schuhe sehen toll aus, sind bequem</td></tr>
+          <tr><td class="de">originell</td><td>形容词</td><td>有创意的、别致的</td><td>Sie suchen originelle Geschenke?</td></tr>
+          <tr><td class="de">die Erfindung, -en</td><td>名词（阴性）</td><td>发明</td><td>Lieben Sie Erfindungen und Gadgets?</td></tr>
+          <tr><td class="de">auf jeden Fall</td><td>短语</td><td>无论如何、绝对</td><td>ist Berlin auf jeden Fall sehr attraktiv</td></tr>
+        </table>
+        <p style="line-height:1.95"><b>核心句式：</b>Es gibt hier …（这里有……）/ Sie finden … in …（您可以在……找到……）/ … kann man nur … kaufen（在……只能买到……）</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="kuk-sec">
+    <!-- kurz und klar -->
+    <article class="card" id="kuk">
+      <span class="badge">课本 S. 193 · kurz und klar</span>
+      <h3 class="ctitle">本章重点句式与语法总结</h3>
+      <p class="csub">课本第 193 页 kurz und klar 的内容：Redemittel（交际句式）+ Grammatik（语法）。带 🔊 的句子都可以点读；带 „/“ 的句式录音读第一个版本；纯框架碎片（如 „Ich suche …“）照原页呈现、不配音。</p>
+      <p class="otext">
+        <br><span class="who">Redemittel · über Kleidung sprechen（谈论服装）</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sieh mal, der Mantel ist doch toll, oder?<span class="zh">你看，这件大衣很棒吧？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Welcher denn?<span class="zh">哪一件呢？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Na, dieser hier.<span class="zh">喏，就这件。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Findest du? Also, ich finde diese Jacke hier viel besser.<span class="zh">你觉得？嗯，我觉得这件夹克好多了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Welche Jacke meinst du? Diese?<span class="zh">你说哪件夹克？这件？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja, genau.<span class="zh">对，正是。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Oh ja, gut, dann nehme ich die Jacke.<span class="zh">哦好，那就买这件夹克吧。</span></span>
+        <br><span class="who">Redemittel · Gespräche beim Kleiderkauf führen — Verkäufer（售货员）</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kann ich Ihnen helfen?<span class="zh">我能为您效劳吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie gefällt Ihnen dieser Pullover?<span class="zh">您觉得这件毛衣怎么样？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Welche Größe haben/brauchen Sie?<span class="zh">您穿什么尺码？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Passt Ihnen der Pullover?<span class="zh">这件毛衣您穿着合身吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Diese Jacke passt/steht Ihnen gut.<span class="zh">这件夹克您穿着很合身、很适合您。</span></span>
+        <br><span class="who">Redemittel · Gespräche beim Kleiderkauf führen — Kunde（顾客）</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich suche einen Pullover.<span class="zh">我想买一件毛衣。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sehr gut. / Nicht so gut.<span class="zh">非常好。/ 不太好。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich glaube, L oder XL.<span class="zh">我觉得是 L 码或者 XL 码。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Nein, er ist zu klein/groß/eng/weit/kurz/lang.<span class="zh">不，它太小/太大/太紧/太宽/太短/太长了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Haben Sie ihn auch in L?<span class="zh">这件还有 L 码吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich weiß nicht. Grün gefällt mir nicht (so gut).<span class="zh">我不太确定。我不（太）喜欢绿色。</span></span>
+        <br><span class="who">Redemittel · sich im Kaufhaus orientieren（在商场里找方向）</span><br>
+        <span class="sent">Entschuldigung, wo finde/kriege ich …? / Wo gibt es …?</span><br>
+        <span class="sent">Ich suche … / Ich brauche … / Haben Sie …?</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich danke Ihnen. / Danke für Ihre Hilfe.<span class="zh">谢谢您。/ 谢谢您的帮助。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das gibt es im dritten/vierten/fünften/… Stock.<span class="zh">这个在三楼/四楼/五楼/……层。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Tut mir leid, das haben wir nicht.<span class="zh">很抱歉，这个我们没有。</span></span>
+        <br><span class="who">Grammatik · Verben mit Dativ 例句</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Pullover gefällt mir sehr gut.<span class="zh">我很喜欢这件毛衣。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Schuhe stehen ihm nicht.<span class="zh">这双鞋他穿着不好看。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap11_KuK_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Jacke passt ihr nicht.<span class="zh">这件夹克她穿着不合身。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读（合成音频，AI 配音，非原版录音）；点句子本身，展开 / 收起中文。</p>
+      <button class="detail-toggle">语法表 1（课本原样）· Interrogativartikel: Welcher? Welches? Welche?</button>
+      <div class="detail">
+        <p style="line-height:1.95">
+        <b>der Mantel：</b>Nominativ <b>Welcher?</b> · Akkusativ <b>Welchen?</b> · Dativ <b>Welchem?</b><br>
+        <b>das Kleid：</b>Nominativ <b>Welches?</b> · Akkusativ <b>Welches?</b> · Dativ <b>Welchem?</b><br>
+        <b>die Jacke：</b>Nominativ <b>Welche?</b> · Akkusativ <b>Welche?</b> · Dativ <b>Welcher?</b><br>
+        <b>die Schuhe：</b>Nominativ <b>Welche?</b> · Akkusativ <b>Welche?</b> · Dativ <b>Welchen?</b></p>
+      </div>
+      <button class="detail-toggle">语法表 2（课本原样）· Demonstrativartikel: dieser, dieses, diese</button>
+      <div class="detail">
+        <p style="line-height:1.95">
+        <b>Nominativ：</b>dieser (der) · dieses (das) · diese (die) · diese (Plural)<br>
+        <b>Akkusativ：</b>diesen (der) · dieses (das) · diese (die) · diese (Plural)<br>
+        <b>Dativ：</b>diesem (der) · diesem (das) · dieser (die) · diesen (Plural)<br>
+        词尾变化和定冠词 der/das/die 的变格一模一样：把 welcher/dieser 当成 „der 的亲戚“ 记最省力。</p>
+      </div>
+      <button class="detail-toggle">语法表 3（课本原样）· Verben mit Dativ + Personalpronomen im Dativ</button>
+      <div class="detail">
+        <p style="line-height:1.95">
+        <b>Verben mit Dativ：</b>gefallen · stehen · passen · helfen<br>
+        Der Pullover <b>gefällt mir</b> sehr gut. / Die Schuhe <b>stehen ihm</b> nicht. / Die Jacke <b>passt ihr</b> nicht. / Kann ich <b>Ihnen helfen</b>?<br>
+        <b>Personalpronomen im Dativ：</b>ich → <b>mir</b> · du → <b>dir</b> · er → <b>ihm</b> · es → <b>ihm</b> · sie → <b>ihr</b> · wir → <b>uns</b> · ihr → <b>euch</b> · sie → <b>ihnen</b> · Sie → <b>Ihnen</b></p>
+      </div>
+      <button class="detail-toggle">语法表 4（课本原样）· Partizip II: Verben mit Präfix</button>
+      <div class="detail">
+        <p style="line-height:1.95">
+        <b>trennbare Verben（可分）：</b>ankommen → ist <b>angekommen</b>；umtauschen → hat <b>umgetauscht</b>；anziehen → hat <b>angezogen</b>。可分前缀：ab-, an-, auf-, aus-, ein-, mit-, zu-, zurück- …<br>
+        <b>nicht trennbare Verben（不可分）：</b>bezahlen → hat <b>bezahlt</b>；empfehlen → hat <b>empfohlen</b>；erzählen → hat <b>erzählt</b>。不可分前缀：be-, emp(f)-, ent-, er-, ge-, ver-, zer-。<br>
+        判断窍门（练习 6a）：前缀<b>重读</b> → 可分（ÁNkommen）；前缀<b>不重读</b> → 不可分（beZÁHlen）。</p>
+      </div>
+      <button class="detail-toggle">语法要点速记（中文）</button>
+      <div class="detail">
+        <p style="line-height:1.95">
+        <b>1. gefallen / stehen / passen / helfen 接 Dativ</b>：东西是主语，人是第三格——„Die Jacke gefällt <b>mir</b>.“（夹克让我喜欢 = 我喜欢夹克）。别说 „Ich gefalle die Jacke“。<br>
+        <b>2. welcher 与 dieser 同步变格</b>：问 „Welcher Mantel?“ 答 „Dieser hier.“；宾格阳性最特殊：Welch<b>en</b>? – dies<b>en</b>。<br>
+        <b>3. Partizip II 与前缀</b>：可分动词 ge 夹中间（zurück<b>ge</b>schickt），不可分动词没有 ge（bestellt, empfohlen）；sein 类移动/变化动词用 sein（ist angekommen）。<br>
+        <b>4. 尺码与试穿动词</b>：Welche Größe haben Sie? – Ich glaube, L oder XL. 试穿是 anprobieren / anziehen：„Probieren Sie ihn doch mal an.“</p>
+      </div>
+    </article>
+  </section>
+  <section id="hoeren">
+    <h2 class="modtitle">🎧 Hören 听力精讲<span class="modtitle-sub">原版录音 · 原文与答案都藏在折叠里，先听再看</span></h2>
+
+    <!-- Hören 01 -->
+    <article class="card" id="hoeren01">
+      <span class="badge">课本 S. 184 · 练习 1b · 录音 2.46–2.47</span>
+      <h3 class="ctitle">Zwei Gespräche auf der Party · 派对上的两段对话（原版录音）</h3>
+      <p class="csub">Hören Sie zwei Gespräche. Welches Gespräch passt zu der Geschichte: 1 oder 2?（请听两段对话。哪段与（漫画）故事相符：1 还是 2？）Lena 来到 Hanna 和 Felix 的派对，先夸 Hanna 的裙子，再注意到 Felix 的 T 恤。</p>
+      <div class="task"><b>课本任务 1b：</b>Hören Sie zwei Gespräche. Welches Gespräch passt zu der Geschichte: 1 oder 2?（请听两段对话。哪段对话与这个故事相符：1 还是 2？）</div>
+<p class="otext"><span class="who">Gespräch 1（原版录音 2.46）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap11_Audio_11-1_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 Gespräch 1 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><span class="sent">Lena: Hallo Hanna, hallo Felix. Alles klar?<span class="zh">Lena：Hanna、Felix，你们好。都好吗？</span></span>
+        <span class="sent">Hanna: Hallo Lena! Ja, alles klar. Die Party ist toll!<span class="zh">Hanna：你好，Lena！都好。派对太棒了！</span></span>
+        <span class="sent">Felix: Ja, danke für die Einladung!<span class="zh">Felix：是啊，谢谢邀请！</span></span>
+        <span class="sent">Lena: Wow, Hanna, das Kleid ist echt schön!<span class="zh">Lena：哇，Hanna，这条裙子真漂亮！</span></span>
+        <span class="sent">Hanna: Danke – es ist ganz neu!<span class="zh">Hanna：谢谢——是全新的！</span></span></p></div><p class="otext"><span class="who">Gespräch 2（原版录音 2.47）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap11_Audio_11-2_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 Gespräch 2 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><span class="sent">Lena: Hallo Hanna, hallo Felix. Alles klar?<span class="zh">Lena：Hanna、Felix，你们好。都好吗？</span></span>
+        <span class="sent">Hanna: Hallo Lena! Ja, alles klar. Die Party ist toll!<span class="zh">Hanna：你好，Lena！都好。派对太棒了！</span></span>
+        <span class="sent">Felix: Ja, danke für die Einladung!<span class="zh">Felix：是啊，谢谢邀请！</span></span>
+        <span class="sent">Lena: Oh, dein T-Shirt, neu? Das sieht schon etwas alt aus, oder?<span class="zh">Lena：哦，你的 T 恤，新买的？它看起来已经有点旧了，是吧？</span></span>
+        <span class="sent">Felix: Ja, stimmt! Ich war extra noch einkaufen, ein neues T-Shirt! Es ist da hinten in der Tüte …<span class="zh">Felix：对，没错！我还特意去买了，一件新 T 恤！它在后面的袋子里……</span></span>
+        <span class="sent">Hanna: Aber: Das T-Shirt muss warten … Felix und ich wollen tanzen.<span class="zh">Hanna：不过，T 恤得等等……Felix 和我想跳舞。</span></span>
+        <span class="sent">Lena: Ach so … Na dann, viel Spaß!<span class="zh">Lena：哦，这样啊……那好，玩得开心！</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 1b 互动版 · Hören Sie zwei Gespräche. 请听两段对话。</div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">1. 练习 1b · Welches Gespräch passt zu der Geschichte in 1a? 哪段对话与 1a 的故事相符？</div>
+          <div class="opts"><button data-val="a">Gespräch 1</button><button data-val="b">Gespräch 2</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Gespräch 2。</b><span class="basis">原文依据：Gespräch 2 里 Lena 说 Felix 的 T 恤 „sieht schon etwas alt aus“，Felix 说新 T 恤还在袋子里——正对应漫画图 B 里 Felix 拿着白色 T 恤试穿的画面。</span> 解析：官方 Lösungen 1b：Gespräch 2。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Was ist bei Hanna ganz neu? Hanna 有什么是全新的？</div>
+          <div class="opts"><button data-val="a">das Kleid</button><button data-val="b">die Jacke</button><button data-val="c">das T-Shirt</button><button data-val="d">der Hut</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：das Kleid。</b><span class="basis">原文依据（Gespräch 1）：„Wow, Hanna, das Kleid ist echt schön! – Danke – es ist ganz neu!“</span> 解析：本章标题句 „Die Jacke gefällt mir!“ 里的 Jacke 是干扰项。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Was hat Felix extra gekauft? Felix 特意去买了什么？</div>
+          <div class="opts"><button data-val="a">ein neues T-Shirt</button><button data-val="b">ein neues Kleid</button><button data-val="c">eine neue Jacke</button><button data-val="d">einen neuen Hut</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：ein neues T-Shirt。</b><span class="basis">原文依据（Gespräch 2）：„Ich war extra noch einkaufen, ein neues T-Shirt!“</span> 解析：注意 extra（特意地）这个词。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Wo ist das neue T-Shirt von Felix? Felix 的新 T 恤在哪里？</div>
+          <div class="opts"><button data-val="a">da hinten in der Tüte</button><button data-val="b">zu Hause im Schrank</button><button data-val="c">noch im Geschäft</button><button data-val="d">im Auto</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：da hinten in der Tüte（在后面的袋子里）。</b><span class="basis">原文依据（Gespräch 2）：„Es ist da hinten in der Tüte …“</span> 解析：所以 Hanna 说 „Das T-Shirt muss warten“——先跳舞，衣服回头再换。</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Hören 02 -->
+    <article class="card" id="hoeren02">
+      <span class="badge">课本 S. 186 · 练习 3b · 录音 2.48</span>
+      <h3 class="ctitle">Ich brauche was Neues! · 我需要新衣服！（原版录音）</h3>
+      <p class="csub">Hören Sie das Gespräch. Wo will Andreas Kleidung kaufen?（请听对话。Andreas 想在哪里买衣服？）</p>
+      <div class="task"><b>课本任务 3b：</b>Hören Sie das Gespräch. Wo will Andreas Kleidung kaufen?（请听对话。Andreas 想在哪里买衣服？）</div>
+<p class="otext"><span class="who">Übung 3b · Online shoppen（原版录音 2.48）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap11_Audio_11-3_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><span class="sent">Andreas: Mensch, ich brauche echt was Neues zum Anziehen.<span class="zh">Andreas：天哪，我真的需要新衣服穿。</span></span>
+        <span class="sent">Jana: Schau doch mal im Internet unter www.topanziehen.de, da gibt’s super Sachen.<span class="zh">Jana：你去网上看看 www.topanziehen.de，那儿有超棒的东西。</span></span>
+        <span class="sent">Andreas: Gut, dann mach ich das gleich mal. www.topanziehen.de, gut, Herren … Oh, echt cool.<span class="zh">Andreas：好，我马上看。www.topanziehen.de，好，男士……哦，真酷。</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 3b 互动版 · Wo will Andreas Kleidung kaufen? Andreas 想去哪儿买？</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. 练习 3b · Wo will Andreas Kleidung kaufen? Andreas 想在哪里买衣服？</div>
+          <div class="opts"><button data-val="a">im Internet unter www.topanziehen.de</button><button data-val="b">im Kleidergeschäft</button><button data-val="c">auf dem Markt</button><button data-val="d">im Secondhand-Laden</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im Internet unter www.topanziehen.de。</b><span class="basis">原文依据：„Schau doch mal im Internet unter www.topanziehen.de, da gibt’s super Sachen.“</span> 解析：官方 Lösungen 3b：im Internet unter www.topanziehen.de。其他三个选项是练习 3a 照片里的地方。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Was braucht Andreas? Andreas 需要什么？</div>
+          <div class="opts"><button data-val="a">etwas Neues zum Anziehen</button><button data-val="b">ein neues Handy</button><button data-val="c">ein Geschenk für Jana</button><button data-val="d">neue Sportschuhe</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：etwas Neues zum Anziehen（一件新衣服）。</b><span class="basis">原文依据：„Mensch, ich brauche echt was Neues zum Anziehen.“</span> 解析：zum Anziehen = 用来穿的（东西）。</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Hören 03 -->
+    <article class="card" id="hoeren03">
+      <span class="badge">课本 S. 186 · 练习 3c/3d/4a · 录音 2.49–2.50</span>
+      <h3 class="ctitle">Wer findet was gut? · 谁觉得什么好？（原版录音）</h3>
+      <p class="csub">Andreas 和 Jana 在 www.topanziehen.de 上继续挑：Hören Sie weiter und notieren Sie. Wer findet was gut?（请继续听并记录。谁觉得什么好？）两个人的口味完全相反——Andreas 只爱黑色，Jana 嫌他无聊。最后听结尾（3d）：Was bestellt Andreas?（Andreas 订购了什么？）</p>
+      <div class="task"><b>课本任务 3c：</b>Hören Sie weiter und notieren Sie. Wer findet was gut?（请继续听并做记录。谁觉得什么好？）<b>3d：</b>Hören Sie das Ende des Gesprächs. Was bestellt Andreas?（请听对话的结尾。Andreas 订购了什么？）</div>
+<p class="otext"><span class="who">Übung 3c · Im Online-Shop stöbern（原版录音 2.49）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap11_Audio_11-4_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 Übung 3c 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><span class="sent">Jana: Hab’ ich doch gesagt. Hier, dieses T-Shirt ist doch total schön.<span class="zh">Jana：我早就说了。看，这件 T 恤特别好看。</span></span>
+        <span class="sent">Andreas: Welches?<span class="zh">Andreas：哪件？</span></span>
+        <span class="sent">Jana: Das T-Shirt ganz rechts in Schwarz.<span class="zh">Jana：最右边的那件，黑色的。</span></span>
+        <span class="sent">Andreas: Ja, stimmt, das ist ganz gut. Und wie wäre dieses Hemd hier? Das sieht doch toll aus.<span class="zh">Andreas：嗯，没错，那件挺好。那这件衬衫怎么样？看起来很棒。</span></span>
+        <span class="sent">Jana: Also wirklich nicht, das ist ja schrecklich.<span class="zh">Jana：真的不行，那件太难看了。</span></span>
+        <span class="sent">Andreas: Also, ich find’s gut.<span class="zh">Andreas：嗯，我觉得挺好。</span></span>
+        <span class="sent">Jana: Aber hier, schau mal, der Pullover ist doch toll.<span class="zh">Jana：但你看，这件毛衣很棒吧。</span></span>
+        <span class="sent">Andreas: Welcher?<span class="zh">Andreas：哪件？</span></span>
+        <span class="sent">Jana: Dieser hier.<span class="zh">Jana：这件。</span></span>
+        <span class="sent">Andreas: Der? Blau, rot, grün? Nee, der ist viel zu bunt. Das mag ich nicht.<span class="zh">Andreas：那件？蓝、红、绿？不，太花哨了。我不喜欢。</span></span>
+        <span class="sent">Jana: Ja, ja. Du magst immer nur schwarz oder grau.<span class="zh">Jana：是是是。你总是只喜欢黑色或灰色。</span></span>
+        <span class="sent">Andreas: Ja, warum nicht? Wow, hier diese Hose. Super, oder?<span class="zh">Andreas：是啊，为什么不呢？哇，这条裤子。超棒，是吧？</span></span>
+        <span class="sent">Jana: Also, ich weiß nicht, die ist ja auch wieder schwarz. Das finde ich echt langweilig. Geh mal weiter runter. Hier, schau mal, die Jeans. Die sieht gut aus.<span class="zh">Jana：嗯，我不知道，那条又是黑的。我觉得真没意思。往下翻。这里，看这条牛仔裤。看起来不错。</span></span>
+        <span class="sent">Andreas: Welche meinst du? Diese hier? Nee, die mag ich überhaupt nicht.<span class="zh">Andreas：你说哪条？这条？不，我一点也不喜欢。</span></span>
+        <span class="sent">Jana: Hose, Pulli, T-Shirt … Was suchst du eigentlich?<span class="zh">Jana：裤子、毛衣、T 恤……你到底在找什么？</span></span>
+        <span class="sent">Andreas: Ach, keine Ahnung. Ich brauche einfach mal wieder was Neues. Ich meine irgendwas Cooles …<span class="zh">Andreas：唉，不知道。我就是需要点新东西了。我是说，随便什么酷的东西……</span></span></p></div><p class="otext"><span class="who">Übung 3d · Die Entscheidung（原版录音 2.50）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap11_Audio_11-5_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 Übung 3d 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><span class="sent">Andreas: Sieh mal, der Mantel ist doch toll, oder?<span class="zh">Andreas：你看，这件大衣很棒吧？</span></span>
+        <span class="sent">Jana: Welcher Mantel?<span class="zh">Jana：哪件大衣？</span></span>
+        <span class="sent">Andreas: Na, dieser hier.<span class="zh">Andreas：喏，这件。</span></span>
+        <span class="sent">Jana: Findest du? Also, ich finde diese Jacke hier viel besser.<span class="zh">Jana：你觉得？我觉得旁边这件夹克好多了。</span></span>
+        <span class="sent">Andreas: Welche Jacke meinst du? Diese? Nein, die ist nicht schön.<span class="zh">Andreas：你说哪件夹克？这件？不，不好看。</span></span>
+        <span class="sent">Jana: Ach, Andreas! Du findest echt gar nichts schön!<span class="zh">Jana：唉，Andreas！你真是什么都看不上！</span></span>
+        <span class="sent">Andreas: Quatsch! Schau mal: Wie findest du diesen Hut hier? Der ist super! Und dann brauche ich noch ein T-Shirt in Schwarz. So, Hut und T-Shirt in den Warenkorb und zur Kasse gehen. Fertig!<span class="zh">Andreas：胡说！你看：你觉得这顶帽子怎么样？超棒！然后我还需要一件黑 T 恤。好，帽子和 T-Shirt 放进购物车，去结账。搞定！</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 3c/3d 互动版 · Wer findet was gut? 谁觉得什么好？</div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">1. Das T-Shirt in Schwarz findet ___ gut. 黑色 T 恤，谁觉得好？</div>
+          <div class="opts"><button data-val="a">Andreas</button><button data-val="b">Jana</button><button data-val="c">beide (Andreas und Jana)</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：beide (Andreas und Jana)。</b><span class="basis">原文依据：Jana „dieses T-Shirt ist doch total schön“；Andreas „Ja, stimmt, das ist ganz gut.“</span> 解析：官方 Lösungen 3c：das T-Shirt (in Schwarz) 同时出现在 Andreas 和 Jana 名下。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Das Hemd findet ___ gut. 衬衫，谁觉得好？</div>
+          <div class="opts"><button data-val="a">Andreas</button><button data-val="b">Jana</button><button data-val="c">beide (Andreas und Jana)</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Andreas。</b><span class="basis">原文依据：Andreas „Und wie wäre dieses Hemd hier? Das sieht doch toll aus.“</span> 解析：Jana 的评价是 „das ist ja schrecklich“。官方 Lösungen 3c：Andreas – das Hemd。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">3. Den Pullover findet ___ gut. 毛衣，谁觉得好？</div>
+          <div class="opts"><button data-val="a">Andreas</button><button data-val="b">Jana</button><button data-val="c">beide (Andreas und Jana)</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Jana。</b><span class="basis">原文依据：Jana „der Pullover ist doch toll“。</span> 解析：Andreas 嫌它 „viel zu bunt“。官方 Lösungen 3c：Jana – der Pullover。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. Die Hose in Schwarz findet ___ gut. 黑裤子，谁觉得好？</div>
+          <div class="opts"><button data-val="a">Andreas</button><button data-val="b">Jana</button><button data-val="c">beide (Andreas und Jana)</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Andreas。</b><span class="basis">原文依据：Andreas „Wow, hier diese Hose. Super, oder?“</span> 解析：Jana 嫌 „auch wieder schwarz … langweilig“。官方 Lösungen 3c：Andreas – die Hose (in Schwarz)。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">5. Die Jeans findet ___ gut. 牛仔裤，谁觉得好？</div>
+          <div class="opts"><button data-val="a">Andreas</button><button data-val="b">Jana</button><button data-val="c">beide (Andreas und Jana)</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Jana。</b><span class="basis">原文依据：Jana „Hier, schau mal, die Jeans. Die sieht gut aus.“</span> 解析：Andreas „die mag ich überhaupt nicht“。官方 Lösungen 3c：Jana – die Jeans。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">6. 练习 3d · Was bestellt Andreas am Ende? Andreas 最后订购了什么？</div>
+          <div class="opts"><button data-val="a">einen Hut und ein T-Shirt in Schwarz</button><button data-val="b">einen Mantel und eine Jacke</button><button data-val="c">ein Hemd und eine Hose in Schwarz</button><button data-val="d">nur einen Hut</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：einen Hut und ein T-Shirt in Schwarz。</b><span class="basis">原文依据（2.50）：„So, Hut und T-Shirt in den Warenkorb und zur Kasse gehen. Fertig!“</span> 解析：官方 Lösungen 3d：einen Hut und ein T-Shirt (in Schwarz)。这也正是 Lesen 01 里他晒出来的两件。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 4a 原题与规则 · Die Entscheidung（课本 S. 186 原文 + welcher/dieser 表）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本原题 4a：</b>Die Entscheidung. Lesen Sie das Gespräch und ergänzen Sie die Regel.（做决定。请读对话并补全规则。）对话就是上面 2.50 的原文（Sieh mal, der Mantel ist doch toll, oder? …）。<br>
+        <b>课本语法框（原样，含待填空）：</b>Welcher? – dieser：der Mantel — Nominativ ______ ______ / Akkusativ Welchen? ______；das Kleid — Welches? dieses / Welches? dieses；die Jacke — Welche? diese / ______ ______；die Schuhe — Welche? diese / Welche? diese。<br>
+        <b>官方 Lösungen 4a：</b>Welcher? − <b>dieser</b>；<b>diesen</b>；Welche? – <b>diese</b>。即：der Mantel 主格 Welcher? – dieser，宾格 Welchen? – diesen；die Jacke 宾格 Welche? – diese。完整变格表见 kurz und klar 板块。</p>
+      </div>
+    </article>
+
+    <!-- Hören 04 -->
+    <article class="card" id="hoeren04">
+      <span class="badge">课本 S. 187 · 练习 6 · 录音 2.51–2.52</span>
+      <h3 class="ctitle">Betonung von Verben mit Präfix · 带前缀动词的重音（原版录音）</h3>
+      <p class="csub">发音练习：三对动词，每对里一个前缀重读、一个不重读。先听 2.51 判断哪个动词可分，再听 2.52 的完成时例句跟读。</p>
+      <div class="task"><b>课本任务 6a：</b>Betonung von Verben mit Präfix. Hören Sie. Was ist betont? Markieren Sie und kreuzen Sie an.（带前缀动词的重音。请听。哪里是重音？请标出并打叉。）<b>6b：</b>Hören Sie und sprechen Sie nach.（请听并跟读。）</div>
+<p class="otext"><span class="who">Übung 6a · Verbpaare（原版录音 2.51）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap11_Audio_11-6_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext" style="line-height:2">1. bekommen – mitkommen<br>2. einkaufen – verkaufen<br>3. aufstehen – verstehen</p>
+<div class="quiz">
+        <div class="qhead">✏️ 练习 6a 互动版 · Was ist betont? 哪里是重音？</div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">1. bekommen – mitkommen: Welches Verb ist trennbar? 哪个是可分动词？</div>
+          <div class="opts"><button data-val="a">bekommen</button><button data-val="b">mitkommen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：mitkommen。</b><span class="basis">原文依据：2.51 里 „MITkommen“ 的前缀 mit- 重读；„beKOMMen“ 的 be- 不重读。</span> 解析：前缀重读 → 可分（Ich komme mit.）；前缀不重读 → 不可分。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. einkaufen – verkaufen: Welches Verb ist trennbar? 哪个是可分动词？</div>
+          <div class="opts"><button data-val="a">einkaufen</button><button data-val="b">verkaufen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：einkaufen。</b><span class="basis">原文依据：2.51 里 „EINkaufen“ 的 ein- 重读；„verKAUfen“ 的 ver- 不重读。</span> 解析：ver- 永远不可分。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. aufstehen – verstehen: Welches Verb ist trennbar? 哪个是可分动词？</div>
+          <div class="opts"><button data-val="a">aufstehen</button><button data-val="b">verstehen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：aufstehen。</b><span class="basis">原文依据：2.51 里 „AUFstehen“ 的 auf- 重读；„verSTEhen“ 的 ver- 不重读。</span> 解析：aufstehen 的完成时是 aufgestanden（ge 夹在中间）。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">4. 练习 6a · Wie ist die Regel? 规律是什么？</div>
+          <div class="opts"><button data-val="a">Präfix betont: Das Verb ist trennbar.</button><button data-val="b">Präfix betont: Das Verb ist nicht trennbar.</button><button data-val="c">Präfix nicht betont: Das Verb ist trennbar.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Präfix betont: Das Verb ist trennbar.（前缀重读，动词可分。）</b><span class="basis">原文依据：上面三对的规律——mit-, ein-, auf- 重读且可分；be-, ver- 不重读且不可分。</span> 解析：官方 Lösungen 6a：Präfix betont: Das Verb ist trennbar. Präfix nicht betont: Das Verb ist nicht trennbar。</div>
+        </div></div><p class="otext"><span class="who">Übung 6b · Hören Sie und sprechen Sie nach（原版录音 2.52）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap11_Audio_11-7_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext" style="line-height:2">1. kaufen – Ich habe ein T-Shirt gekauft.<br>2. verkaufen – Er hat den Hut verkauft.<br>3. einkaufen – Hast du heute schon eingekauft?</p>
+      <p class="csub">练习 6b 的三句跟读材料（课本原样）：注意 gekauft（无前缀，ge- 在词首）、verkauft（ver- 不可分，无 ge-）、eingekauft（ein- 可分，ge- 夹中间）三种第二分词的区别。</p>
+      <button class="detail-toggle">练习 7 提示 · Was haben Sie gemacht?（写作）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本 7：</b>Was haben Sie gemacht? Schreiben Sie zu jeder Zeitangabe einen Satz.（您做了什么？请给每个时间状语写一句话。）时间词：heute | gestern | vorgestern | vor drei Tagen | letzte Woche；动词：bekommen | bezahlen | verkaufen | fahren | mitbringen | machen | einkaufen | anrufen | besuchen | arbeiten | einladen | abholen | aufstehen | fernsehen。课本例句：<i>Letzte Woche bin ich nach Salzburg gefahren.</i>——全是完成时，正好练本章的 Partizip II。</p>
+      </div>
+    </article>
+
+    <!-- Hören 05 -->
+    <article class="card" id="hoeren05">
+      <span class="badge">课本 S. 188 · 练习 8 · 录音 2.53</span>
+      <h3 class="ctitle">Kann ich Ihnen helfen? · 我能帮您吗？（原版录音）</h3>
+      <p class="csub">Im Geschäft. Hören Sie. Wer fragt was? Kreuzen Sie an.（在商店里。请听。谁问了什么？请打叉。）一位顾客想买 Pullover：从尺码、颜色、价格到试穿，全套购物对话。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s188-verkauf.jpg" alt="课本照片 · Im Geschäft 买毛衣"><figcaption>练习 8 · 售货员拿着蓝色 Pullover 给顾客看</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 188 练习 8 的照片。</p>
+      <div class="task"><b>课本任务 8a：</b>Im Geschäft. Hören Sie. Wer fragt was? Kreuzen Sie an.（在商店里。请听。谁问了什么？请打叉。）<b>8b：</b>Ordnen Sie die Antworten den Fragen in 8a zu. Hören Sie dann das Gespräch noch einmal.（请将回答与 8a 的问题配对。然后再听一遍对话。）</div>
+<p class="otext"><span class="who">Übung 8 · Im Geschäft（原版录音 2.53）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap11_Audio_11-8_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><span class="sent">Kunde: Guten Tag!<span class="zh">顾客：您好！</span></span>
+        <span class="sent">Verkäuferin: Guten Tag! Kann ich Ihnen helfen?<span class="zh">售货员：您好！我能为您效劳吗？</span></span>
+        <span class="sent">Kunde: Ja, bitte. Ich suche einen Pullover.<span class="zh">顾客：好的。我想买一件毛衣。</span></span>
+        <span class="sent">Verkäuferin: Welche Größe brauchen Sie?<span class="zh">售货员：您需要什么尺码？</span></span>
+        <span class="sent">Kunde: Ich habe meistens XL, manchmal auch nur L.<span class="zh">顾客：我一般穿 XL，有时候也穿 L。</span></span>
+        <span class="sent">Verkäuferin: Kommen Sie mit, bitte. Wie finden Sie den Pullover hier?<span class="zh">售货员：请跟我来。您觉得这件毛衣怎么样？</span></span>
+        <span class="sent">Kunde: Hm, ich weiß nicht. Grün steht mir nicht so gut. Haben Sie den auch in Blau?<span class="zh">顾客：嗯，我不太确定。绿色我穿着不太好看。这件有蓝色的吗？</span></span>
+        <span class="sent">Verkäuferin: Einen Moment, bitte. Hier ist er in Blau. Wie gefällt Ihnen der?<span class="zh">售货员：请稍等。这件是蓝色的。您觉得怎么样？</span></span>
+        <span class="sent">Kunde: Oh ja, der ist gut. Wie viel kostet er?<span class="zh">顾客：哦，不错。多少钱？</span></span>
+        <span class="sent">Verkäuferin: Er ist sehr günstig, nur 49,90 Euro. Probieren Sie ihn doch mal an. Und? Passt Ihnen der Pullover?<span class="zh">售货员：很便宜，只要 49.90 欧元。您试穿一下吧。怎么样？这件毛衣合身吗？</span></span>
+        <span class="sent">Kunde: Nicht so richtig. Er ist zu weit. Ich habe ihn wieder ausgezogen. Haben Sie den auch in L?<span class="zh">顾客：不太合身。太宽松了。我已经脱下来了。这件有 L 码吗？</span></span>
+        <span class="sent">Verkäuferin: Ja, ich hole ihn. Hier, bitte. Und? Ist das die richtige Größe?<span class="zh">售货员：有的，我去拿。给您。怎么样？是合适的尺码吗？</span></span></p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 8a 互动版 · Wer fragt was? 谁问了什么？</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">A. „Kann ich Ihnen helfen?“ 这句是谁问的？</div>
+          <div class="opts"><button data-val="a">die Verkäuferin</button><button data-val="b">der Kunde</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：售货员。</b><span class="basis">原文依据：见上方折叠原文中这句的说话人。</span> 解析：官方 Lösungen 8a：Verkäuferin: A, B, C, E, G；Kunde: D, F, H。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">B. „Welche Größe brauchen Sie?“ 这句是谁问的？</div>
+          <div class="opts"><button data-val="a">die Verkäuferin</button><button data-val="b">der Kunde</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：售货员。</b><span class="basis">原文依据：见上方折叠原文中这句的说话人。</span> 解析：官方 Lösungen 8a：Verkäuferin: A, B, C, E, G；Kunde: D, F, H。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">C. „Wie finden Sie den Pullover hier?“ 这句是谁问的？</div>
+          <div class="opts"><button data-val="a">die Verkäuferin</button><button data-val="b">der Kunde</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：售货员。</b><span class="basis">原文依据：见上方折叠原文中这句的说话人。</span> 解析：官方 Lösungen 8a：Verkäuferin: A, B, C, E, G；Kunde: D, F, H。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">D. „Haben Sie den auch in Blau?“ 这句是谁问的？</div>
+          <div class="opts"><button data-val="a">die Verkäuferin</button><button data-val="b">der Kunde</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：顾客。</b><span class="basis">原文依据：见上方折叠原文中这句的说话人。</span> 解析：官方 Lösungen 8a：Verkäuferin: A, B, C, E, G；Kunde: D, F, H。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">E. „Wie gefällt Ihnen der?“ 这句是谁问的？</div>
+          <div class="opts"><button data-val="a">die Verkäuferin</button><button data-val="b">der Kunde</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：售货员。</b><span class="basis">原文依据：见上方折叠原文中这句的说话人。</span> 解析：官方 Lösungen 8a：Verkäuferin: A, B, C, E, G；Kunde: D, F, H。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">F. „Wie viel kostet er?“ 这句是谁问的？</div>
+          <div class="opts"><button data-val="a">die Verkäuferin</button><button data-val="b">der Kunde</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：顾客。</b><span class="basis">原文依据：见上方折叠原文中这句的说话人。</span> 解析：官方 Lösungen 8a：Verkäuferin: A, B, C, E, G；Kunde: D, F, H。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">G. „Und? Passt Ihnen der Pullover?“ 这句是谁问的？</div>
+          <div class="opts"><button data-val="a">die Verkäuferin</button><button data-val="b">der Kunde</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：售货员。</b><span class="basis">原文依据：见上方折叠原文中这句的说话人。</span> 解析：官方 Lösungen 8a：Verkäuferin: A, B, C, E, G；Kunde: D, F, H。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">H. „Haben Sie den auch in L?“ 这句是谁问的？</div>
+          <div class="opts"><button data-val="a">die Verkäuferin</button><button data-val="b">der Kunde</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：顾客。</b><span class="basis">原文依据：见上方折叠原文中这句的说话人。</span> 解析：官方 Lösungen 8a：Verkäuferin: A, B, C, E, G；Kunde: D, F, H。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 8b 原题与官方配对 · Ordnen Sie die Antworten den Fragen zu（给问题配回答）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本回答（原样）：</b>1. Hm, ich weiß nicht. Grün steht mir nicht so gut.　2. Ich habe meistens XL, manchmal auch nur L.　3. Einen Moment, bitte. Hier ist er in Blau.　4. Er ist sehr günstig, nur 49,90 Euro. Probieren Sie ihn doch mal an.　5. Nicht so richtig. Er ist zu weit. Ich habe ihn wieder ausgezogen.　6. Oh ja, der ist gut.　7. Ja, bitte. Ich suche einen Pullover.　8. Ja, ich hole ihn. Hier, bitte!<br>
+        <b>官方 Lösungen 8b：</b>C1, B2, D3, F4, G5, E6, A7, H8——即 A→7（Ich suche einen Pullover.）、B→2、C→1、D→3、E→6、F→4、G→5、H→8。对话的顺序就是 C-B-D-F-G-E-A-H 拼起来的完整流程。<br>
+        <b>课本 8c：</b>Lesen Sie die Sätze aus 8a und 8b noch einmal. Markieren Sie die Personalpronomen im Dativ und unterstreichen Sie die Verben mit Dativ.（请再读一遍 8a 和 8b 的句子。标出第三格人称代词，并给带第三格的动词下划线。）<b>8d：</b>Schreiben und spielen Sie einen eigenen Dialog wie in 8a und b.（请仿照 8a 和 8b 写一段自己的对话并表演。）</p>
+      </div>
+      <button class="detail-toggle">课本语法框（原样）· Personalpronomen im Dativ</button>
+      <div class="detail">
+        <p style="line-height:1.95">ich → <b>mir</b> · wir → <b>uns</b>；du → <b>dir</b> · ihr → <b>euch</b>；er → <b>ihm</b> · sie → <b>ihnen</b>；es → <b>ihm</b>；sie → <b>ihr</b>；Sie → <b>Ihnen</b>。<br>
+        课本例句：Kann ich <b>Ihnen</b> helfen? / Der Pullover passt <b>mir</b> nicht. / Gefällt <b>dir</b> die Jacke? / Nein, sie steht <b>mir</b> nicht.</p>
+      </div>
+    </article>
+
+    <!-- Hören 06 -->
+    <article class="card" id="hoeren06">
+      <span class="badge">课本 S. 188 · 练习 9a · 录音 2.54</span>
+      <h3 class="ctitle">Shoppen · 购物小对话三则（原版录音）</h3>
+      <p class="csub">Shoppen. Ergänzen Sie die Dialoge. Hören Sie zur Kontrolle. Lesen Sie dann zu zweit.（购物。请补全对话。听录音检查。然后两人一组朗读。）三段小对话，空格里全是 Dativ 人称代词（mir / dir / ihm / ihr …）。</p>
+      <div class="task"><b>课本任务 9a：</b>Shoppen. Ergänzen Sie die Dialoge. Hören Sie zur Kontrolle. Lesen Sie dann zu zweit.（购物。请补全下面的对话，听一遍对话检查，然后两人一组朗读对话。）</div>
+<p class="otext"><span class="who">Übung 9a · Drei Dialoge（原版录音 2.54）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap11_Audio_11-9_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext" style="line-height:2.05"><b>1.</b> ○ Oh, diese Jacke gefällt ______ sehr gut.<br>● Ich glaube, sie passt ______ nicht, sie ist zu groß!<br>○ Ich probiere sie mal an.<br>
+      <b>2.</b> ○ Können Sie ______ helfen, bitte? Die Hose gefällt meinem Sohn, aber sie passt ______ nicht.<br>● Einen Moment, bitte.<br>
+      <b>3.</b> ○ Dieses Kleid steht ______ richtig gut.<br>● Ja, es gefällt ______ sehr. Aber es ist zu teuer.<br>○ Ja, schade.</p>
+      <button class="detail-toggle">👀 看练习 9a 官方答案（Lösungen）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>官方 Lösungen 9a：</b>1. <b>mir, dir</b>（diese Jacke gefällt <b>mir</b> – sie passt <b>dir</b> nicht）；2. <b>mir, ihm</b>（Können Sie <b>mir</b> helfen – sie passt <b>ihm</b> nicht）；3. <b>dir, mir</b>（Dieses Kleid steht <b>dir</b> gut – es gefällt <b>mir</b> sehr）。<br>
+        <span style="color:var(--sub)">小注：第 2 段第一个空，官方答案册给的是 „mir“；而原版录音的官方原文（Transkript）里说的是 „Können Sie <b>uns</b> helfen, bitte?“（母亲替自己和儿子一起问）。两处都是官方材料，页面按答案册呈现并在此注明，听录音时留意这个差别。</span></p>
+      </div>
+<div class="quiz">
+        <div class="qhead">✏️ 练习 9a 理解题 · Hören Sie die Dialoge. 请听对话。</div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">1. Dialog 1: Wie ist die Jacke für die Frau? 对话 1 里夹克对女士来说怎么样？</div>
+          <div class="opts"><button data-val="a">zu groß</button><button data-val="b">zu klein</button><button data-val="c">zu teuer</button><button data-val="d">zu bunt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：zu groß。</b><span class="basis">原文依据：„Ich glaube, sie passt dir nicht, sie ist zu groß!“</span> 解析：gefällt（喜欢）和 passt（合身）要分开——她很喜欢，但穿不上。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">2. Dialog 2: Was passt dem Sohn nicht? 对话 2 里什么不合儿子的身？</div>
+          <div class="opts"><button data-val="a">die Hose</button><button data-val="b">die Jacke</button><button data-val="c">das Kleid</button><button data-val="d">der Pullover</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：die Hose。</b><span class="basis">原文依据：„Die Hose gefällt meinem Sohn, aber sie passt ihm nicht.“</span> 解析：gefällt meinem Sohn 里 meinem Sohn 就是 Dativ。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Dialog 3: Warum kauft die Frau das Kleid nicht? 对话 3 里女士为什么不买这条裙子？</div>
+          <div class="opts"><button data-val="a">Es ist zu teuer.</button><button data-val="b">Es steht ihr nicht.</button><button data-val="c">Es ist zu groß.</button><button data-val="d">Es gefällt ihr nicht.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Es ist zu teuer.（太贵了。）</b><span class="basis">原文依据：„Ja, es gefällt mir sehr. Aber es ist zu teuer.“</span> 解析：裙子又好看（steht dir richtig gut）她又喜欢，唯一的问题是价格。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 9b 提示 · Spielen Sie zu zweit（骰子游戏）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本 9b：</b>Spielen Sie zu zweit. Würfeln Sie zwei Mal und bilden Sie Sätze oder Fragen.（请两人一组练习。掷两次骰子并造句或问句。）组合表（课本原样）：T-Shirt – stehen – ich；Hemd – passen – du；Hose – passen – er/sie；Schuhe – gefallen – wir；Pulli – stehen – ihr；Jacke – gefallen – sie/Sie。课本例句：<i>Die Schuhe gefallen ihm nicht.</i></p>
+      </div>
+    </article>
+
+    <!-- Hören 07 -->
+    <article class="card" id="hoeren07">
+      <span class="badge">课本 S. 189 · 练习 10/11 · 录音 2.55–2.56</span>
+      <h3 class="ctitle">Im Kaufhaus · 在百货商场（原版录音）</h3>
+      <p class="csub">Hören Sie das Gespräch. Was möchten Herr und Frau Wagner kaufen? Kreuzen Sie an. Nicht alle Wörter passen.（请听对话。Wagner 夫妇想买什么？请打叉。不是所有词都符合。）先看商场楼层表，再听他们逐层规划。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s189-produkte.jpg" alt="练习 10a · 八件商品"><figcaption>练习 10a · der Kugelschreiber / das Parfüm / die Kamera / das Duschgel / der Schal / der Tee / die Tasse / der USB-Stick</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 189 练习 10a 的八件商品，种类与原图一致。</p>
+      <div class="task"><b>课本任务 10a：</b>Hören Sie das Gespräch. Was möchten Herr und Frau Wagner kaufen? Kreuzen Sie an. Nicht alle Wörter passen.（请听对话。Wagner 先生和太太想买什么？请打叉。不是所有单词都符合。）<b>10b：</b>Wo finden Herr und Frau Wagner die Produkte?（Wagner 夫妇在哪里找到这些产品？）<b>10c：</b>Sie sind im Kaufhaus in 10a und suchen verschiedene Dinge. Wo finden Sie was?（您在 10a 的商场里找各种东西。您在哪里找到什么？）</div>
+      <button class="detail-toggle">商场楼层表（课本 S. 189 原样）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>5. Stock:</b> Alles für den Sport / Sportkleidung / Fitnessgeräte / Bademode / Café<br>
+        <b>4. Stock:</b> Computer / Technik / Fotozubehör / CDs / Elektrogeräte / Kasse<br>
+        <b>3. Stock:</b> Mode für Kinder und Jugendliche / Spielwaren<br>
+        <b>2. Stock:</b> Herrenmode / Anzüge / Hemden / Freizeitkleidung<br>
+        <b>1. Stock:</b> Damenmode / Freizeitkleidung / Abendkleidung / Schuhe für Sie &amp; Ihn<br>
+        <b>Erdgeschoss:</b> Kosmetik / Parfümerie / Uhren / Schmuck / Schreibwaren / Bücher / Zeitschriften / Kasse<br>
+        <b>Untergeschoss:</b> Lebensmittel / Alles für die Küche / Haushaltswaren<br>
+        <span style="color:var(--sub)">课本边栏 „Informationen auf Tafeln verstehen“：1. Suchen Sie ein Wortteil. fotografieren → Fotozubehör（找词的一部分）。2. Sie finden nichts? Welche Wörter passen noch? Fußball: Sport, spielen, Hobby … → Alles für den Sport（找不到时想同类词）。</span></p>
+      </div>
+<p class="otext"><span class="who">Übung 10 · Im Kaufhaus（原版录音 2.55）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap11_Audio_11-10_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><button class="detail-toggle">📄 原文（点开核对 · 句子可点出翻译）</button>
+        <div class="detail"><p class="otext"><span class="sent">Herr Wagner: Also, was brauchen wir noch? Die Schuhe haben wir schon mal, das ist gut.<span class="zh">Wagner 先生：那么，我们还需要什么？鞋子已经有了，这很好。</span></span>
+        <span class="sent">Frau Wagner: Ich brauche unbedingt noch ein Parfüm.<span class="zh">Wagner 太太：我还必须要一瓶香水。</span></span>
+        <span class="sent">Herr Wagner: Okay. Das gibt es im Erdgeschoss. Da ist die Parfümerie. Und ich brauch’ noch ein Duschgel, das kann ich auch dort kaufen.<span class="zh">Wagner 先生：好的。那个在底层。那里是香水部。我还需要一瓶沐浴露，也可以在那里买。</span></span>
+        <span class="sent">Frau Wagner: Und dann brauchst du noch einen Schal.<span class="zh">Wagner 太太：然后你还需要一条围巾。</span></span>
+        <span class="sent">Herr Wagner: Einen Schal? Ich hab’ doch einen.<span class="zh">Wagner 先生：围巾？我不是有一条吗。</span></span>
+        <span class="sent">Frau Wagner: Aber der passt nicht zum Anzug.<span class="zh">Wagner 太太：但那条和西装不搭。</span></span>
+        <span class="sent">Herr Wagner: Ja, ja. Dann gehen wir nachher in den zweiten Stock. Da finden wir bestimmt etwas. Und wir brauchen noch einen USB-Stick.<span class="zh">Wagner 先生：是是是。那我们待会儿去二楼。那里肯定能找到。然后我们还需要一个 U 盘。</span></span>
+        <span class="sent">Frau Wagner: Ach, stimmt. Das hab’ ich schon vergessen. Und dann gehen wir gleich danach in den 5. Stock.<span class="zh">Wagner 太太：啊，对。我都忘了。然后我们紧接着去五楼。</span></span>
+        <span class="sent">Herr Wagner: Was brauchst du da?<span class="zh">Wagner 先生：你在那里需要什么？</span></span>
+        <span class="sent">Frau Wagner: Eine Tasse Kaffee. Hast du auch Lust? Brauchen wir sonst noch was?<span class="zh">Wagner 太太：一杯咖啡。你也想喝吗？我们还需要别的什么吗？</span></span>
+        <span class="sent">Herr Wagner: Ja, ein Geschenk für Luzi. Vielleicht eine schöne Tasse? Sie trinkt doch so gern Tee.<span class="zh">Wagner 先生：对，给 Luzi 的礼物。也许一只漂亮的杯子？她不是很喜欢喝茶嘛。</span></span>
+        <span class="sent">Frau Wagner: Eine Tasse? Nein, das find’ ich nicht gut. Aber Tee, das ist gut. Weißt du was? Wir fangen am besten mit dem Kaffee ganz oben an.<span class="zh">Wagner 太太：杯子？不，我觉得不好。但茶，这个好。你知道吗？我们最好先从最上面喝咖啡开始。</span></span>
+        <span class="sent">Herr Wagner: Gute Idee. Dann fahren wir gleich in den 5. Stock.<span class="zh">Wagner 先生：好主意。那我们直接去五楼。</span></span></p></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 10a 互动版 · Was möchten Herr und Frau Wagner kaufen? 他们想买什么？（多选，点「检查」看结果）</div>
+        <div class="qmulti" data-correct="s2,s4,s5,s6,s8">
+          <div class="qstem">1. 练习 10a · Was möchten sie kaufen? 他们想买什么？（多选）</div>
+          <ul class="mlist">
+            <li><label><input type="checkbox" value="s1">1. der Kugelschreiber</label></li>
+            <li><label><input type="checkbox" value="s2">2. das Parfüm</label></li>
+            <li><label><input type="checkbox" value="s3">3. die Kamera</label></li>
+            <li><label><input type="checkbox" value="s4">4. das Duschgel</label></li>
+            <li><label><input type="checkbox" value="s5">5. der Schal</label></li>
+            <li><label><input type="checkbox" value="s6">6. der Tee</label></li>
+            <li><label><input type="checkbox" value="s7">7. die Tasse</label></li>
+            <li><label><input type="checkbox" value="s8">8. der USB-Stick</label></li>
+          </ul>
+          <button class="check-btn">检查</button>
+          <div class="score"></div>
+          <div class="analysis"><b>正确答案：das Parfüm、das Duschgel、der Schal、der Tee、der USB-Stick。</b><span class="basis">原文依据：„Ich brauche unbedingt noch ein Parfüm.“ / „ich brauch’ noch ein Duschgel“ / „du brauchst noch einen Schal“ / „wir brauchen noch einen USB-Stick“ / 给 Luzi 的礼物最后定为 Tee。</span> 解析：die Tasse 只是先生的提议，被太太否决（„Eine Tasse? Nein, das find’ ich nicht gut.“），改买 Tee；Kugelschreiber 和 Kamera 根本没提到。官方 Lösungen 10a：Sie möchten ein Parfüm, ein Duschgel, einen Schal, Tee und einen USB-Stick kaufen。</div>
+        </div>
+<div class="qitem" data-answer="a">
+          <div class="qstem">2. Wo gibt es das Parfüm? 香水在哪里？</div>
+          <div class="opts"><button data-val="a">im Erdgeschoss</button><button data-val="b">im 2. Stock</button><button data-val="c">im 3. Stock</button><button data-val="d">im 4. Stock</button><button data-val="e">im 5. Stock</button><button data-val="f">im Untergeschoss</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im Erdgeschoss。</b><span class="basis">原文依据：„Das gibt es im Erdgeschoss. Da ist die Parfümerie.“；楼层表 Erdgeschoss 有 Parfümerie。</span> 解析：官方 Lösungen 10b：Parfüm und Duschgel im Erdgeschoss。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Wo gibt es das Duschgel? 沐浴露在哪里？</div>
+          <div class="opts"><button data-val="a">im Erdgeschoss</button><button data-val="b">im 2. Stock</button><button data-val="c">im 3. Stock</button><button data-val="d">im 4. Stock</button><button data-val="e">im 5. Stock</button><button data-val="f">im Untergeschoss</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im Erdgeschoss。</b><span class="basis">原文依据：„Und ich brauch’ noch ein Duschgel, das kann ich auch dort kaufen.“（dort = Erdgeschoss）</span> 解析：官方 Lösungen 10b 同上。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">4. Wo finden sie einen Schal? 围巾在哪里找？</div>
+          <div class="opts"><button data-val="a">im Erdgeschoss</button><button data-val="b">im 2. Stock</button><button data-val="c">im 3. Stock</button><button data-val="d">im 4. Stock</button><button data-val="e">im 5. Stock</button><button data-val="f">im Untergeschoss</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im 2. Stock。</b><span class="basis">原文依据：„Dann gehen wir nachher in den zweiten Stock. Da finden wir bestimmt etwas.“；楼层表 2. Stock 是 Herrenmode。</span> 解析：官方 Lösungen 10b：Schal im 2. Stock。</div>
+        </div>
+        <div class="qitem" data-answer="d">
+          <div class="qstem">5. Wo gibt es den USB-Stick? U 盘在哪里？</div>
+          <div class="opts"><button data-val="a">im Erdgeschoss</button><button data-val="b">im 2. Stock</button><button data-val="c">im 3. Stock</button><button data-val="d">im 4. Stock</button><button data-val="e">im 5. Stock</button><button data-val="f">im Untergeschoss</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im 4. Stock。</b><span class="basis">原文依据：楼层表 4. Stock 有 Computer / Technik。</span> 解析：官方 Lösungen 10b：USB-Stick im 4. Stock。</div>
+        </div>
+        <div class="qitem" data-answer="f">
+          <div class="qstem">6. Wo gibt es den Tee? 茶叶在哪里？</div>
+          <div class="opts"><button data-val="a">im Erdgeschoss</button><button data-val="b">im 2. Stock</button><button data-val="c">im 3. Stock</button><button data-val="d">im 4. Stock</button><button data-val="e">im 5. Stock</button><button data-val="f">im Untergeschoss</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im Untergeschoss。</b><span class="basis">原文依据：楼层表 Untergeschoss 是 Lebensmittel（食品）。</span> 解析：官方 Lösungen 10b：Tee im Untergeschoss。注意别被 „eine Tasse Kaffee“ 带偏——咖啡在 5. Stock 的 Café 喝，茶叶是买回家/送人的食品。</div>
+        </div><div class="qitem" data-answer="f">
+          <div class="qstem">7. 练习 10c · 1. Ihre Schwester kocht gern. Sie probiert gern neue Gerichte. 您姐姐喜欢做饭、尝试新菜。她该去哪层？</div>
+          <div class="opts"><button data-val="a">im Erdgeschoss</button><button data-val="b">im 2. Stock</button><button data-val="c">im 3. Stock</button><button data-val="d">im 4. Stock</button><button data-val="e">im 5. Stock</button><button data-val="f">im Untergeschoss</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im Untergeschoss。</b><span class="basis">原文依据：楼层表 Untergeschoss：Lebensmittel / Alles für die Küche / Haushaltswaren。</span> 解析：官方 Lösungen 10c：1: Untergeschoss（kochen → Küche；Gerichte → Lebensmittel）。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">8. 练习 10c · 2. Sie brauchen einen Bleistift und Papier. 您需要铅笔和纸。去哪层？</div>
+          <div class="opts"><button data-val="a">im Erdgeschoss</button><button data-val="b">im 2. Stock</button><button data-val="c">im 3. Stock</button><button data-val="d">im 4. Stock</button><button data-val="e">im 5. Stock</button><button data-val="f">im Untergeschoss</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im Erdgeschoss。</b><span class="basis">原文依据：楼层表 Erdgeschoss 有 Schreibwaren（文具）。</span> 解析：官方 Lösungen 10c：2: Erdgeschoss（mit dem Bleistift auf Papier schreiben → Oberbegriff: Schreibwaren）。</div>
+        </div>
+        <div class="qitem" data-answer="d">
+          <div class="qstem">9. 练习 10c · 3. Ihr Vater hat Geburtstag. Er fotografiert gern und seine Kamera ist kaputt. 您父亲过生日，他喜欢摄影，相机坏了。去哪层？</div>
+          <div class="opts"><button data-val="a">im Erdgeschoss</button><button data-val="b">im 2. Stock</button><button data-val="c">im 3. Stock</button><button data-val="d">im 4. Stock</button><button data-val="e">im 5. Stock</button><button data-val="f">im Untergeschoss</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im 4. Stock。</b><span class="basis">原文依据：楼层表 4. Stock 有 Fotozubehör（摄影配件）。</span> 解析：官方 Lösungen 10c：3: 4. Stock（fotografieren → verwandtes Wort: Fotozubehör）。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">10. 练习 10c · 4. Sie suchen ein Spiel für den Sohn von Freunden. 您给朋友的儿子找一款游戏。去哪层？</div>
+          <div class="opts"><button data-val="a">im Erdgeschoss</button><button data-val="b">im 2. Stock</button><button data-val="c">im 3. Stock</button><button data-val="d">im 4. Stock</button><button data-val="e">im 5. Stock</button><button data-val="f">im Untergeschoss</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im 3. Stock。</b><span class="basis">原文依据：楼层表 3. Stock 有 Spielwaren（玩具）。</span> 解析：官方 Lösungen 10c：4: 3. Stock（Spiel → Oberbegriff: Spielwaren）。</div>
+        </div>
+        <div class="qitem" data-answer="e">
+          <div class="qstem">11. 练习 10c · 5. Sie spielen gern Tennis und brauchen Bälle. 您喜欢打网球，需要球。去哪层？</div>
+          <div class="opts"><button data-val="a">im Erdgeschoss</button><button data-val="b">im 2. Stock</button><button data-val="c">im 3. Stock</button><button data-val="d">im 4. Stock</button><button data-val="e">im 5. Stock</button><button data-val="f">im Untergeschoss</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im 5. Stock。</b><span class="basis">原文依据：楼层表 5. Stock：Alles für den Sport。</span> 解析：官方 Lösungen 10c：5: 5. Stock（Tennis → Oberbegriff: Sport）。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 11 提示 · Fragen und antworten（问路句式）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>课本 11a：</b>Arbeiten Sie zu zweit. Sie suchen drei Dinge im Kaufhaus. Fragen und antworten Sie.（请两人一组练习。您在商场里找三样东西。请提问并回答。）课本句式：<i>Entschuldigung, wo finde/kriege ich …? / Wo gibt es …? / Ich suche … / Ich brauche … / Haben Sie …? / Ich danke Ihnen. / Danke für Ihre Hilfe.</i> 回答：<i>Das gibt es im dritten/vierten/fünften/… Stock. / … finden Sie im Erdgeschoss/Untergeschoss. / Tut mir leid, das haben wir nicht.</i>——这些句式都收进了 kurz und klar 板块。<br>
+        <b>课本 11b：</b>Kaufhaus oder …? Wo kaufen Sie was? Arbeiten Sie mit dem Wörterbuch und sammeln Sie im Kurs.（商场还是……？您在哪里买什么？请使用词典并在课上收集。）课本例子：<i>Bücher kaufe ich im Buchladen.</i></p>
+      </div>
+<p class="otext"><span class="who">Gut gesagt: Ich hab’ …（原版录音 2.56）</span></p>
+        <audio class="orig" controls preload="metadata" src="audio/Kap11_Audio_11-11_Original.mp3"></audio>
+        <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext" style="line-height:2">1. ○ Ich such’ das Café …　● Das ist im 5. Stock.<br>2. ○ Ich brauch’ Papier. Wo find’ ich das?　● Das gibt’s bei den Schreibwaren im Erdgeschoss.<br>3. ○ Wo find’ ich bitte Sportschuhe?　● Im fünften Stock.</p>
+      <p class="csub">课本 S. 189 边栏 „Gut gesagt: Ich hab’ …“：Verben in der 1. Person Singular spricht man oft ohne „e“ am Wortende（第一人称单数的动词口语里常省去词尾的 e）——Ich such’ … / Ich brauch’ … / Wo find’ ich …? 听原版 2.56，跟读三组问答。</p>
+    </article>
+    <p style="text-align:center;color:var(--sub);font-size:13.5px;margin:6px 0 0">📌 课本 S. 192 的 „Die Netzwerk-WG“（练习 13–14，hören und sehen 视频部分）按本系列惯例不收录；S. 194–198 是 Kapitelwortschatz（章节词汇表），不在本页范围。</p>
+  </section>
+  <section class="end-card">
+    <div class="end-emoji">🎉</div>
+    <p>Kapitel 11 完成！本章的服装话题（谈衣服、赞美与反应、网购与店内购物、百货商场找楼层）都过了一遍。</p>
+    <p class="end-next">下一章（Kapitel 12 „Ab in den Urlaub!“）</p>
+  </section>
+  <footer>Netzwerk neu A1 · 第 11 章 Lesen &amp; Hören 精讲 · Margitta专研</footer>
+</main>
+<script>
+// 逐句点译
+document.querySelectorAll('.sent').forEach(function(s){
+  s.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('.sentplay')) return;
+    s.classList.toggle('open');
+  });
+});
+// 阅读朗读按钮（单音频管理）
+var curAudio = null, curBtn = null;
+function resetPlayBtn(btn){
+  btn.classList.remove('playing');
+  btn.querySelector('.tri').textContent = '▶';
+}
+document.querySelectorAll('.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var src = btn.getAttribute('data-src');
+    if (curBtn === btn && curAudio){
+      if (curAudio.paused){ curAudio.play(); btn.classList.add('playing'); btn.querySelector('.tri').textContent = '❚❚'; }
+      else { curAudio.pause(); resetPlayBtn(btn); }
+      return;
+    }
+    if (curAudio){ curAudio.pause(); }
+    if (curBtn){ resetPlayBtn(curBtn); }
+    curAudio = new Audio(src);
+    curBtn = btn;
+    btn.classList.add('playing');
+    btn.querySelector('.tri').textContent = '❚❚';
+    curAudio.addEventListener('ended', function(){ resetPlayBtn(btn); curAudio = null; curBtn = null; });
+    curAudio.play();
+  });
+});
+// 原版音频变速（仍为原版录音）
+document.querySelectorAll('.rate-row').forEach(function(row){
+  var card = row.closest('.card');
+  var audio = card ? card.querySelector('audio.orig') : null;
+  if (!audio) return;
+  // 同一卡有两条音频时（1.3/1.4），rate-row 紧跟其前一条音频
+  var prev = row.previousElementSibling;
+  if (prev && prev.tagName === 'AUDIO') audio = prev;
+  row.querySelectorAll('.rate-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      audio.playbackRate = parseFloat(b.getAttribute('data-rate'));
+      row.querySelectorAll('.rate-btn').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+    });
+  });
+});
+// 单选互动题：即时判对错
+document.querySelectorAll('.qitem').forEach(function(item){
+  var answer = item.getAttribute('data-answer');
+  var opts = item.querySelectorAll('.opts button');
+  var fb = item.querySelector('.feedback');
+  var an = item.querySelector('.analysis');
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (item.classList.contains('done')) return;
+      item.classList.add('done');
+      var val = btn.getAttribute('data-val');
+      opts.forEach(function(b){
+        b.disabled = true;
+        if (b.getAttribute('data-val') === answer) b.classList.add('right');
+      });
+      if (val === answer){
+        fb.textContent = '✓ 回答正确！';
+        fb.className = 'feedback ok';
+      } else {
+        btn.classList.add('wrong');
+        fb.textContent = '✗ 不对，看看下面的解析。';
+        fb.className = 'feedback no';
+      }
+      if (an) an.classList.add('open');
+    });
+  });
+});
+// 多选题检查（练习 8b）
+document.querySelectorAll('.qmulti').forEach(function(q){
+  var correct = q.getAttribute('data-correct').split(',');
+  var btn = q.querySelector('.check-btn');
+  var score = q.querySelector('.score');
+  var an = q.querySelector('.analysis');
+  btn.addEventListener('click', function(){
+    var got = 0, total = correct.length;
+    q.querySelectorAll('.mlist li').forEach(function(li){
+      var cb = li.querySelector('input[type=checkbox]');
+      var should = correct.indexOf(cb.value) >= 0;
+      li.classList.remove('right','wrong','missed');
+      if (cb.checked && should){ li.classList.add('right'); got++; }
+      else if (cb.checked && !should){ li.classList.add('wrong'); }
+      else if (!cb.checked && should){ li.classList.add('missed'); }
+    });
+    score.textContent = '答对 ' + got + ' / ' + total + ' 句（绿色 = 选对，黄色 = 漏选，红色 = 多选）';
+    score.classList.add('show');
+    if (an) an.classList.add('open');
+  });
+});
+
+// 逐句点读（句首 🔊 小喇叭；与整篇播放器互斥，点按钮不触发翻译展开）
+var sentAudio = null, sentBtn = null;
+function resetSentBtn(){ if (sentBtn){ sentBtn.classList.remove('playing'); sentBtn = null; } }
+document.querySelectorAll('.sentplay').forEach(function(b){
+  b.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (typeof curAudio !== 'undefined' && curAudio){ curAudio.pause(); if (curBtn) resetPlayBtn(curBtn); curAudio = null; curBtn = null; }
+    if (sentBtn === b && sentAudio){
+      if (sentAudio.paused){ sentAudio.play(); b.classList.add('playing'); }
+      else { sentAudio.pause(); b.classList.remove('playing'); }
+      return;
+    }
+    if (sentAudio){ sentAudio.pause(); }
+    resetSentBtn();
+    sentAudio = new Audio(b.getAttribute('data-src'));
+    sentBtn = b;
+    b.classList.add('playing');
+    sentAudio.addEventListener('ended', function(){ b.classList.remove('playing'); if (sentBtn === b){ sentAudio = null; sentBtn = null; } });
+    sentAudio.play();
+  });
+});
+// 「看答案与解析」入口：未作答也可点开（默认全部隐藏）
+document.querySelectorAll('.qitem, .qmulti').forEach(function(item){
+  var an = item.querySelector('.analysis');
+  if (!an) return;
+  var rb = document.createElement('button');
+  rb.className = 'reveal-btn';
+  rb.type = 'button';
+  rb.textContent = '👀 看答案与解析';
+  rb.addEventListener('click', function(){
+    an.classList.toggle('open');
+    if (item.classList.contains('qitem') && an.classList.contains('open')){
+      var ans = item.getAttribute('data-answer');
+      item.querySelectorAll('.opts button').forEach(function(b){
+        if (b.getAttribute('data-val') === ans) b.classList.add('right');
+      });
+    }
+  });
+  an.parentNode.insertBefore(rb, an);
+});
+// 展开 / 收起
+document.querySelectorAll('.detail-toggle').forEach(function(t){
+  t.addEventListener('click', function(){
+    var d = t.nextElementSibling;
+    if (d && d.classList.contains('detail')) d.classList.toggle('open');
+  });
+});
+// 模块导航
+var navBtns = document.querySelectorAll('#modnav button');
+navBtns.forEach(function(b){
+  b.addEventListener('click', function(){
+    navBtns.forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on');
+    var el = document.getElementById(b.getAttribute('data-go'));
+    if (el) el.scrollIntoView({behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
